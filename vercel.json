@@ -2441,6 +2441,16 @@
       "permanent": true
     },
     {
+      "source": "/events/10th-anniversary-celebration-pitch-competition-finals(/)?",
+      "destination": "/venues/innovation-portal/",
+      "permanent": true
+    },
+    {
+      "source": "/events/hargrove-foundation-11th-annual-summit-gala(/)?",
+      "destination": "/venues/battle-house-hotel/",
+      "permanent": true
+    },
+    {
       "source": "/events/artsocial-holiday-art-swap(/)?",
       "destination": "/venues/the-admiral-hotel/",
       "permanent": true
@@ -2453,6 +2463,46 @@
     {
       "source": "/events/capital-ready-financing-your-business-without-giving-up-ownership(/)?",
       "destination": "/venues/innovation-portal/",
+      "permanent": true
+    },
+    {
+      "source": "/events/spirit-night-fundraiser-at-dave-busters(/)?",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/events/creative-night-for-two-family-stories-painted-raggonnon(/)?",
+      "destination": "/venues/mobile-museum-of-art/",
+      "permanent": true
+    },
+    {
+      "source": "/events/heritage-lecture-series-historic-mobile-elections-past-and-present(/)?",
+      "destination": "/venues/africatown-heritage-house/",
+      "permanent": true
+    },
+    {
+      "source": "/events/lighting-of-the-trees-fairhope(/)?",
+      "destination": "/venues/downtown-fairhope/",
+      "permanent": true
+    },
+    {
+      "source": "/events/fairhope-s-annual-lighting-of-the-trees-2026(/)?",
+      "destination": "/venues/downtown-mobile/",
+      "permanent": true
+    },
+    {
+      "source": "/events/dementia-education-class(/)?",
+      "destination": "/venues/southern-cross-home-care/",
+      "permanent": true
+    },
+    {
+      "source": "/events/sleepy-storytime(/)?",
+      "destination": "/venues/semmes-regional-library/",
+      "permanent": true
+    },
+    {
+      "source": "/events/coffee-chat(/)?",
+      "destination": "/venues/empanola-mobile/",
       "permanent": true
     },
     {

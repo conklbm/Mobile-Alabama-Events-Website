@@ -1,73 +1,7 @@
 {
  "region": "coastal",
- "generated": "2026-11-27T22:04:49Z",
+ "generated": "2026-11-28T18:01:38Z",
  "events": [
-  {
-   "id": 1950,
-   "series_slug": "community-christmas",
-   "title": "Community Christmas",
-   "start": "2026-11-26T17:30:00-06:00",
-   "end": "2026-11-26T18:30:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family"
-   ],
-   "venue": {
-    "slug": "gulf-shores-public-library",
-    "name": "Gulf Shores Public Library",
-    "city": "Gulf Shores",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.gulfshoresal.gov/christmas",
-   "source": {
-    "name": "The Mob Mom",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://i0.wp.com/themobmom.com/wp-content/uploads/2026/11/Document-scaled.png?fit=2560%2C2560&ssl=1",
-    "credit": "The Mob Mom"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1890,
-   "series_slug": "zumba",
-   "title": "Zumba",
-   "start": "2026-11-26T18:00:00-06:00",
-   "end": "2026-11-26T19:00:00-06:00",
-   "all_day": false,
-   "category": "active",
-   "categories": [
-    "active",
-    "community"
-   ],
-   "venue": {
-    "slug": "orange-beach-city-hall",
-    "name": "Orange Beach City Hall",
-    "city": "Orange Beach",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=11383",
-   "source": {
-    "name": "City of Orange Beach",
-    "tier": "A",
-    "redistributable": true
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
   {
    "id": 1463,
    "series_slug": "photos-with-santa",
@@ -103,100 +37,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 1724,
-   "series_slug": "cardio-dance",
-   "title": "Cardio Dance",
-   "start": "2026-11-27T08:00:00-06:00",
-   "end": "2026-11-27T09:00:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts",
-    "community"
-   ],
-   "venue": {
-    "slug": "orange-beach-city-hall",
-    "name": "Orange Beach City Hall",
-    "city": "Orange Beach",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=10934",
-   "source": {
-    "name": "City of Orange Beach",
-    "tier": "A",
-    "redistributable": true
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1725,
-   "series_slug": "city-offices-closed-at-noon-for-thanksgiving",
-   "title": "City offices closed for Thanksgiving",
-   "start": "2026-11-27T08:00:00-06:00",
-   "end": "2026-11-27T17:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "orange-beach-city-hall",
-    "name": "Orange Beach City Hall",
-    "city": "Orange Beach",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=11274",
-   "source": {
-    "name": "City of Orange Beach",
-    "tier": "A",
-    "redistributable": true
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1464,
-   "series_slug": "pine-needle-ornament",
-   "title": "Pine Needle Ornaments",
-   "start": "2026-11-27T10:00:00-06:00",
-   "end": "2026-11-27T11:30:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "gulf-state-park",
-    "name": "Gulf State Park",
-    "city": "Gulf Shores",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.alapark.com/parks/gulf-state-park/activities-calendar",
-   "source": {
-    "name": "The Mob Mom",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
    "id": 1465,
    "series_slug": "black-friday-shopping-at-the-wharf",
    "title": "Black Friday Shopping at The Wharf",
@@ -225,37 +65,6 @@
    },
    "image": null,
    "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1726,
-   "series_slug": "total-body-fit",
-   "title": "Total Body Fit",
-   "start": "2026-11-27T11:00:00-06:00",
-   "end": "2026-11-27T12:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "orange-beach-city-hall",
-    "name": "Orange Beach City Hall",
-    "city": "Orange Beach",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=11190",
-   "source": {
-    "name": "City of Orange Beach",
-    "tier": "A",
-    "redistributable": true
-   },
-   "image": null,
-   "curation_score": 0,
    "independent_source_count": 1
   },
   {

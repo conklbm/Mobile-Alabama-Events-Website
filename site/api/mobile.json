@@ -1,6 +1,6 @@
 {
  "region": "mobile",
- "generated": "2026-11-27T22:04:49Z",
+ "generated": "2026-11-28T18:01:38Z",
  "events": [
   {
    "id": 620,
@@ -63,106 +63,6 @@
    "image": {
     "url": "https://i0.wp.com/themobmom.com/wp-content/uploads/2026/11/888416447_1747744214021032_6451279919303711534_n.jpg?fit=960%2C540&ssl=1",
     "credit": "The Mob Mom"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
-   "id": 957,
-   "series_slug": "lin-wise-memories-show",
-   "title": "Lin Wise Memories Show",
-   "start": "2026-11-26T00:00:00-06:00",
-   "end": "2026-11-26T23:59:59-06:00",
-   "all_day": true,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "downtown-fairhope",
-    "name": "Downtown Fairhope",
-    "city": "Fairhope",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://business.eschamber.com/events/details/lin-wise-memories-show-11-26-2026-37756",
-   "source": {
-    "name": "Eastern Shore Chamber of Commerce",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1499,
-   "series_slug": "thanksgiving-at-le-moynes-chophouse",
-   "title": "Thanksgiving at Le Moyne’s Chophouse",
-   "start": "2026-11-26T12:00:00-06:00",
-   "end": "2026-11-26T20:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "the-admiral-hotel",
-    "name": "The Admiral Hotel",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.downtownmobile.org/event/thanksgiving-at-le-moynes-chophouse/",
-   "source": {
-    "name": "Downtown Mobile Alliance",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/11/LMC-Thanksgiving-CalendarListings-11.26.jpg",
-    "credit": "Downtown Mobile Alliance"
-   },
-   "curation_score": 2,
-   "independent_source_count": 2
-  },
-  {
-   "id": 136,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2026-11-26T19:00:00-06:00",
-   "end": "2026-11-26T22:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music",
-    "food"
-   ],
-   "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-3/2026-11-26/",
-   "source": {
-    "name": "92ZEW",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
    },
    "curation_score": 1,
    "independent_source_count": 1
@@ -234,71 +134,6 @@
    },
    "curation_score": 1,
    "independent_source_count": 2
-  },
-  {
-   "id": 612,
-   "series_slug": "south-alabama-football-vs-app-state-senior-day",
-   "title": "South Alabama Jaguars vs App State",
-   "start": "2026-11-27T14:00:00-06:00",
-   "end": "2026-11-27T17:00:00-06:00",
-   "all_day": false,
-   "category": "sports",
-   "categories": [
-    "sports"
-   ],
-   "venue": {
-    "slug": "hancock-whitney-stadium",
-    "name": "Hancock Whitney Stadium",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://usajaguars.com/sports/football/schedule",
-   "source": {
-    "name": "92ZEW Weekend Rundown",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Hancock-Whitney-fireworks_2AB82C89-9834-B7C1-0112011CE9FC4F70_2ab96dac-ac8a-f204-d2e839c5464dfd3a.jpg",
-    "credit": "Visit Mobile"
-   },
-   "curation_score": 2,
-   "independent_source_count": 2
-  },
-  {
-   "id": 1007,
-   "series_slug": "mobile-botanical-gardens-sketch-club",
-   "title": "Mobile Botanical Gardens: Sketch Club",
-   "start": "2026-11-27T14:00:00-06:00",
-   "end": "2026-11-27T17:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "mobile-botanical-gardens",
-    "name": "Mobile Botanical Gardens",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilearts.org/community-calendar-2",
-   "source": {
-    "name": "Mobile Arts Council community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
   },
   {
    "id": 1763,
