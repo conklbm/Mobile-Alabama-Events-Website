@@ -2501,8 +2501,88 @@
       "permanent": true
     },
     {
+      "source": "/events/city-of-mobile-s-lighting-of-the-tree(/)?",
+      "destination": "/venues/downtown-mobile/",
+      "permanent": true
+    },
+    {
       "source": "/events/coffee-chat(/)?",
       "destination": "/venues/empanola-mobile/",
+      "permanent": true
+    },
+    {
+      "source": "/events/ram-hotels-job-fair(/)?",
+      "destination": "/venues/prodisee-pantry/",
+      "permanent": true
+    },
+    {
+      "source": "/events/robert-earl-keen(/)?",
+      "destination": "/venues/downtown-fairhope/",
+      "permanent": true
+    },
+    {
+      "source": "/events/mobile-lighting-of-the-tree(/)?",
+      "destination": "/venues/mardi-gras-park/",
+      "permanent": true
+    },
+    {
+      "source": "/events/christmas-in-the-park(/)?",
+      "destination": "/venues/loxley-municipal-park/",
+      "permanent": true
+    },
+    {
+      "source": "/events/truett-beasley-comedy-hypnotist(/)?",
+      "destination": "/venues/crescent-theater/",
+      "permanent": true
+    },
+    {
+      "source": "/events/derek-hough-dance-for-the-holidays(/)?",
+      "destination": "/venues/pensacola-saenger/",
+      "permanent": true
+    },
+    {
+      "source": "/events/stand-up-comedy-at-fairhope-brewing-mobile-fairhope-brewing-mobile(/)?",
+      "destination": "/venues/downtown-fairhope/",
+      "permanent": true
+    },
+    {
+      "source": "/events/blake-lambert(/)?",
+      "destination": "/venues/soul-kitchen/",
+      "permanent": true
+    },
+    {
+      "source": "/events/strokin-jokes(/)?",
+      "destination": "/venues/crescent-theater/",
+      "permanent": true
+    },
+    {
+      "source": "/events/turkey-10-miler-10k-5k(/)?",
+      "destination": "/venues/river-delta-marina/",
+      "permanent": true
+    },
+    {
+      "source": "/events/gobbler-5k-run(/)?",
+      "destination": "/venues/medal-of-honor-park/",
+      "permanent": true
+    },
+    {
+      "source": "/events/home-depot-christmas-car-ornament(/)?",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/events/all-across-alabama(/)?",
+      "destination": "/venues/eastern-shore-art-center/",
+      "permanent": true
+    },
+    {
+      "source": "/events/santa-at-the-library(/)?",
+      "destination": "/venues/loxley-public-library/",
+      "permanent": true
+    },
+    {
+      "source": "/events/saturday-anime-hangout(/)?",
+      "destination": "/venues/semmes-regional-library/",
       "permanent": true
     },
     {
