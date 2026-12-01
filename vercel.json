@@ -2446,6 +2446,11 @@
       "permanent": true
     },
     {
+      "source": "/events/university-of-mobile-s-christmas-spectacular-4-performances(/)?",
+      "destination": "/venues/cottage-hill-baptist-church/",
+      "permanent": true
+    },
+    {
       "source": "/events/hargrove-foundation-11th-annual-summit-gala(/)?",
       "destination": "/venues/battle-house-hotel/",
       "permanent": true
@@ -2558,6 +2563,11 @@
     {
       "source": "/events/strokin-jokes(/)?",
       "destination": "/venues/crescent-theater/",
+      "permanent": true
+    },
+    {
+      "source": "/events/annual-coastal-christmas-market(/)?",
+      "destination": "/venues/orange-beach-event-center/",
       "permanent": true
     },
     {
@@ -2693,6 +2703,11 @@
     {
       "source": "/events/little-feat(/)?",
       "destination": "/venues/saenger-theatre/",
+      "permanent": true
+    },
+    {
+      "source": "/events/gabriels-third-annual-friendsgiving(/)?",
+      "destination": "/venues/downtown-mobile/",
       "permanent": true
     },
     {

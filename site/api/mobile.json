@@ -1,6 +1,6 @@
 {
  "region": "mobile",
- "generated": "2026-11-30T23:12:37Z",
+ "generated": "2026-12-01T15:14:15Z",
  "events": [
   {
    "id": 620,
@@ -68,75 +68,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 1841,
-   "series_slug": "delta-discovery-tour-from-the-awf-delta-and-bay-conservation-center",
-   "title": "Delta Discovery Tour from the AWF Delta and Bay Conservation Center at Five Rivers",
-   "start": "2026-11-29T00:00:00-06:00",
-   "end": "2026-11-29T23:59:59-06:00",
-   "all_day": true,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "five-rivers-delta-center",
-    "name": "Five Rivers Delta Resource Center",
-    "city": "Spanish Fort",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobile.org/event/delta-discovery-tour-from-the-awf-delta-and-bay-conservation-center-at-five-rivers/24456/",
-   "source": {
-    "name": "Visit Mobile",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Delta-Explorer_5769D593-0ACA-7266-3C776BD27D79BFCD_576c0c06-d9ee-056a-9cb53eaad272ff94.jpg",
-    "credit": "Visit Mobile"
-   },
-   "curation_score": 1,
-   "independent_source_count": 2
-  },
-  {
-   "id": 2006,
-   "series_slug": "holiday-paint-sip",
-   "title": "Holiday Paint & Sip",
-   "start": "2026-11-29T00:00:00-06:00",
-   "end": "2026-11-29T23:59:59-06:00",
-   "all_day": true,
-   "category": "community",
-   "categories": [
-    "community",
-    "arts"
-   ],
-   "venue": {
-    "slug": "the-frenchmen",
-    "name": "The Frenchmen",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobile.org/event/holiday-paint-%26-sip/24459/",
-   "source": {
-    "name": "Visit Mobile",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Frenchmen-Holiday-Paint-Sip_671E65E9-08AA-BCB4-C550E0A8529C14A2_67275122-dea1-132d-1b93820bc14139de.jpg",
-    "credit": "Visit Mobile"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
    "id": 1953,
    "series_slug": "letters-to-santa",
    "title": "Letters to Santa",
@@ -168,103 +99,6 @@
     "credit": "The Mob Mom"
    },
    "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1811,
-   "series_slug": "mobile-chamber-music-presents-trio-bolero-spanish-themed-art-show",
-   "title": "Mobile Chamber Music Presents Trio Bolero & Spanish-Themed Art Show",
-   "start": "2026-11-29T15:00:00-06:00",
-   "end": "2026-11-29T18:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community",
-    "arts"
-   ],
-   "venue": {
-    "slug": "central-midtown",
-    "name": "Central Midtown",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilecountyal.gov/community_events/events/mobile-chamber-music-presents-trio-bolero-2026-11-29",
-   "source": {
-    "name": "Mobile County community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1765,
-   "series_slug": "gulf-coast-comedy-showcase",
-   "title": "Gulf Coast Comedy Showcase",
-   "start": "2026-11-29T18:00:00-06:00",
-   "end": "2026-11-29T20:00:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts"
-   ],
-   "venue": {
-    "slug": "crescent-theater",
-    "name": "Crescent Theater",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "$20.56",
-   "ticket_url": "https://www.ticketweb.com/event/gulf-coast-comedy-showcase-crescent-theater-tickets/14455134",
-   "info_url": "https://www.downtownmobile.org/event/gulf-coast-comedy-showcase-2/",
-   "source": {
-    "name": "Downtown Mobile Alliance",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/11/gulf-coast-nov29.png",
-    "credit": "Downtown Mobile Alliance"
-   },
-   "curation_score": 2,
-   "independent_source_count": 3
-  },
-  {
-   "id": 1561,
-   "series_slug": "usa-dept-of-music-fall-honors-recital",
-   "title": "USA Dept of Music Fall Honors Recital",
-   "start": "2026-11-30T14:30:00-06:00",
-   "end": "2026-11-30T17:30:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music"
-   ],
-   "venue": {
-    "slug": "laidlaw-performing-arts-center",
-    "name": "Laidlaw Performing Arts Center",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilearts.org/community-calendar-2",
-   "source": {
-    "name": "Mobile Arts Council community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
    "independent_source_count": 1
   },
   {
