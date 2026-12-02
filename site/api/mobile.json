@@ -1,6 +1,6 @@
 {
  "region": "mobile",
- "generated": "2026-12-01T15:14:15Z",
+ "generated": "2026-12-02T07:43:23Z",
  "events": [
   {
    "id": 620,
@@ -133,37 +133,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 276,
-   "series_slug": "a-christmas-carol",
-   "title": "A Christmas Carol",
-   "start": "2026-11-30T19:30:00-06:00",
-   "end": "2026-11-30T22:30:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts"
-   ],
-   "venue": {
-    "slug": "pensacola-saenger",
-    "name": "Saenger Theatre (Pensacola)",
-    "city": "Pensacola",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "https://www.ticketmaster.com/a-christmas-carol-pensacola-florida-11-30-2026/event/1B0064DC0E2F1E04",
-   "info_url": "https://www.ticketmaster.com/a-christmas-carol-pensacola-florida-11-30-2026/event/1B0064DC0E2F1E04",
-   "source": {
-    "name": "Ticketmaster",
-    "tier": "B",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
    "id": 1505,
    "series_slug": "annual-christmas-tree-lighting",
    "title": "Annual Christmas Tree Lighting",
@@ -265,102 +234,6 @@
    },
    "curation_score": 0,
    "independent_source_count": 0
-  },
-  {
-   "id": 552,
-   "series_slug": "tuesday-am-watercolor",
-   "title": "Tuesday AM Watercolor (Nov – Dec)",
-   "start": "2026-12-01T10:00:00-06:00",
-   "end": "2026-12-01T12:00:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts"
-   ],
-   "venue": {
-    "slug": "mobile-museum-of-art",
-    "name": "Mobile Museum of Art",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilemuseumofart.com/event/tuesday-am-watercolor-nov-dec/2026-12-01/",
-   "source": {
-    "name": "Mobile Museum of Art",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.mobilemuseumofart.com/wp-content/uploads/2026/08/watercolorTam.jpg",
-    "credit": "Mobile Museum of Art"
-   },
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1806,
-   "series_slug": "2026-ahsaa-girls-flag-football-state-championships-4-games",
-   "title": "2026 Ahsaa Girls' Flag Football State Championships (4 Games)",
-   "start": "2026-12-01T10:00:00-06:00",
-   "end": "2026-12-01T13:00:00-06:00",
-   "all_day": false,
-   "category": "sports",
-   "categories": [
-    "sports"
-   ],
-   "venue": {
-    "slug": "hancock-whitney-stadium",
-    "name": "Hancock Whitney Stadium",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilecountyal.gov/community_events/events/2026-ahsaa-boys-football-state-championships-2026-12-02-cloned",
-   "source": {
-    "name": "Mobile County community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
-   "id": 342,
-   "series_slug": "growth-alliance-task-force",
-   "title": "Growth Alliance Task Force",
-   "start": "2026-12-01T12:00:00-06:00",
-   "end": "2026-12-01T13:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "mobile-chamber",
-    "name": "Mobile Chamber",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://my.mobilechamber.com/boacalendar/Details/growth-alliance-task-force-1588189?sourceTypeId=Hub",
-   "source": {
-    "name": "Mobile Chamber",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
   },
   {
    "id": 1980,

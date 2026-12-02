@@ -2731,6 +2731,11 @@
       "permanent": true
     },
     {
+      "source": "/events/bartenders-in-bars-doing-comedy(/)?",
+      "destination": "/venues/crescent-theater/",
+      "permanent": true
+    },
+    {
       "source": "/contact(/)?",
       "destination": "/about/",
       "permanent": true
