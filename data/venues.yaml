@@ -1161,7 +1161,7 @@
 
 - slug: murphy-high-school
   name: Murphy High School
-  aliases: ["Murphy High School"]
+  aliases: ["Murphy High School", "100 South Carlen Street, Mobile, AL"]
   domains: []
   address: "100 South Carlen St"
   city: Mobile
@@ -1231,7 +1231,7 @@
 
 - slug: escatawpa-hollow-park-campground
   name: Escatawpa Hollow Park & Campground
-  aliases: ["Escatawpa Hollow Park & Campground"]
+  aliases: ["Escatawpa Hollow Park & Campground", "Escatawpa Hollow Park"]
   domains: []
   address: "15551-B Moffett Road"
   city: Wilmer
@@ -2798,7 +2798,7 @@
 
 - slug: christ-united-methodist-church
   name: Christ United Methodist Church
-  aliases: ["Christ United Methodist Church"]
+  aliases: ["Christ United Methodist Church", "Christ United"]
   domains: []
   address: "6101 Grelot Rd"
   city: Mobile
@@ -2885,7 +2885,7 @@
 
 - slug: tillmans-corner-community-center
   name: Tillman's Corner Community Center
-  aliases: ["Tillman's Corner Community Center"]
+  aliases: ["Tillman's Corner Community Center", "5055 Carol Plantation Road"]
   domains: []
   address: "5055 Carol Plantation Rd"
   city: Mobile
@@ -2950,7 +2950,7 @@
 
 - slug: wc-griggs-elementary-school
   name: W.C. Griggs Elementary School
-  aliases: ["W.C. Griggs Elementary School"]
+  aliases: ["W.C. Griggs Elementary School", "6001 Three Notch Rd, Mobile, AL"]
   domains: []
   address: "6001 Three Notch Rd"
   city: Mobile
@@ -3036,3 +3036,56 @@
   zip: "36526"
   regions: [mobile]
   notes: "Olde Towne Daphne's Main Street; the city's Christmas parade and other street events route along it."
+
+- slug: dog-days-barkery
+  name: Dog Days Barkery
+  aliases: ["Dog Days Barkery"]
+  domains: []
+  address: "5552 Old Shell Rd, Suite A"
+  city: Mobile
+  state: AL
+  zip: "36608"
+  regions: [mobile]
+  notes: "Pet bakery near USA's campus; grain-free treats plus natural pet food and supplies."
+
+- slug: carpe-diem-coffee-tea-co
+  name: Carpe Diem Coffee & Tea Co.
+  aliases: ["Carpe Diem Coffee & Tea Co.", "Carpe Diem Coffee"]
+  domains: []
+  address: "4072 Old Shell Rd"
+  city: Mobile
+  state: AL
+  zip: "36608"
+  regions: [mobile]
+  notes: "Coffee shop in College Park, across from Spring Hill College."
+
+- slug: james-seals-community-center
+  name: James M. Seals, Jr. Community Center
+  aliases: ["James M. Seals Jr. Community Center", "James Seals Community Center", "Seals Community Center"]
+  domains: []
+  address: "540 Texas St"
+  city: Mobile
+  state: AL
+  zip: "36603"
+  regions: [mobile]
+
+- slug: alba-middle-school
+  name: Peter F. Alba Middle School
+  aliases: ["Alba Middle School", "Peter F. Alba Middle School"]
+  domains: []
+  address: "14180 S Wintzell Ave"
+  city: Bayou La Batre
+  state: AL
+  zip: "36509"
+  regions: [mobile]
+
+- slug: sweet-meltdown-loxley
+  name: Sweet Meltdown Loxley
+  aliases: ["Sweet Meltdown Loxley", "Sweet Meltdown"]
+  domains: []
+  address: "2127 N Hickory St"
+  city: Loxley
+  state: AL
+  zip: "36551"
+  regions: [coastal]
+  notes: "Ice cream and candy shop; second location of the Elberta original."

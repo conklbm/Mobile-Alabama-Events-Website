@@ -24,6 +24,11 @@ merge:
   - [1837, 1015] # Central Midtown's Second Saturday Market, Dec 12 2026: visit-mobile's themed "Holiday Market and Open House" naming + the generic recurring-series duplicate, same monthly market at 1260 Dauphin St (county calendar confirms the Dec 2025 edition ran as "Holiday Open House and Market" on that month's second Saturday too)
   # 2026-11-26, issue #29:
   - [1085, 1995]  # Trae Crowder, Crescent Theater, Jan 8 2027: mobile-county's "Two Shows" (7pm+9pm) is the same booking as downtown-mobile-alliance's "Early Show" (7pm) duplicate, same pattern as the prior weeks' merges for this recurring booking
+  # 2026-12-04, issue #31:
+  - [1836, 2138]  # Bragg-Mitchell Mansion Christmas Open House, Dec 11: venue's own themed listing + mobile-county's generic "Historic Christmas Open House" duplicate, same event
+  - [1837, 2137]  # Central Midtown market, Dec 12: already-kept canonical id (prior merge note confirms the Dec 2025 edition ran as "Holiday Open House and Market" too) + this year's holiday-themed duplicate of the same monthly market
+  - [617, 2150]   # South Alabama Women's Basketball vs App State, New Year's: USA's own branded listing + visit-mobile's generic duplicate, same game
+  - [2082, 2008]  # South Alabama Women's Basketball vs Louisiana (Lafayette): USA's own "Student Appreciation/Greek Night" listing + generic "Louisiana Lafayette Ragin Cajuns" duplicate, same opponent/sport
 #  - [1234, 5678]
 
 # Force an occurrence onto a series (by occurrence id -> series slug).
@@ -49,6 +54,8 @@ never_merge:
   - [1774, 1193] # Pensacola Children's Chorus, Dec 12: "Cocoa with Santa ticket add on" is a separate add-on ticket product, not a duplicate of the "Christmas on the Coast" program itself
   # 2026-11-26, issue #29:
   - [2009, 2008]  # USA basketball: Men's vs Louisiana Monroe and Women's vs Louisiana Lafayette are different teams and different opponents
+  # 2026-12-04, issue #31:
+  - [2079, 2078]  # South Alabama Softball vs Middle Tennessee and vs West Georgia are different opponents
 
 # Confirm cancellation (occurrence id) — removes it from the site.
 cancelled:
