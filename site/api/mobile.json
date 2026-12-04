@@ -1,6 +1,6 @@
 {
  "region": "mobile",
- "generated": "2026-12-03T12:23:13Z",
+ "generated": "2026-12-04T07:08:41Z",
  "events": [
   {
    "id": 620,
@@ -199,134 +199,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 1176,
-   "series_slug": "crescent-comedy-workshop-crescent-theater",
-   "title": "Crescent Comedy Workshop",
-   "start": "2026-12-02T17:30:00-06:00",
-   "end": "2026-12-02T20:30:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts",
-    "community"
-   ],
-   "venue": {
-    "slug": "crescent-theater",
-    "name": "Crescent Theater",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "$2.06",
-   "ticket_url": "https://www.ticketweb.com/event/crescent-comedy-workshop-crescent-theater-tickets/15049643",
-   "info_url": "https://www.mobilearts.org/community-calendar-2",
-   "source": {
-    "name": "Mobile Arts Council community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 2
-  },
-  {
-   "id": 1311,
-   "series_slug": "satsuma-christmas-tree-lighting",
-   "title": "Satsuma Christmas Tree Lighting",
-   "start": "2026-12-02T17:30:00-06:00",
-   "end": "2026-12-02T19:30:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "satsuma-city-hall",
-    "name": "Satsuma City Hall",
-    "city": "Satsuma",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-satsuma-christmas-tree-lighting-2026-12-02",
-   "source": {
-    "name": "Mobile County community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
-   "id": 480,
-   "series_slug": "tap-meet-up",
-   "title": "TAP Meet-up",
-   "start": "2026-12-02T18:00:00-06:00",
-   "end": "2026-12-02T20:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "ac-satellite",
-    "name": "AC Satellite",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.alabamacontemporary.org/events/tap-meet-up/",
-   "source": {
-    "name": "Alabama Contemporary Art Center",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1009,
-   "series_slug": "crescent-theater-crescent-comedy-chaos",
-   "title": "Crescent Comedy Chaos",
-   "start": "2026-12-02T20:00:00-06:00",
-   "end": "2026-12-02T22:00:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts"
-   ],
-   "venue": {
-    "slug": "crescent-theater",
-    "name": "Crescent Theater",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "$8.76",
-   "ticket_url": "https://www.ticketweb.com/event/crescent-comedy-chaos-crescent-theater-tickets/15049543",
-   "info_url": "https://www.downtownmobile.org/event/crescent-comedy-chaos-2/",
-   "source": {
-    "name": "Downtown Mobile Alliance",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/11/chaos-dec2.png",
-    "credit": "Downtown Mobile Alliance"
-   },
-   "curation_score": 1,
-   "independent_source_count": 3
-  },
-  {
    "id": 1827,
    "series_slug": "a-christmas-carol-multiple-performances",
    "title": "'A Christmas Carol' (Multiple Performances)",
@@ -425,41 +297,6 @@
    },
    "curation_score": 0,
    "independent_source_count": 0
-  },
-  {
-   "id": 557,
-   "series_slug": "make-take-art",
-   "title": "Make & Take Art",
-   "start": "2026-12-03T15:00:00-06:00",
-   "end": "2026-12-03T16:30:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family",
-    "arts"
-   ],
-   "venue": {
-    "slug": "mobile-museum-of-art",
-    "name": "Mobile Museum of Art",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilemuseumofart.com/event/make-take-art-7-2/2026-12-03/",
-   "source": {
-    "name": "Mobile Museum of Art",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.mobilemuseumofart.com/wp-content/uploads/2025/02/free-make-Take.png",
-    "credit": "Mobile Museum of Art"
-   },
-   "curation_score": 0,
-   "independent_source_count": 1
   },
   {
    "id": 1977,
@@ -891,6 +728,37 @@
     "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Fooees-Fest_CB1422B9-08F1-0845-240A4D5BAEACB412_cb2ebfe1-f98a-9779-797870307cab5b21.jpg",
     "credit": "Visit Mobile"
    },
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2145,
+   "series_slug": "holiday-art-sale",
+   "title": "Holiday Art Sale",
+   "start": "2026-12-04T08:00:00-06:00",
+   "end": "2026-12-04T16:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts"
+   ],
+   "venue": {
+    "slug": "university-of-south-alabama",
+    "name": "University of South Alabama",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-2026-holiday-art-sale-2026-11-23",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
    "curation_score": 1,
    "independent_source_count": 1
   },
@@ -1500,9 +1368,9 @@
    },
    "price": "",
    "ticket_url": "",
-   "info_url": "https://www.mobile.org/event/christmas-at-africatown-heritage-house/24508/",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-christmas-at-the-africatown-heritage-house-2026-12-05",
    "source": {
-    "name": "Visit Mobile",
+    "name": "Mobile County community calendar",
     "tier": "C",
     "redistributable": false
    },
@@ -1510,8 +1378,8 @@
     "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/AHH-Christmas_8EA4FAE3-975C-EF27-8DD0158CB0072D5A_8ea8b73d-bd15-2163-f8b30b2ac2d6a43f.jpg",
     "credit": "Visit Mobile"
    },
-   "curation_score": 1,
-   "independent_source_count": 1
+   "curation_score": 2,
+   "independent_source_count": 2
   },
   {
    "id": 2005,
@@ -1534,9 +1402,9 @@
    },
    "price": "",
    "ticket_url": "",
-   "info_url": "https://www.mobile.org/event/holiday-homes-tour/24476/",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/holiday-homes-tour-2026-12-05",
    "source": {
-    "name": "Visit Mobile",
+    "name": "Mobile County community calendar",
     "tier": "C",
     "redistributable": false
    },
@@ -1544,8 +1412,8 @@
     "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Oakleigh-Christmas_C75B3181-E412-47B8-0540C607B2DC4B0C_c76364f6-f32e-f082-6c29a586863baddd.jpg",
     "credit": "Visit Mobile"
    },
-   "curation_score": 1,
-   "independent_source_count": 1
+   "curation_score": 2,
+   "independent_source_count": 2
   },
   {
    "id": 2010,
@@ -1712,6 +1580,37 @@
     "url": "https://i0.wp.com/themobmom.com/wp-content/uploads/2026/11/912605592_1762052399256880_5411575422521282503_n.jpg?fit=960%2C541&ssl=1",
     "credit": "The Mob Mom"
    },
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2143,
+   "series_slug": "holiday-5k-10k-and-half-marathon",
+   "title": "Holiday 5K, 10K and Half Marathon",
+   "start": "2026-12-05T08:00:00-06:00",
+   "end": "2026-12-05T11:00:00-06:00",
+   "all_day": false,
+   "category": "active",
+   "categories": [
+    "active"
+   ],
+   "venue": {
+    "slug": "medal-of-honor-park",
+    "name": "Medal of Honor Park",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-holiday-5k-10k-and-half-marathon-2026-12-05",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
    "curation_score": 1,
    "independent_source_count": 1
   },
@@ -1997,6 +1896,41 @@
    },
    "image": {
     "url": "https://i0.wp.com/themobmom.com/wp-content/uploads/2026/11/910785514_3068270290010371_3152317230667994062_n.jpg?fit=960%2C540&ssl=1",
+    "credit": "The Mob Mom"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2126,
+   "series_slug": "little-tikes-jump",
+   "title": "Little Tikes Jump",
+   "start": "2026-12-05T09:35:00-06:00",
+   "end": "2026-12-05T11:05:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family",
+    "active"
+   ],
+   "venue": {
+    "slug": "pump-it-up-mobile",
+    "name": "Pump It Up Mobile",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.pumpitupparty.com/mobile-al/calendar/",
+   "source": {
+    "name": "The Mob Mom",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://i0.wp.com/themobmom.com/wp-content/uploads/2025/08/pump-it-up-little-tikes.jpg?fit=960%2C540&ssl=1",
     "credit": "The Mob Mom"
    },
    "curation_score": 1,
@@ -2426,6 +2360,75 @@
    "independent_source_count": 1
   },
   {
+   "id": 2128,
+   "series_slug": "saturday-with-st-nick",
+   "title": "Saturday with St. Nick",
+   "start": "2026-12-05T12:00:00-06:00",
+   "end": "2026-12-05T14:00:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family",
+    "nightlife"
+   ],
+   "venue": {
+    "slug": "pops-midtown",
+    "name": "Pop's Midtown",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://themobmom.com/event/saturday-with-st-nick/",
+   "source": {
+    "name": "The Mob Mom",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://i0.wp.com/themobmom.com/wp-content/uploads/2026/12/saturday-with-st-nick.jpg?fit=960%2C960&ssl=1",
+    "credit": "The Mob Mom"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2129,
+   "series_slug": "cookie-fun-open-jump",
+   "title": "Cookie Fun Open Jump",
+   "start": "2026-12-05T12:30:00-06:00",
+   "end": "2026-12-05T14:00:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family"
+   ],
+   "venue": {
+    "slug": "pump-it-up-mobile",
+    "name": "Pump It Up Mobile",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.pumpitupparty.com/mobile-al/calendar/",
+   "source": {
+    "name": "The Mob Mom",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://i0.wp.com/themobmom.com/wp-content/uploads/2026/01/cookie-fun-open-jump.jpg?fit=960%2C540&ssl=1",
+    "credit": "The Mob Mom"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
    "id": 559,
    "series_slug": "holiday-market-open-house",
    "title": "Mobile Museum of Art's Holiday Market & Open House",
@@ -2457,8 +2460,8 @@
     "url": "https://www.mobilemuseumofart.com/wp-content/uploads/2026/04/MMoA-Holiday-Market-Header-web.png",
     "credit": "Mobile Museum of Art"
    },
-   "curation_score": 2,
-   "independent_source_count": 2
+   "curation_score": 4,
+   "independent_source_count": 4
   },
   {
    "id": 962,
@@ -2627,6 +2630,40 @@
    "independent_source_count": 1
   },
   {
+   "id": 2130,
+   "series_slug": "pop-and-jump",
+   "title": "Pop & Jump at Pump It Up",
+   "start": "2026-12-05T15:25:00-06:00",
+   "end": "2026-12-05T17:05:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family"
+   ],
+   "venue": {
+    "slug": "pump-it-up-mobile",
+    "name": "Pump It Up Mobile",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.pumpitupparty.com/mobile-al/calendar/",
+   "source": {
+    "name": "The Mob Mom",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://i0.wp.com/themobmom.com/wp-content/uploads/2026/12/pop-and-jump.jpg?fit=960%2C540&ssl=1",
+    "credit": "The Mob Mom"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
    "id": 1987,
    "series_slug": "dauphin-island-cookie-cookoff",
    "title": "Dauphin Island Cookie Cookoff",
@@ -2661,7 +2698,7 @@
   {
    "id": 1979,
    "series_slug": "carols-cocoa-cookies",
-   "title": "Carols, Cocoa, & Cookies",
+   "title": "Carols, Cocoa & Cookies",
    "start": "2026-12-05T16:30:00-06:00",
    "end": "2026-12-05T18:00:00-06:00",
    "all_day": false,
@@ -2686,9 +2723,12 @@
     "tier": "C",
     "redistributable": false
    },
-   "image": null,
-   "curation_score": 1,
-   "independent_source_count": 1
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/11.24.26-FINAL-DRAFT-3-_CFEC51DE-EB4E-F49F-4FAA47FD7818E32C_cff59a6c-0520-90e6-f5277c6177003bea.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 2,
+   "independent_source_count": 2
   },
   {
    "id": 643,
@@ -3049,6 +3089,71 @@
    "independent_source_count": 1
   },
   {
+   "id": 2155,
+   "series_slug": "holiday-market-at-spring-hill-college",
+   "title": "Holiday Market at Spring Hill College",
+   "start": "2026-12-06T00:00:00-06:00",
+   "end": "2026-12-06T23:59:59-06:00",
+   "all_day": true,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "spring-hill-college",
+    "name": "Spring Hill College",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobile.org/event/holiday-market-at-spring-hill-college/24531/",
+   "source": {
+    "name": "Visit Mobile",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Spring-Hill-College_F516A88E-0D24-A18E-6BCB055386C9CE43_f522718e-c4f4-2c23-70f2ad3c872220a5.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2159,
+   "series_slug": "a-very-merry-coastal-grinchmas",
+   "title": "A Very Merry Coastal Grinchmas",
+   "start": "2026-12-06T00:00:00-06:00",
+   "end": "2026-12-06T23:59:59-06:00",
+   "all_day": true,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "gulf-state-park",
+    "name": "Gulf State Park",
+    "city": "Gulf Shores",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.gulfshores.com/events-calendar/annual-events-and-festivals/a-very-merry-coastal-grinchmas/",
+   "source": {
+    "name": "Gulf Shores & Orange Beach Tourism (festivals)",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
    "id": 665,
    "series_slug": "santa-drop-at-flora-bama",
    "title": "Santa Drop At Flora-Bama",
@@ -3175,6 +3280,41 @@
     "redistributable": false
    },
    "image": null,
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2132,
+   "series_slug": "the-market-at-the-pillars-2026",
+   "title": "The Market at The Pillars 2026",
+   "start": "2026-12-06T11:00:00-06:00",
+   "end": "2026-12-06T15:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community",
+    "sports"
+   ],
+   "venue": {
+    "slug": "the-pillars-mobile",
+    "name": "The Pillars Mobile",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://themobmom.com/event/the-market-at-the-pillars-2026-8/",
+   "source": {
+    "name": "The Mob Mom",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://i0.wp.com/themobmom.com/wp-content/uploads/2026/05/the-pillars-market.jpg?fit=960%2C541&ssl=1",
+    "credit": "The Mob Mom"
+   },
    "curation_score": 1,
    "independent_source_count": 1
   },
@@ -3631,6 +3771,38 @@
    "independent_source_count": 1
   },
   {
+   "id": 2142,
+   "series_slug": "the-polar-express-experience",
+   "title": "The Polar Express Experience",
+   "start": "2026-12-09T10:00:00-06:00",
+   "end": "2026-12-09T12:00:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family",
+    "arts"
+   ],
+   "venue": {
+    "slug": "ben-may-main-library",
+    "name": "Ben May Main Library",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-the-polar-express-experience-2026-12-09",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
    "id": 1982,
    "series_slug": "learning-lunch-featuring-cart-blackwell",
    "title": "Learning Lunch Featuring Cart Blackwell",
@@ -3832,6 +4004,40 @@
    "independent_source_count": 3
   },
   {
+   "id": 2157,
+   "series_slug": "mobile-harbor-cruise-featuring-the-uss-enterprise-historic-blakeley-state-park",
+   "title": "Mobile Harbor Cruise featuring the USS Enterprise",
+   "start": "2026-12-10T00:00:00-06:00",
+   "end": "2026-12-10T23:59:59-06:00",
+   "all_day": true,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "blakeley-state-park",
+    "name": "Historic Blakeley State Park",
+    "city": "Spanish Fort",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobile.org/event/mobile-harbor-cruise-featuring-the-uss-enterprise/24533/",
+   "source": {
+    "name": "Visit Mobile",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/USS-Ent._31702DA8-0152-7B8B-2F1E5A33583DC043_317217f6-08e4-419c-6cd8f8c07ab5de44.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
    "id": 563,
    "series_slug": "toddler-time",
    "title": "Toddler Time",
@@ -3984,7 +4190,7 @@
    },
    "price": "",
    "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-3/2026-12-10/",
+   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-3-2/2026-12-10/",
    "source": {
     "name": "92ZEW",
     "tier": "C",
@@ -4157,6 +4363,40 @@
    "independent_source_count": 1
   },
   {
+   "id": 2025,
+   "series_slug": "la-ai-meetup",
+   "title": "LA-AI Meetup",
+   "start": "2026-12-11T15:30:00-06:00",
+   "end": "2026-12-11T17:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "innovation-portal",
+    "name": "Innovation Portal",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.innovation-portal.com/event/la-ai-meetup-2-4/2026-12-11/",
+   "source": {
+    "name": "Innovation Portal",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.innovation-portal.com/wp-content/uploads/2024/03/IP_Meetup-2-28-25-copy-scaled.png",
+    "credit": "Innovation Portal"
+   },
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 1660,
    "series_slug": "daphnes-movie-night-in-the-park-2026",
    "title": "Daphne’s Movie Night in the Park 2026",
@@ -4281,18 +4521,18 @@
    },
    "price": "",
    "ticket_url": "",
-   "info_url": "https://www.mobilemuseumofart.com/event/holiday-member-guest-2026/",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-mmoa-2nd-annual-holiday-member-guest-social-2026-12-11",
    "source": {
-    "name": "Mobile Museum of Art",
-    "tier": "A",
+    "name": "Mobile County community calendar",
+    "tier": "C",
     "redistributable": false
    },
    "image": {
     "url": "https://www.mobilemuseumofart.com/wp-content/uploads/2026/10/HMGS2026-Horizontal-web.png",
     "credit": "Mobile Museum of Art"
    },
-   "curation_score": 1,
-   "independent_source_count": 2
+   "curation_score": 2,
+   "independent_source_count": 3
   },
   {
    "id": 1662,
@@ -4683,6 +4923,108 @@
     "redistributable": false
    },
    "image": null,
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2149,
+   "series_slug": "animal-adoption-event",
+   "title": "Animal Adoption Event",
+   "start": "2026-12-12T00:00:00-06:00",
+   "end": "2026-12-12T23:59:59-06:00",
+   "all_day": true,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "blakeley-state-park",
+    "name": "Historic Blakeley State Park",
+    "city": "Spanish Fort",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobile.org/event/animal-adoption-event/24537/",
+   "source": {
+    "name": "Visit Mobile",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Blakeley-Animal-Adoption_33AEC0BF-FAF6-7D9B-7C62E43E49DE4611_33b0a095-b12f-fcd5-1573e4f31e00f548.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2152,
+   "series_slug": "christmas-at-blakeley",
+   "title": "Christmas at Blakeley",
+   "start": "2026-12-12T00:00:00-06:00",
+   "end": "2026-12-12T23:59:59-06:00",
+   "all_day": true,
+   "category": "family",
+   "categories": [
+    "family"
+   ],
+   "venue": {
+    "slug": "blakeley-state-park",
+    "name": "Historic Blakeley State Park",
+    "city": "Spanish Fort",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobile.org/event/christmas-at-blakeley/24534/",
+   "source": {
+    "name": "Visit Mobile",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Christmas-at-Blakeley_33842AA6-E5DE-1467-183F235D77E65672_33a3f94a-0d5e-b6a6-df8bb317ead24163.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2153,
+   "series_slug": "guided-tour-the-site-of-old-mobile-alabama-s-first-european-settlement",
+   "title": "Guided Tour the Site of Old Mobile: Alabama's First European Settlement",
+   "start": "2026-12-12T00:00:00-06:00",
+   "end": "2026-12-12T23:59:59-06:00",
+   "all_day": true,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "blakeley-state-park",
+    "name": "Historic Blakeley State Park",
+    "city": "Spanish Fort",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobile.org/event/guided-tour-the-site-of-old-mobile%3a-alabamas-first-european-settlement/24536/",
+   "source": {
+    "name": "Visit Mobile",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Old-Mobile_3199F4D2-099F-E305-F04ABB3391ACAD36_319c56a6-aca9-6222-f152c964f094b82d.jpg",
+    "credit": "Visit Mobile"
+   },
    "curation_score": 1,
    "independent_source_count": 1
   },
@@ -5311,6 +5653,37 @@
    "independent_source_count": 1
   },
   {
+   "id": 2037,
+   "series_slug": "lulu-s-lighted-boat-parade-new-route",
+   "title": "LuLu's Lighted Boat Parade (New Route)",
+   "start": "2026-12-12T17:00:00-06:00",
+   "end": "2026-12-12T19:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=8224",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 1666,
    "series_slug": "santa-at-eastern-shore-centre",
    "title": "All is Bright at Eastern Shore Centre",
@@ -5410,6 +5783,37 @@
    },
    "image": null,
    "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2139,
+   "series_slug": "killer-beaz-operation-holly-jolly-christmas",
+   "title": "Killer Beaz 'Operation: Holly Jolly Christmas'",
+   "start": "2026-12-12T18:30:00-06:00",
+   "end": "2026-12-12T21:30:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "american-legion-post-250",
+    "name": "American Legion Post 250",
+    "city": "Theodore",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/killer-beaz-operation-holly-jolly-christmas-2026-12-12",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
    "independent_source_count": 1
   },
   {
@@ -5579,6 +5983,37 @@
    "independent_source_count": 1
   },
   {
+   "id": 2141,
+   "series_slug": "an-evening-with-sugarcane-jane",
+   "title": "An Evening with Sugarcane Jane",
+   "start": "2026-12-12T20:00:00-06:00",
+   "end": "2026-12-12T21:30:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "the-peoples-room-of-mobile",
+    "name": "The People's Room of Mobile",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-an-evening-with-sugarcane-jane-2026-12-12",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
    "id": 1766,
    "series_slug": "nighttime-with-carson-taylor-crescent-theater",
    "title": "Nighttime with Carson Taylor",
@@ -5612,6 +6047,38 @@
    },
    "curation_score": 2,
    "independent_source_count": 3
+  },
+  {
+   "id": 2091,
+   "series_slug": "the-afterhours-open-mic",
+   "title": "THE AFTERHOURS OPEN MIC",
+   "start": "2026-12-12T21:30:00-06:00",
+   "end": "2026-12-13T00:30:00-06:00",
+   "all_day": false,
+   "category": "music",
+   "categories": [
+    "music",
+    "arts"
+   ],
+   "venue": {
+    "slug": "crescent-theater",
+    "name": "Crescent Theater",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "$2.06",
+   "ticket_url": "https://www.ticketweb.com/event/the-afterhours-open-mic-crescent-theater-tickets/15089743",
+   "info_url": "https://www.ticketweb.com/event/the-afterhours-open-mic-crescent-theater-tickets/15089743",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
   },
   {
    "id": 2001,
@@ -5971,9 +6438,12 @@
     "tier": "B",
     "redistributable": false
    },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Holiday-puppets_C4C050F5-9544-E045-8CC7BA78847F5A4B_c4c342b6-a3b6-f3fb-c6e1401b57db5abf.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 1,
+   "independent_source_count": 2
   },
   {
    "id": 1983,
@@ -6072,20 +6542,19 @@
    "independent_source_count": 1
   },
   {
-   "id": 302,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2026-12-15T19:00:00-06:00",
-   "end": "2026-12-15T22:00:00-06:00",
+   "id": 2026,
+   "series_slug": "prototyping-lab-3d-modeling-workshop",
+   "title": "Prototyping Lab 3D Modeling Workshop",
+   "start": "2026-12-15T16:00:00-06:00",
+   "end": "2026-12-15T17:30:00-06:00",
    "all_day": false,
-   "category": "music",
+   "category": "community",
    "categories": [
-    "music",
-    "food"
+    "community"
    ],
    "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
+    "slug": "innovation-portal",
+    "name": "Innovation Portal",
     "city": "Mobile",
     "regions": [
      "mobile"
@@ -6093,17 +6562,17 @@
    },
    "price": "",
    "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-2-2/2026-12-15/",
+   "info_url": "https://www.innovation-portal.com/event/prototyping-lab-3d-modeling-workshop-4-2/2026-12-15/",
    "source": {
-    "name": "92ZEW",
-    "tier": "C",
+    "name": "Innovation Portal",
+    "tier": "A",
     "redistributable": false
    },
    "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
+    "url": "https://www.innovation-portal.com/wp-content/uploads/2025/09/Beginner-3D-Modeling-Workshop-1-1.png",
+    "credit": "Innovation Portal"
    },
-   "curation_score": 1,
+   "curation_score": 0,
    "independent_source_count": 1
   },
   {
@@ -6332,6 +6801,40 @@
    "independent_source_count": 1
   },
   {
+   "id": 2092,
+   "series_slug": "92zew-allstar-christmas-jam",
+   "title": "92ZEW Allstar Christmas Jam",
+   "start": "2026-12-16T19:30:00-06:00",
+   "end": "2026-12-16T22:30:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family"
+   ],
+   "venue": {
+    "slug": "soul-kitchen",
+    "name": "Soul Kitchen Music Hall",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketweb.com/event/92zew-allstar-christmas-jam-soul-kitchen-tickets/15078603",
+   "info_url": "https://www.ticketweb.com/event/92zew-allstar-christmas-jam-soul-kitchen-tickets/15078603",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://92zew.net/wp-content/uploads/2026/11/Xmas-Jam-2026-feat-346-x-245-px.jpg",
+    "credit": "92ZEW"
+   },
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 1016,
    "series_slug": "crescent-theater-crescent-comedy-chaos",
    "title": "Crescent Comedy Chaos",
@@ -6534,41 +7037,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 371,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2026-12-17T19:00:00-06:00",
-   "end": "2026-12-17T22:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music",
-    "food"
-   ],
-   "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-3/2026-12-17/",
-   "source": {
-    "name": "92ZEW",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
    "id": 1937,
    "series_slug": "stagner-s-showcase-feat-justin-stagner",
    "title": "Stagner’s Showcase feat. Justin Stagner & Friends",
@@ -6601,6 +7069,37 @@
    },
    "curation_score": 2,
    "independent_source_count": 3
+  },
+  {
+   "id": 2140,
+   "series_slug": "christmas-concert-featuring-mobile-symphonic-pops",
+   "title": "Christmas Concert Featuring Mobile Symphonic Pops",
+   "start": "2026-12-17T19:00:00-06:00",
+   "end": "2026-12-17T21:00:00-06:00",
+   "all_day": false,
+   "category": "music",
+   "categories": [
+    "music"
+   ],
+   "venue": {
+    "slug": "mary-g-montgomery-high-school",
+    "name": "Mary G. Montgomery High School",
+    "city": "Semmes",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-semmes-christmas-concert-2026-12-17",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
+   "independent_source_count": 1
   },
   {
    "id": 1018,
@@ -6662,40 +7161,6 @@
    },
    "image": null,
    "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 372,
-   "series_slug": "2nd-annual-jacob-hall-memorial-jam",
-   "title": "2nd Annual Jacob Hall Memorial Jam",
-   "start": "2026-12-18T18:00:00-06:00",
-   "end": "2026-12-18T21:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music"
-   ],
-   "venue": {
-    "slug": "downtown-fairhope",
-    "name": "Downtown Fairhope",
-    "city": "Fairhope",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/2nd-annual-jacob-hall-memorial-jam/",
-   "source": {
-    "name": "92ZEW",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/06/jacob-hall-jam-2-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 1,
    "independent_source_count": 1
   },
   {
@@ -7197,10 +7662,42 @@
    "independent_source_count": 0
   },
   {
+   "id": 2093,
+   "series_slug": "it-s-a-wonderful-life",
+   "title": "It's a Wonderful Life",
+   "start": "2026-12-20T14:00:00-06:00",
+   "end": "2026-12-20T17:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts",
+    "family"
+   ],
+   "venue": {
+    "slug": "crescent-theater",
+    "name": "Crescent Theater",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "$12.15-14.41",
+   "ticket_url": "https://www.ticketweb.com/event/its-a-wonderful-life-crescent-theater-tickets/15088843",
+   "info_url": "https://www.ticketweb.com/event/its-a-wonderful-life-crescent-theater-tickets/15088843",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 1978,
    "series_slug": "christmas-and-all-that-jazz",
    "title": "Christmas and All That Jazz",
-   "start": "2026-12-20T16:30:00-06:00",
+   "start": "2026-12-20T16:00:00-06:00",
    "end": "2026-12-20T19:00:00-06:00",
    "all_day": false,
    "category": "music",
@@ -7224,9 +7721,12 @@
     "tier": "C",
     "redistributable": false
    },
-   "image": null,
-   "curation_score": 1,
-   "independent_source_count": 1
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/11.24.26-FINAL-DRAFT-1-_CF90B140-CF1B-2894-01FD418C7BFDE72D_cf935bea-d17a-2a6b-1a4f4cec7ca68ce0.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 2,
+   "independent_source_count": 2
   },
   {
    "id": 1626,
@@ -7481,41 +7981,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 373,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2026-12-22T19:00:00-06:00",
-   "end": "2026-12-22T22:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music",
-    "food"
-   ],
-   "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-2-2/2026-12-22/",
-   "source": {
-    "name": "92ZEW",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
    "id": 645,
    "series_slug": "holiday-extravaganza",
    "title": "Holiday Extravaganza",
@@ -7681,6 +8146,38 @@
    "independent_source_count": 1
   },
   {
+   "id": 2094,
+   "series_slug": "it-s-a-wonderful-life",
+   "title": "It's a Wonderful Life",
+   "start": "2026-12-24T14:00:00-06:00",
+   "end": "2026-12-24T17:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts",
+    "family"
+   ],
+   "venue": {
+    "slug": "crescent-theater",
+    "name": "Crescent Theater",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "$12.15-14.41",
+   "ticket_url": "https://www.ticketweb.com/event/its-a-wonderful-life-crescent-theater-tickets/15088943",
+   "info_url": "https://www.ticketweb.com/event/its-a-wonderful-life-crescent-theater-tickets/15088943",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 1484,
    "series_slug": "christmas-eve-dinner-at-le-moynes-chophouse",
    "title": "Christmas Eve Dinner at Le Moyne’s Chophouse",
@@ -7714,41 +8211,6 @@
    },
    "curation_score": 2,
    "independent_source_count": 2
-  },
-  {
-   "id": 426,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2026-12-24T19:00:00-06:00",
-   "end": "2026-12-24T22:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music",
-    "food"
-   ],
-   "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-3/2026-12-24/",
-   "source": {
-    "name": "92ZEW",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
   },
   {
    "id": 1491,
@@ -7979,6 +8441,40 @@
    "independent_source_count": 1
   },
   {
+   "id": 2095,
+   "series_slug": "blink-floyd-2-0",
+   "title": "Blink Floyd 2.0",
+   "start": "2026-12-26T19:00:00-06:00",
+   "end": "2026-12-26T22:00:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family"
+   ],
+   "venue": {
+    "slug": "crescent-theater",
+    "name": "Crescent Theater",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "$33.36",
+   "ticket_url": "https://www.ticketweb.com/event/blink-floyd-20-crescent-theater-tickets/15080943",
+   "info_url": "https://www.ticketweb.com/event/blink-floyd-20-crescent-theater-tickets/15080943",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Blink_61F9904F-966F-D7F7-9A734298844D1D81_61fb6bbd-018f-7684-aa27902ea02a2285.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 1,
+   "independent_source_count": 2
+  },
+  {
    "id": 1993,
    "series_slug": "2026-gulf-coast-holiday-high-school-basketball-classic",
    "title": "2026 Gulf Coast Holiday High School Basketball Classic",
@@ -8175,41 +8671,6 @@
    },
    "image": null,
    "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 427,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2026-12-29T19:00:00-06:00",
-   "end": "2026-12-29T22:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music",
-    "food"
-   ],
-   "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-2-2/2026-12-29/",
-   "source": {
-    "name": "92ZEW",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 1,
    "independent_source_count": 1
   },
   {
@@ -8445,6 +8906,68 @@
    "independent_source_count": 1
   },
   {
+   "id": 2160,
+   "series_slug": "reelin-in-the-new-year",
+   "title": "Reelin in the New Year",
+   "start": "2026-12-31T00:00:00-06:00",
+   "end": "2026-12-31T23:59:59-06:00",
+   "all_day": true,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "the-wharf-amphitheater",
+    "name": "The Wharf Amphitheater",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.gulfshores.com/events-calendar/annual-events-and-festivals/reelin-in-the-new-year-0/",
+   "source": {
+    "name": "Gulf Shores & Orange Beach Tourism (festivals)",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2161,
+   "series_slug": "kids-confetti-drop-presented-by-beachball-properties",
+   "title": "Kids Confetti Drop presented by Beachball Properties",
+   "start": "2026-12-31T00:00:00-06:00",
+   "end": "2026-12-31T23:59:59-06:00",
+   "all_day": true,
+   "category": "family",
+   "categories": [
+    "family"
+   ],
+   "venue": {
+    "slug": "the-wharf-amphitheater",
+    "name": "The Wharf Amphitheater",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.gulfshores.com/events-calendar/annual-events-and-festivals/kids-confetti-drop-presented-by-beachball-properties/",
+   "source": {
+    "name": "Gulf Shores & Orange Beach Tourism (festivals)",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
    "id": 668,
    "series_slug": "flora-bama-s-new-year-s-eve-bash",
    "title": "Flora-Bama's New Year's Eve Bash",
@@ -8540,41 +9063,6 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 0
-  },
-  {
-   "id": 679,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2026-12-31T19:00:00-06:00",
-   "end": "2026-12-31T22:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music",
-    "food"
-   ],
-   "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-3/2026-12-31/",
-   "source": {
-    "name": "92ZEW",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
   },
   {
    "id": 1941,
@@ -8837,7 +9325,7 @@
   {
    "id": 1292,
    "series_slug": "moneybagg-yo",
-   "title": "Moneybagg Yo",
+   "title": "Moneybagg Yo-One Night Only FT. No Cap",
    "start": "2027-01-02T20:00:00-06:00",
    "end": "2027-01-02T23:00:00-06:00",
    "all_day": false,
@@ -8855,7 +9343,7 @@
    },
    "price": "",
    "ticket_url": "https://www.ticketmaster.com/moneybagg-yo-mobile-alabama-11-28-2026/event/1B00655CA6DBC7AE",
-   "info_url": "https://www.ticketmaster.com/moneybagg-yo-mobile-alabama-01-02-2027/event/1B00655CA6DBC7AE",
+   "info_url": "https://www.ticketmaster.com/moneybagg-yoone-night-only-ft-no-mobile-alabama-01-02-2027/event/1B00655CA6DBC7AE",
    "source": {
     "name": "Ticketmaster",
     "tier": "B",
@@ -9182,41 +9670,6 @@
    "independent_source_count": 0
   },
   {
-   "id": 680,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2027-01-05T19:00:00-06:00",
-   "end": "2027-01-05T22:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music",
-    "food"
-   ],
-   "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-2-2/2027-01-05/",
-   "source": {
-    "name": "92ZEW",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
    "id": 654,
    "series_slug": "beginning-acrylics-pm",
    "title": "Beginning Acrylics AM",
@@ -9372,6 +9825,41 @@
    "independent_source_count": 0
   },
   {
+   "id": 2060,
+   "series_slug": "art-lab-for-kids-ages-7-11",
+   "title": "Art Lab for Kids (Ages 7-11)",
+   "start": "2027-01-06T16:00:00-06:00",
+   "end": "2027-01-06T17:30:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family",
+    "arts"
+   ],
+   "venue": {
+    "slug": "mobile-museum-of-art",
+    "name": "Mobile Museum of Art",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilemuseumofart.com/event/art-lab-for-kids-ages-7-11-2/2027-01-06/",
+   "source": {
+    "name": "Mobile Museum of Art",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.mobilemuseumofart.com/wp-content/uploads/2026/12/tues-art.jpg",
+    "credit": "Mobile Museum of Art"
+   },
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 658,
    "series_slug": "beginning-watercolors-am",
    "title": "Beginning Watercolors PM",
@@ -9486,8 +9974,8 @@
      "mobile"
     ]
    },
-   "price": "",
-   "ticket_url": "",
+   "price": "$8.76",
+   "ticket_url": "https://www.ticketweb.com/event/crescent-comedy-chaos-crescent-theater-tickets/15085613",
    "info_url": "https://www.mobilearts.org/community-calendar-2",
    "source": {
     "name": "Mobile Arts Council community calendar",
@@ -9496,7 +9984,7 @@
    },
    "image": null,
    "curation_score": 0,
-   "independent_source_count": 1
+   "independent_source_count": 2
   },
   {
    "id": 1078,
@@ -9821,41 +10309,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 1081,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2027-01-07T19:00:00-06:00",
-   "end": "2027-01-07T22:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music",
-    "food"
-   ],
-   "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-3/2027-01-07/",
-   "source": {
-    "name": "92ZEW",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
    "id": 1820,
    "series_slug": "roman-street-3-performances",
    "title": "Roman Street (3 Performances)",
@@ -9917,6 +10370,40 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 0
+  },
+  {
+   "id": 2027,
+   "series_slug": "la-ai-meetup",
+   "title": "LA-AI Meetup",
+   "start": "2027-01-08T15:30:00-06:00",
+   "end": "2027-01-08T17:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "innovation-portal",
+    "name": "Innovation Portal",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.innovation-portal.com/event/la-ai-meetup-2-4/2027-01-08/",
+   "source": {
+    "name": "Innovation Portal",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.innovation-portal.com/wp-content/uploads/2024/03/IP_Meetup-2-28-25-copy-scaled.png",
+    "credit": "Innovation Portal"
+   },
+   "curation_score": 0,
+   "independent_source_count": 1
   },
   {
    "id": 412,
@@ -10013,6 +10500,105 @@
    },
    "curation_score": 4,
    "independent_source_count": 6
+  },
+  {
+   "id": 2096,
+   "series_slug": "the-emo-society",
+   "title": "THE EMO SOCIETY",
+   "start": "2027-01-08T22:00:00-06:00",
+   "end": "2027-01-09T01:00:00-06:00",
+   "all_day": false,
+   "category": "nightlife",
+   "categories": [
+    "nightlife"
+   ],
+   "venue": {
+    "slug": "soul-kitchen",
+    "name": "Soul Kitchen Music Hall",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "$19.77",
+   "ticket_url": "https://www.ticketweb.com/event/the-emo-society-soul-kitchen-tickets/15078623",
+   "info_url": "https://www.ticketweb.com/event/the-emo-society-soul-kitchen-tickets/15078623",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2154,
+   "series_slug": "historic-eastern-shore-cruise",
+   "title": "Historic Eastern Shore Cruise",
+   "start": "2027-01-09T00:00:00-06:00",
+   "end": "2027-01-09T23:59:59-06:00",
+   "all_day": true,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "blakeley-state-park",
+    "name": "Historic Blakeley State Park",
+    "city": "Spanish Fort",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobile.org/event/historic-eastern-shore-cruise/24538/",
+   "source": {
+    "name": "Visit Mobile",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Blakeley-Eastern-Shore_33CA29B8-044F-A93F-B7A843E81464E138_33cad346-dbbf-a97e-eb81615aaa47f1bb.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2158,
+   "series_slug": "reenactment-of-the-revolutionary-war-battle-at-the-village",
+   "title": "Reenactment of the Revolutionary War \"Battle at the Village\"",
+   "start": "2027-01-09T00:00:00-06:00",
+   "end": "2027-01-10T00:00:00-06:00",
+   "all_day": true,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "blakeley-state-park",
+    "name": "Historic Blakeley State Park",
+    "city": "Spanish Fort",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobile.org/event/reenactment-of-the-revolutionary-war-battle-at-the-village/24539/",
+   "source": {
+    "name": "Visit Mobile",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Blakeley-Reenactment_33E1AC2D-BDD3-C887-77F7C1565D09B289_34010cf7-f149-1a49-cbe17b8ba3a0074a.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
   },
   {
    "id": 1043,
@@ -10170,15 +10756,18 @@
    },
    "price": "",
    "ticket_url": "",
-   "info_url": "https://www.cityofmobile.gov/events/lighting-of-the-mardi-gras-tree-2027",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/lighting-of-the-mardi-gras-tree-and-brass-band-showcase-2027-01-09",
    "source": {
-    "name": "City of Mobile",
-    "tier": "A",
+    "name": "Mobile County community calendar",
+    "tier": "C",
     "redistributable": false
    },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Lighting-MG-Tree_C364583C-DF08-8AD9-54A3EE3AC1AD50CE_c37e396f-02f9-fece-231730904e9ce3b1.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 2,
+   "independent_source_count": 3
   },
   {
    "id": 1077,
@@ -10300,6 +10889,38 @@
    "price": "",
    "ticket_url": "https://www.ticketmaster.com/coastal-weddings-expo-pensacola-florida-01-10-2027/event/1B006564DC56FA9C",
    "info_url": "https://www.ticketmaster.com/coastal-weddings-expo-pensacola-florida-01-10-2027/event/1B006564DC56FA9C",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2097,
+   "series_slug": "dan-alten",
+   "title": "DAN ALTEN",
+   "start": "2027-01-10T18:00:00-06:00",
+   "end": "2027-01-10T21:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts",
+    "nightlife"
+   ],
+   "venue": {
+    "slug": "crescent-theater",
+    "name": "Crescent Theater",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "$8.76-26.96",
+   "ticket_url": "https://www.ticketweb.com/event/dan-alten-crescent-theater-tickets/15089643",
+   "info_url": "https://www.ticketweb.com/event/dan-alten-crescent-theater-tickets/15089643",
    "source": {
     "name": "Ticketmaster",
     "tier": "B",
@@ -10442,41 +11063,6 @@
     "credit": "Mobile Museum of Art"
    },
    "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1082,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2027-01-12T19:00:00-06:00",
-   "end": "2027-01-12T22:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music",
-    "food"
-   ],
-   "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-2-2/2027-01-12/",
-   "source": {
-    "name": "92ZEW",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 1,
    "independent_source_count": 1
   },
   {
@@ -10667,6 +11253,41 @@
    "independent_source_count": 1
   },
   {
+   "id": 2061,
+   "series_slug": "art-lab-for-kids-ages-7-11",
+   "title": "Art Lab for Kids (Ages 7-11)",
+   "start": "2027-01-13T16:00:00-06:00",
+   "end": "2027-01-13T17:30:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family",
+    "arts"
+   ],
+   "venue": {
+    "slug": "mobile-museum-of-art",
+    "name": "Mobile Museum of Art",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilemuseumofart.com/event/art-lab-for-kids-ages-7-11-2/2027-01-13/",
+   "source": {
+    "name": "Mobile Museum of Art",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.mobilemuseumofart.com/wp-content/uploads/2026/12/tues-art.jpg",
+    "credit": "Mobile Museum of Art"
+   },
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 1183,
    "series_slug": "the-sixties-show",
    "title": "'The Sixties Show'",
@@ -10733,6 +11354,37 @@
    "independent_source_count": 1
   },
   {
+   "id": 2098,
+   "series_slug": "crescent-theater-crescent-comedy-chaos",
+   "title": "Crescent Comedy Chaos",
+   "start": "2027-01-13T20:00:00-06:00",
+   "end": "2027-01-13T23:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts"
+   ],
+   "venue": {
+    "slug": "crescent-theater",
+    "name": "Crescent Theater",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "$8.76",
+   "ticket_url": "https://www.ticketweb.com/event/crescent-comedy-chaos-crescent-theater-tickets/15085623",
+   "info_url": "https://www.ticketweb.com/event/crescent-comedy-chaos-crescent-theater-tickets/15085623",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 1153,
    "series_slug": "toddler-time",
    "title": "Toddler Time",
@@ -10789,18 +11441,18 @@
    },
    "price": "",
    "ticket_url": "",
-   "info_url": "https://www.mobilemuseumofart.com/event/jewish-film-festival-the-mad-dog-of-europe/",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-jewish-film-festival-the-mad-dog-of-europe-2027-01-14",
    "source": {
-    "name": "Mobile Museum of Art",
-    "tier": "A",
+    "name": "Mobile County community calendar",
+    "tier": "C",
     "redistributable": false
    },
    "image": {
     "url": "https://www.mobilemuseumofart.com/wp-content/uploads/2026/11/Mad-dawg-of-europe.large_.jpg",
     "credit": "Mobile Museum of Art"
    },
-   "curation_score": 0,
-   "independent_source_count": 1
+   "curation_score": 1,
+   "independent_source_count": 2
   },
   {
    "id": 1124,
@@ -10865,41 +11517,6 @@
    },
    "image": null,
    "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1204,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2027-01-14T19:00:00-06:00",
-   "end": "2027-01-14T22:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music",
-    "food"
-   ],
-   "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-3/2027-01-14/",
-   "source": {
-    "name": "92ZEW",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 1,
    "independent_source_count": 1
   },
   {
@@ -10990,18 +11607,18 @@
    },
    "price": "",
    "ticket_url": "",
-   "info_url": "https://bellingrath.org/event/family-fun-night-at-the-gardens-karaoke-music-trivia/",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-family-fun-night-at-the-gardens-2027-01-15",
    "source": {
-    "name": "Bellingrath Gardens and Home",
-    "tier": "A",
+    "name": "Mobile County community calendar",
+    "tier": "C",
     "redistributable": false
    },
    "image": {
     "url": "https://bellingrath.org/wp-content/uploads/2026/10/FB-EVENT-COVERS-WEBSITE-IMAGES-BLOG-IMAGES-30.png",
     "credit": "Bellingrath Gardens and Home"
    },
-   "curation_score": 0,
-   "independent_source_count": 1
+   "curation_score": 1,
+   "independent_source_count": 2
   },
   {
    "id": 1199,
@@ -11068,6 +11685,74 @@
    },
    "curation_score": 2,
    "independent_source_count": 4
+  },
+  {
+   "id": 2151,
+   "series_slug": "camellia-club-of-mobile-87th-annual-show",
+   "title": "Camellia Club of Mobile 87th Annual Show",
+   "start": "2027-01-16T00:00:00-06:00",
+   "end": "2027-01-16T23:59:59-06:00",
+   "all_day": true,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "abba-shrine",
+    "name": "Abba Shrine Center",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobile.org/event/camellia-club-of-mobile-87th-annual-show/24523/",
+   "source": {
+    "name": "Visit Mobile",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Camellia-Club_C45DAAF0-9C76-5579-1F7160049DF19162_c45ff34f-ffb6-b89d-3e04a753d5399bbd.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2156,
+   "series_slug": "mob-puzzle-showdown-downtown-mobile",
+   "title": "MOB Puzzle Showdown",
+   "start": "2027-01-16T00:00:00-06:00",
+   "end": "2027-01-16T23:59:59-06:00",
+   "all_day": true,
+   "category": "active",
+   "categories": [
+    "active"
+   ],
+   "venue": {
+    "slug": "downtown-mobile",
+    "name": "Downtown Mobile",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobile.org/event/mob-puzzle-showdown/24530/",
+   "source": {
+    "name": "Visit Mobile",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/CoM-Puzzle-Showdown_D0E67144-C2D5-94B7-C93AB426D42B4E30_d0ed8df5-0d71-150e-ed3a055783fd57cb.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
   },
   {
    "id": 1922,
@@ -11489,6 +12174,40 @@
    "independent_source_count": 1
   },
   {
+   "id": 2028,
+   "series_slug": "prototyping-lab-3d-modeling-workshop",
+   "title": "Prototyping Lab 3D Modeling Workshop",
+   "start": "2027-01-19T16:00:00-06:00",
+   "end": "2027-01-19T17:30:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "innovation-portal",
+    "name": "Innovation Portal",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.innovation-portal.com/event/prototyping-lab-3d-modeling-workshop-4-2/2027-01-19/",
+   "source": {
+    "name": "Innovation Portal",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.innovation-portal.com/wp-content/uploads/2025/09/Beginner-3D-Modeling-Workshop-1-1.png",
+    "credit": "Innovation Portal"
+   },
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 1155,
    "series_slug": "driven-to-draw-tuesday-pm",
    "title": "Driven to Draw Tuesday PM – Jan",
@@ -11556,41 +12275,6 @@
     "credit": "Mobile Museum of Art"
    },
    "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1205,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2027-01-19T19:00:00-06:00",
-   "end": "2027-01-19T22:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music",
-    "food"
-   ],
-   "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-2-2/2027-01-19/",
-   "source": {
-    "name": "92ZEW",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 1,
    "independent_source_count": 1
   },
   {
@@ -11694,6 +12378,41 @@
    "independent_source_count": 0
   },
   {
+   "id": 2062,
+   "series_slug": "art-lab-for-kids-ages-7-11",
+   "title": "Art Lab for Kids (Ages 7-11)",
+   "start": "2027-01-20T16:00:00-06:00",
+   "end": "2027-01-20T17:30:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family",
+    "arts"
+   ],
+   "venue": {
+    "slug": "mobile-museum-of-art",
+    "name": "Mobile Museum of Art",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilemuseumofart.com/event/art-lab-for-kids-ages-7-11-2/2027-01-20/",
+   "source": {
+    "name": "Mobile Museum of Art",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.mobilemuseumofart.com/wp-content/uploads/2026/12/tues-art.jpg",
+    "credit": "Mobile Museum of Art"
+   },
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 1249,
    "series_slug": "crescent-theater-crescent-comedy-chaos",
    "title": "Crescent Theater: Crescent Comedy Chaos",
@@ -11712,8 +12431,8 @@
      "mobile"
     ]
    },
-   "price": "",
-   "ticket_url": "",
+   "price": "$8.76",
+   "ticket_url": "https://www.ticketweb.com/event/crescent-comedy-chaos-crescent-theater-tickets/15085643",
    "info_url": "https://www.mobilearts.org/community-calendar-2",
    "source": {
     "name": "Mobile Arts Council community calendar",
@@ -11722,6 +12441,72 @@
    },
    "image": null,
    "curation_score": 0,
+   "independent_source_count": 2
+  },
+  {
+   "id": 2099,
+   "series_slug": "joe-nichols-locash-benefiting-st-jude",
+   "title": "Joe Nichols & Locash benefiting St Jude",
+   "start": "2027-01-20T19:00:00-06:00",
+   "end": "2027-01-20T22:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "soul-kitchen",
+    "name": "Soul Kitchen Music Hall",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "$35.33-64.33",
+   "ticket_url": "https://www.ticketweb.com/event/joe-nichols-locash-benefiting-soul-kitchen-tickets/15056853",
+   "info_url": "https://www.ticketweb.com/event/joe-nichols-locash-benefiting-soul-kitchen-tickets/15056853",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2148,
+   "series_slug": "an-evening-with-landon-bryant",
+   "title": "An Evening with Landon Bryant",
+   "start": "2027-01-21T00:00:00-06:00",
+   "end": "2027-01-21T23:59:59-06:00",
+   "all_day": true,
+   "category": "community",
+   "categories": [
+    "community",
+    "arts"
+   ],
+   "venue": {
+    "slug": "west-regional-library",
+    "name": "West Regional Library",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobile.org/event/an-evening-with-landon-bryant/24542/",
+   "source": {
+    "name": "Visit Mobile",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/MPL-Landon_61E96C69-9A2F-36C4-E3803E6F61D14E66_61ea45aa-9e4d-55d6-71852ee2defab117.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 1,
    "independent_source_count": 1
   },
   {
@@ -11892,41 +12677,6 @@
    },
    "curation_score": 2,
    "independent_source_count": 3
-  },
-  {
-   "id": 1304,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2027-01-21T19:00:00-06:00",
-   "end": "2027-01-21T22:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music",
-    "food"
-   ],
-   "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-3/2027-01-21/",
-   "source": {
-    "name": "92ZEW",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
   },
   {
    "id": 1287,
@@ -12381,38 +13131,34 @@
    "independent_source_count": 1
   },
   {
-   "id": 1305,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2027-01-26T19:00:00-06:00",
-   "end": "2027-01-26T22:00:00-06:00",
+   "id": 2104,
+   "series_slug": "golden-girls-the-laughs-continue",
+   "title": "Golden Girls: The Laughs Continue",
+   "start": "2027-01-26T19:30:00-06:00",
+   "end": "2027-01-26T22:30:00-06:00",
    "all_day": false,
-   "category": "music",
+   "category": "arts",
    "categories": [
-    "music",
-    "food"
+    "arts"
    ],
    "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
-    "city": "Mobile",
+    "slug": "pensacola-saenger",
+    "name": "Saenger Theatre (Pensacola)",
+    "city": "Pensacola",
     "regions": [
-     "mobile"
+     "coastal"
     ]
    },
    "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-2-2/2027-01-26/",
+   "ticket_url": "https://www.ticketmaster.com/golden-girls-the-laughs-continue-pensacola-florida-01-26-2027/event/1B006579A3ED879F",
+   "info_url": "https://www.ticketmaster.com/golden-girls-the-laughs-continue-pensacola-florida-01-26-2027/event/1B006579A3ED879F",
    "source": {
-    "name": "92ZEW",
-    "tier": "C",
+    "name": "Ticketmaster",
+    "tier": "B",
     "redistributable": false
    },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 1,
+   "image": null,
+   "curation_score": 0,
    "independent_source_count": 1
   },
   {
@@ -12484,6 +13230,41 @@
    "independent_source_count": 1
   },
   {
+   "id": 2063,
+   "series_slug": "art-lab-for-kids-ages-7-11",
+   "title": "Art Lab for Kids (Ages 7-11)",
+   "start": "2027-01-27T16:00:00-06:00",
+   "end": "2027-01-27T17:30:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family",
+    "arts"
+   ],
+   "venue": {
+    "slug": "mobile-museum-of-art",
+    "name": "Mobile Museum of Art",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilemuseumofart.com/event/art-lab-for-kids-ages-7-11-2/2027-01-27/",
+   "source": {
+    "name": "Mobile Museum of Art",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.mobilemuseumofart.com/wp-content/uploads/2026/12/tues-art.jpg",
+    "credit": "Mobile Museum of Art"
+   },
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 1406,
    "series_slug": "the-price-is-right-live-stage-show",
    "title": "The Price Is Right Live - Stage Show",
@@ -12515,38 +13296,34 @@
    "independent_source_count": 1
   },
   {
-   "id": 1414,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2027-01-28T19:00:00-06:00",
-   "end": "2027-01-28T22:00:00-06:00",
+   "id": 2100,
+   "series_slug": "crescent-theater-crescent-comedy-chaos",
+   "title": "Crescent Comedy Chaos",
+   "start": "2027-01-27T20:00:00-06:00",
+   "end": "2027-01-27T23:00:00-06:00",
    "all_day": false,
-   "category": "music",
+   "category": "arts",
    "categories": [
-    "music",
-    "food"
+    "arts"
    ],
    "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
+    "slug": "crescent-theater",
+    "name": "Crescent Theater",
     "city": "Mobile",
     "regions": [
      "mobile"
     ]
    },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-3/2027-01-28/",
+   "price": "$8.76",
+   "ticket_url": "https://www.ticketweb.com/event/crescent-comedy-chaos-crescent-theater-tickets/15085633",
+   "info_url": "https://www.ticketweb.com/event/crescent-comedy-chaos-crescent-theater-tickets/15085633",
    "source": {
-    "name": "92ZEW",
-    "tier": "C",
+    "name": "Ticketmaster",
+    "tier": "B",
     "redistributable": false
    },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 1,
+   "image": null,
+   "curation_score": 0,
    "independent_source_count": 1
   },
   {
@@ -13032,41 +13809,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 1415,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2027-02-02T19:00:00-06:00",
-   "end": "2027-02-02T22:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music",
-    "food"
-   ],
-   "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-2-2/2027-02-02/",
-   "source": {
-    "name": "92ZEW",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
    "id": 1634,
    "series_slug": "lyle-lovett-hayes-carll",
    "title": "Lyle Lovett + Hayes Carll",
@@ -13299,41 +14041,6 @@
     "credit": "Mobile Museum of Art"
    },
    "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1635,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2027-02-04T19:00:00-06:00",
-   "end": "2027-02-04T22:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music",
-    "food"
-   ],
-   "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-3/2027-02-04/",
-   "source": {
-    "name": "92ZEW",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 1,
    "independent_source_count": 1
   },
   {
@@ -13628,41 +14335,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 1636,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2027-02-09T19:00:00-06:00",
-   "end": "2027-02-09T22:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music",
-    "food"
-   ],
-   "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-2-2/2027-02-09/",
-   "source": {
-    "name": "92ZEW",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
    "id": 1575,
    "series_slug": "enrg-entrepreneurial-network-resource-group",
    "title": "ENRG (Entrepreneurial Network Resource Group)",
@@ -13692,6 +14364,41 @@
    "image": {
     "url": "https://www.innovation-portal.com/wp-content/uploads/2024/12/enrg-2025-horizontal.png",
     "credit": "Innovation Portal"
+   },
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2064,
+   "series_slug": "art-lab-for-kids-ages-7-11",
+   "title": "Art Lab for Kids (Ages 7-11)",
+   "start": "2027-02-10T16:00:00-06:00",
+   "end": "2027-02-10T17:30:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family",
+    "arts"
+   ],
+   "venue": {
+    "slug": "mobile-museum-of-art",
+    "name": "Mobile Museum of Art",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilemuseumofart.com/event/art-lab-for-kids-ages-7-11/2027-02-10/",
+   "source": {
+    "name": "Mobile Museum of Art",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.mobilemuseumofart.com/wp-content/uploads/2026/12/tues-art.jpg",
+    "credit": "Mobile Museum of Art"
    },
    "curation_score": 0,
    "independent_source_count": 1
@@ -13898,41 +14605,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 1782,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2027-02-11T19:00:00-06:00",
-   "end": "2027-02-11T22:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music",
-    "food"
-   ],
-   "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-3/2027-02-11/",
-   "source": {
-    "name": "92ZEW",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
    "id": 1768,
    "series_slug": "tab-benoit-with-duane-betts-the-southern-gentlemen-tour",
    "title": "Southern Gentlemen Tour: Tab Benoit with Duane Betts and Palmetto Hotel",
@@ -14000,6 +14672,71 @@
    },
    "curation_score": 1,
    "independent_source_count": 1
+  },
+  {
+   "id": 2029,
+   "series_slug": "la-ai-meetup",
+   "title": "LA-AI Meetup",
+   "start": "2027-02-12T15:30:00-06:00",
+   "end": "2027-02-12T17:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "innovation-portal",
+    "name": "Innovation Portal",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.innovation-portal.com/event/la-ai-meetup-2-4/2027-02-12/",
+   "source": {
+    "name": "Innovation Portal",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.innovation-portal.com/wp-content/uploads/2024/03/IP_Meetup-2-28-25-copy-scaled.png",
+    "credit": "Innovation Portal"
+   },
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2073,
+   "series_slug": "south-alabama-softball-vs-coastal-alabama",
+   "title": "South Alabama Softball vs New Haven",
+   "start": "2027-02-12T16:30:00-06:00",
+   "end": "2027-02-12T18:30:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "usa-jaguar-field",
+    "name": "Jaguar Field (South Alabama Softball)",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://usajaguars.com/calendar.aspx?game_id=11723&amp;sport_id=9",
+   "source": {
+    "name": "South Alabama Athletics",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 0
   },
   {
    "id": 1769,
@@ -14257,6 +14994,37 @@
    "independent_source_count": 0
   },
   {
+   "id": 2074,
+   "series_slug": "south-alabama-softball-vs-coastal-alabama",
+   "title": "South Alabama Softball vs Monmouth",
+   "start": "2027-02-13T14:00:00-06:00",
+   "end": "2027-02-13T16:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "usa-jaguar-field",
+    "name": "Jaguar Field (South Alabama Softball)",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://usajaguars.com/calendar.aspx?game_id=11725&amp;sport_id=9",
+   "source": {
+    "name": "South Alabama Athletics",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 0
+  },
+  {
    "id": 1754,
    "series_slug": "painting-the-figure-part-1",
    "title": "Painting the Figure (Part 2)",
@@ -14358,6 +15126,37 @@
    "independent_source_count": 3
   },
   {
+   "id": 368,
+   "series_slug": "motown-christmas",
+   "title": "The Magic of Motown",
+   "start": "2027-02-14T19:30:00-06:00",
+   "end": "2027-02-14T22:30:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "pensacola-saenger",
+    "name": "Saenger Theatre (Pensacola)",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/motown-christmas-pensacola-florida-11-28-2026/event/1B006535E1AB81DE",
+   "info_url": "https://www.ticketmaster.com/the-magic-of-motown-pensacola-florida-02-14-2027/event/1B006535E1AB81DE",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 1758,
    "series_slug": "south-alabama-men-s-golf-vs-south-alabama",
    "title": "South Alabama Men's Golf vs South Alabama",
@@ -14389,20 +15188,19 @@
    "independent_source_count": 0
   },
   {
-   "id": 1784,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2027-02-16T19:00:00-06:00",
-   "end": "2027-02-16T22:00:00-06:00",
+   "id": 2030,
+   "series_slug": "prototyping-lab-3d-modeling-workshop",
+   "title": "Prototyping Lab 3D Modeling Workshop",
+   "start": "2027-02-16T16:00:00-06:00",
+   "end": "2027-02-16T17:30:00-06:00",
    "all_day": false,
-   "category": "music",
+   "category": "community",
    "categories": [
-    "music",
-    "food"
+    "community"
    ],
    "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
+    "slug": "innovation-portal",
+    "name": "Innovation Portal",
     "city": "Mobile",
     "regions": [
      "mobile"
@@ -14410,17 +15208,17 @@
    },
    "price": "",
    "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-2-2/2027-02-16/",
+   "info_url": "https://www.innovation-portal.com/event/prototyping-lab-3d-modeling-workshop-4-2/2027-02-16/",
    "source": {
-    "name": "92ZEW",
-    "tier": "C",
+    "name": "Innovation Portal",
+    "tier": "A",
     "redistributable": false
    },
    "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
+    "url": "https://www.innovation-portal.com/wp-content/uploads/2025/09/Beginner-3D-Modeling-Workshop-1-1.png",
+    "credit": "Innovation Portal"
    },
-   "curation_score": 1,
+   "curation_score": 0,
    "independent_source_count": 1
   },
   {
@@ -14455,6 +15253,41 @@
     "credit": "Downtown Mobile Alliance"
    },
    "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2065,
+   "series_slug": "art-lab-for-kids-ages-7-11",
+   "title": "Art Lab for Kids (Ages 7-11)",
+   "start": "2027-02-17T16:00:00-06:00",
+   "end": "2027-02-17T17:30:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family",
+    "arts"
+   ],
+   "venue": {
+    "slug": "mobile-museum-of-art",
+    "name": "Mobile Museum of Art",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilemuseumofart.com/event/art-lab-for-kids-ages-7-11/2027-02-17/",
+   "source": {
+    "name": "Mobile Museum of Art",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.mobilemuseumofart.com/wp-content/uploads/2026/12/tues-art.jpg",
+    "credit": "Mobile Museum of Art"
+   },
+   "curation_score": 0,
    "independent_source_count": 1
   },
   {
@@ -14628,41 +15461,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 1948,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2027-02-18T19:00:00-06:00",
-   "end": "2027-02-18T22:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music",
-    "food"
-   ],
-   "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-3/2027-02-18/",
-   "source": {
-    "name": "92ZEW",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
    "id": 1997,
    "series_slug": "75th-annual-mobile-boat-show",
    "title": "75th Annual Mobile Boat Show",
@@ -14761,6 +15559,68 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 0
+  },
+  {
+   "id": 2076,
+   "series_slug": "south-alabama-softball-vs-coastal-alabama",
+   "title": "South Alabama Softball vs Furman",
+   "start": "2027-02-19T16:30:00-06:00",
+   "end": "2027-02-19T18:30:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "usa-jaguar-field",
+    "name": "Jaguar Field (South Alabama Softball)",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://usajaguars.com/calendar.aspx?game_id=11728&amp;sport_id=9",
+   "source": {
+    "name": "South Alabama Athletics",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 0
+  },
+  {
+   "id": 2075,
+   "series_slug": "south-alabama-baseball-vs-tulane-university",
+   "title": "South Alabama Baseball vs Kentucky",
+   "start": "2027-02-19T18:00:00-06:00",
+   "end": "2027-02-19T21:00:00-06:00",
+   "all_day": false,
+   "category": "sports",
+   "categories": [
+    "sports"
+   ],
+   "venue": {
+    "slug": "stanky-field",
+    "name": "Stanky Field",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAtAM",
+   "info_url": "https://usajaguars.com/calendar.aspx?game_id=11747&amp;sport_id=1",
+   "source": {
+    "name": "South Alabama Athletics",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
   },
   {
    "id": 1942,
@@ -14884,6 +15744,68 @@
    "info_url": "https://esartcenter.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F54132",
    "source": {
     "name": "Eastern Shore Art Center",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 0
+  },
+  {
+   "id": 2077,
+   "series_slug": "south-alabama-baseball-vs-tulane-university",
+   "title": "South Alabama Baseball vs Kentucky",
+   "start": "2027-02-20T14:00:00-06:00",
+   "end": "2027-02-20T17:00:00-06:00",
+   "all_day": false,
+   "category": "sports",
+   "categories": [
+    "sports"
+   ],
+   "venue": {
+    "slug": "stanky-field",
+    "name": "Stanky Field",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAtAz",
+   "info_url": "https://usajaguars.com/calendar.aspx?game_id=11748&amp;sport_id=1",
+   "source": {
+    "name": "South Alabama Athletics",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2078,
+   "series_slug": "south-alabama-softball-vs-coastal-alabama",
+   "title": "South Alabama Softball vs West Georgia",
+   "start": "2027-02-20T14:00:00-06:00",
+   "end": "2027-02-20T16:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "usa-jaguar-field",
+    "name": "Jaguar Field (South Alabama Softball)",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://usajaguars.com/calendar.aspx?game_id=11730&amp;sport_id=9",
+   "source": {
+    "name": "South Alabama Athletics",
     "tier": "A",
     "redistributable": false
    },
@@ -15051,6 +15973,68 @@
    "independent_source_count": 1
   },
   {
+   "id": 2081,
+   "series_slug": "south-alabama-softball-vs-coastal-alabama",
+   "title": "South Alabama Softball vs Alabama",
+   "start": "2027-02-21T12:30:00-06:00",
+   "end": "2027-02-21T14:30:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "usa-jaguar-field",
+    "name": "Jaguar Field (South Alabama Softball)",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://usajaguars.com/calendar.aspx?game_id=11732&amp;sport_id=9",
+   "source": {
+    "name": "South Alabama Athletics",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 0
+  },
+  {
+   "id": 2080,
+   "series_slug": "south-alabama-baseball-vs-tulane-university",
+   "title": "South Alabama Baseball vs Kentucky",
+   "start": "2027-02-21T13:00:00-06:00",
+   "end": "2027-02-21T16:00:00-06:00",
+   "all_day": false,
+   "category": "sports",
+   "categories": [
+    "sports"
+   ],
+   "venue": {
+    "slug": "stanky-field",
+    "name": "Stanky Field",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAtAy",
+   "info_url": "https://usajaguars.com/calendar.aspx?game_id=11750&amp;sport_id=1",
+   "source": {
+    "name": "South Alabama Athletics",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 1947,
    "series_slug": "rupaul-s-drag-race-werq-the-world-tour",
    "title": "RuPaul's Drag Race Werq the World Tour",
@@ -15114,41 +16098,6 @@
     "credit": "Innovation Portal"
    },
    "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1949,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2027-02-23T19:00:00-06:00",
-   "end": "2027-02-23T22:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music",
-    "food"
-   ],
-   "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-2-2/2027-02-23/",
-   "source": {
-    "name": "92ZEW",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 1,
    "independent_source_count": 1
   },
   {
@@ -15317,6 +16266,885 @@
    "image": {
     "url": "https://bellingrath.org/wp-content/uploads/2026/02/FB-EVENT-COVERS-WEBSITE-IMAGES-BLOG-IMAGES.png",
     "credit": "Bellingrath Gardens and Home"
+   },
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2066,
+   "series_slug": "art-lab-for-kids-ages-7-11",
+   "title": "Art Lab for Kids (Ages 7-11)",
+   "start": "2027-02-24T16:00:00-06:00",
+   "end": "2027-02-24T17:30:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family",
+    "arts"
+   ],
+   "venue": {
+    "slug": "mobile-museum-of-art",
+    "name": "Mobile Museum of Art",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilemuseumofart.com/event/art-lab-for-kids-ages-7-11/2027-02-24/",
+   "source": {
+    "name": "Mobile Museum of Art",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.mobilemuseumofart.com/wp-content/uploads/2026/12/tues-art.jpg",
+    "credit": "Mobile Museum of Art"
+   },
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2067,
+   "series_slug": "creative-night-for-two-mardi-gras-printmaking",
+   "title": "Creative Night for Two: Mardi Gras Printmaking",
+   "start": "2027-02-25T17:30:00-06:00",
+   "end": "2027-02-25T20:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community",
+    "arts"
+   ],
+   "venue": {
+    "slug": "mobile-museum-of-art",
+    "name": "Mobile Museum of Art",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilemuseumofart.com/event/creative-night-for-two-mardi-gras-printmaking/",
+   "source": {
+    "name": "Mobile Museum of Art",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.mobilemuseumofart.com/wp-content/uploads/2026/11/marddiii.jpg",
+    "credit": "Mobile Museum of Art"
+   },
+   "curation_score": 1,
+   "independent_source_count": 2
+  },
+  {
+   "id": 2072,
+   "series_slug": "part-2-mahjong-guided-play-session",
+   "title": "Part 2: Mahjong Guided Play Session",
+   "start": "2027-02-25T18:00:00-06:00",
+   "end": "2027-02-25T20:30:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts",
+    "family"
+   ],
+   "venue": {
+    "slug": "bellingrath-gardens",
+    "name": "Bellingrath Gardens and Home",
+    "city": "Theodore",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://bellingrath.org/event/part-2-mahjong-guided-play-session/",
+   "source": {
+    "name": "Bellingrath Gardens and Home",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://bellingrath.org/wp-content/uploads/2026/10/FB-EVENT-COVERS-WEBSITE-IMAGES-BLOG-IMAGES-33.png",
+    "credit": "Bellingrath Gardens and Home"
+   },
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2101,
+   "series_slug": "marcus-d-wiley",
+   "title": "Marcus D. Wiley",
+   "start": "2027-02-25T19:00:00-06:00",
+   "end": "2027-02-25T22:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts",
+    "family"
+   ],
+   "venue": {
+    "slug": "saenger-theatre",
+    "name": "Saenger Theatre",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/marcus-d-wiley-mobile-alabama-02-25-2027/event/1B006562A901A13A",
+   "info_url": "https://www.ticketmaster.com/marcus-d-wiley-mobile-alabama-02-25-2027/event/1B006562A901A13A",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Marcus_D_Wiley_t_779C9822-0BA5-D39E-27E01E717AEF5A18_77a15e4f-bf9c-fcab-4d172418bbf4dd4e.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 1,
+   "independent_source_count": 2
+  },
+  {
+   "id": 2088,
+   "series_slug": "form-value-and-planar-structure-of-the-human-head",
+   "title": "Form, Value, and Planar Structure of the Human Head",
+   "start": "2027-02-26T09:00:00-06:00",
+   "end": "2027-02-28T17:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "eastern-shore-art-center",
+    "name": "Eastern Shore Art Center",
+    "city": "Fairhope",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://esartcenter.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F63627",
+   "source": {
+    "name": "Eastern Shore Art Center",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 0
+  },
+  {
+   "id": 2083,
+   "series_slug": "south-alabama-baseball-vs-mcneese-state",
+   "title": "South Alabama Baseball vs McNeese State",
+   "start": "2027-02-26T18:00:00-06:00",
+   "end": "2027-02-26T21:00:00-06:00",
+   "all_day": false,
+   "category": "sports",
+   "categories": [
+    "sports"
+   ],
+   "venue": {
+    "slug": "stanky-field",
+    "name": "Stanky Field",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAtkZ",
+   "info_url": "https://usajaguars.com/calendar.aspx?game_id=11757&amp;sport_id=1",
+   "source": {
+    "name": "South Alabama Athletics",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2084,
+   "series_slug": "south-alabama-women-s-basketball-vs-southeastern-baptist-exh",
+   "title": "South Alabama Women's Basketball vs ULM - Senior Day",
+   "start": "2027-02-26T18:30:00-06:00",
+   "end": "2027-02-26T20:30:00-06:00",
+   "all_day": false,
+   "category": "sports",
+   "categories": [
+    "sports"
+   ],
+   "venue": {
+    "slug": "usa-mitchell-center",
+    "name": "USA Mitchell Center",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://usajaguars.com/calendar.aspx?game_id=11657&amp;sport_id=18",
+   "source": {
+    "name": "South Alabama Athletics",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 0
+  },
+  {
+   "id": 2146,
+   "series_slug": "2027-annual-awards-gala-a-vision-worth-cultivating",
+   "title": "2027 Annual Awards Gala: 'A Vision Worth Cultivating'",
+   "start": "2027-02-26T19:00:00-06:00",
+   "end": "2027-02-26T21:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "tillmans-corner-community-center",
+    "name": "Tillman's Corner Community Center",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-2027-annual-awards-gala-a-vision-worth-cultivating-2027-02-26",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2102,
+   "series_slug": "the-soul-rebels",
+   "title": "The Soul Rebels",
+   "start": "2027-02-26T20:00:00-06:00",
+   "end": "2027-02-26T23:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "the-merry-widow",
+    "name": "The Merry Widow",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "$28.91",
+   "ticket_url": "https://www.ticketweb.com/event/the-soul-rebels-the-merry-widow-tickets/15079763",
+   "info_url": "https://www.ticketweb.com/event/the-soul-rebels-the-merry-widow-tickets/15079763",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2106,
+   "series_slug": "henry-cho-it-s-what-i-do",
+   "title": "Henry Cho: It's What I Do",
+   "start": "2027-02-26T20:00:00-06:00",
+   "end": "2027-02-26T23:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts"
+   ],
+   "venue": {
+    "slug": "pensacola-saenger",
+    "name": "Saenger Theatre (Pensacola)",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/henry-cho-its-what-i-do-pensacola-florida-02-26-2027/event/1B006536C8E62E42",
+   "info_url": "https://www.ticketmaster.com/henry-cho-its-what-i-do-pensacola-florida-02-26-2027/event/1B006536C8E62E42",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2162,
+   "series_slug": "orange-beach-seafood-festival-car-show",
+   "title": "Orange Beach Seafood Festival & Car Show",
+   "start": "2027-02-27T00:00:00-06:00",
+   "end": "2027-02-27T23:59:59-06:00",
+   "all_day": true,
+   "category": "food",
+   "categories": [
+    "food",
+    "community"
+   ],
+   "venue": {
+    "slug": "the-wharf-amphitheater",
+    "name": "The Wharf Amphitheater",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.gulfshores.com/events-calendar/annual-events-and-festivals/orange-beach-seafood-festival-car-show/",
+   "source": {
+    "name": "Gulf Shores & Orange Beach Tourism (festivals)",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2089,
+   "series_slug": "brushworks-in-oil",
+   "title": "Brushworks in Oil",
+   "start": "2027-02-27T09:00:00-06:00",
+   "end": "2027-02-27T16:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts"
+   ],
+   "venue": {
+    "slug": "eastern-shore-art-center",
+    "name": "Eastern Shore Art Center",
+    "city": "Fairhope",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://esartcenter.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F60523",
+   "source": {
+    "name": "Eastern Shore Art Center",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 0
+  },
+  {
+   "id": 2090,
+   "series_slug": "mess-makers-society",
+   "title": "Mess Makers Society",
+   "start": "2027-02-27T10:00:00-06:00",
+   "end": "2027-02-27T12:00:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family"
+   ],
+   "venue": {
+    "slug": "eastern-shore-art-center",
+    "name": "Eastern Shore Art Center",
+    "city": "Fairhope",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://esartcenter.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F54132",
+   "source": {
+    "name": "Eastern Shore Art Center",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 0
+  },
+  {
+   "id": 2085,
+   "series_slug": "south-alabama-baseball-vs-mcneese-state",
+   "title": "South Alabama Baseball vs McNeese State",
+   "start": "2027-02-27T14:00:00-06:00",
+   "end": "2027-02-27T17:00:00-06:00",
+   "all_day": false,
+   "category": "sports",
+   "categories": [
+    "sports"
+   ],
+   "venue": {
+    "slug": "stanky-field",
+    "name": "Stanky Field",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAtkv",
+   "info_url": "https://usajaguars.com/calendar.aspx?game_id=11758&amp;sport_id=1",
+   "source": {
+    "name": "South Alabama Athletics",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2103,
+   "series_slug": "shelly-belly",
+   "title": "Shelly Belly",
+   "start": "2027-02-27T19:00:00-06:00",
+   "end": "2027-02-27T22:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts"
+   ],
+   "venue": {
+    "slug": "crescent-theater",
+    "name": "Crescent Theater",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "$35.62-88.73",
+   "ticket_url": "https://www.ticketweb.com/event/shelly-belly-crescent-theater-tickets/14995153",
+   "info_url": "https://www.downtownmobile.org/event/shelly-belly/",
+   "source": {
+    "name": "Downtown Mobile Alliance",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/11/shelly-belly-feb27.png",
+    "credit": "Downtown Mobile Alliance"
+   },
+   "curation_score": 2,
+   "independent_source_count": 4
+  },
+  {
+   "id": 2086,
+   "series_slug": "south-alabama-baseball-vs-mcneese-state",
+   "title": "South Alabama Baseball vs McNeese State",
+   "start": "2027-02-28T13:00:00-06:00",
+   "end": "2027-02-28T16:00:00-06:00",
+   "all_day": false,
+   "category": "sports",
+   "categories": [
+    "sports"
+   ],
+   "venue": {
+    "slug": "stanky-field",
+    "name": "Stanky Field",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAtke",
+   "info_url": "https://usajaguars.com/calendar.aspx?game_id=11759&amp;sport_id=1",
+   "source": {
+    "name": "South Alabama Athletics",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2109,
+   "series_slug": "swan-lake-by-international-ballet-stars",
+   "title": "Swan Lake by International Ballet Stars",
+   "start": "2027-02-28T19:00:00-06:00",
+   "end": "2027-02-28T22:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts",
+    "community"
+   ],
+   "venue": {
+    "slug": "pensacola-saenger",
+    "name": "Saenger Theatre (Pensacola)",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/swan-lake-by-international-ballet-stars-pensacola-florida-02-28-2027/event/1B0064BE051D69FA",
+   "info_url": "https://www.ticketmaster.com/swan-lake-by-international-ballet-stars-pensacola-florida-02-28-2027/event/1B0064BE051D69FA",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2068,
+   "series_slug": "driven-to-draw-tuesday-pm",
+   "title": "Driven to Draw Tuesday AM – March",
+   "start": "2027-03-02T10:00:00-06:00",
+   "end": "2027-03-02T12:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts",
+    "community"
+   ],
+   "venue": {
+    "slug": "mobile-museum-of-art",
+    "name": "Mobile Museum of Art",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilemuseumofart.com/event/driven-to-draw-tuesday-am-march/2027-03-02/",
+   "source": {
+    "name": "Mobile Museum of Art",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.mobilemuseumofart.com/wp-content/uploads/2026/09/drawing-am.jpg",
+    "credit": "Mobile Museum of Art"
+   },
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2111,
+   "series_slug": "2027-sun-belt-women-s-basketball-championships-1st-round-11-30am-2pm",
+   "title": "2027 Sun Belt Women's Basketball Championships-1st Round-11:30am & 2pm",
+   "start": "2027-03-02T11:30:00-06:00",
+   "end": "2027-03-02T14:30:00-06:00",
+   "all_day": false,
+   "category": "sports",
+   "categories": [
+    "sports",
+    "food"
+   ],
+   "venue": {
+    "slug": "pensacola-bay-center",
+    "name": "Pensacola Bay Center",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/2027-sun-belt-womens-basketball-championships1st-pensacola-florida-03-02-2027/event/1B00654997F7D152",
+   "info_url": "https://www.ticketmaster.com/2027-sun-belt-womens-basketball-championships1st-pensacola-florida-03-02-2027/event/1B00654997F7D152",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2069,
+   "series_slug": "tuesday-pm-wheel-throwing-october-december",
+   "title": "Adult Wheel Throwing",
+   "start": "2027-03-02T17:30:00-06:00",
+   "end": "2027-03-02T20:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community",
+    "arts"
+   ],
+   "venue": {
+    "slug": "mobile-museum-of-art",
+    "name": "Mobile Museum of Art",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilemuseumofart.com/event/adult-wheel-throwing/2027-03-02/",
+   "source": {
+    "name": "Mobile Museum of Art",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.mobilemuseumofart.com/wp-content/uploads/2026/08/pottery.new_.jpg",
+    "credit": "Mobile Museum of Art"
+   },
+   "curation_score": 1,
+   "independent_source_count": 2
+  },
+  {
+   "id": 2087,
+   "series_slug": "south-alabama-baseball-vs-lsu-new-orleans",
+   "title": "South Alabama Baseball vs LSU New Orleans",
+   "start": "2027-03-02T18:00:00-06:00",
+   "end": "2027-03-02T21:00:00-06:00",
+   "all_day": false,
+   "category": "sports",
+   "categories": [
+    "sports"
+   ],
+   "venue": {
+    "slug": "stanky-field",
+    "name": "Stanky Field",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAtkd",
+   "info_url": "https://usajaguars.com/calendar.aspx?game_id=11762&amp;sport_id=1",
+   "source": {
+    "name": "South Alabama Athletics",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2113,
+   "series_slug": "2027-sun-belt-women-s-basketball-championships-1st-round-11-30am-2pm",
+   "title": "2027 Sun Belt Women's Basketball Championships-2nd Round-11:30am & 2pm",
+   "start": "2027-03-03T11:30:00-06:00",
+   "end": "2027-03-03T14:30:00-06:00",
+   "all_day": false,
+   "category": "sports",
+   "categories": [
+    "sports",
+    "food"
+   ],
+   "venue": {
+    "slug": "pensacola-bay-center",
+    "name": "Pensacola Bay Center",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/2027-sun-belt-womens-basketball-championships2nd-pensacola-florida-03-03-2027/event/1B0065499801D16A",
+   "info_url": "https://www.ticketmaster.com/2027-sun-belt-womens-basketball-championships2nd-pensacola-florida-03-03-2027/event/1B0065499801D16A",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2059,
+   "series_slug": "tap-meet-up",
+   "title": "TAP Meet-up",
+   "start": "2027-03-03T18:00:00-06:00",
+   "end": "2027-03-03T20:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "ac-satellite",
+    "name": "AC Satellite",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.alabamacontemporary.org/events/tap-meet-up-2/",
+   "source": {
+    "name": "Alabama Contemporary Art Center",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2147,
+   "series_slug": "2027-antiques-and-garden-show",
+   "title": "2027 Antiques and Garden Show",
+   "start": "2027-03-04T00:00:00-06:00",
+   "end": "2027-03-07T00:00:00-06:00",
+   "all_day": true,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "mobile-convention-center",
+    "name": "Mobile Convention Center",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilearts.org/community-calendar-2",
+   "source": {
+    "name": "Mobile Arts Council community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Antiques-and-Garden-Show_167D1762-91B4-BA10-49A39FACAEB79546_1686cafd-9073-9028-d14d9a6e0f08472f.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 1,
+   "independent_source_count": 2
+  },
+  {
+   "id": 2070,
+   "series_slug": "mmoa-monthly-volunteer-meeting",
+   "title": "MMoA Monthly Volunteer Meeting",
+   "start": "2027-03-04T10:30:00-06:00",
+   "end": "2027-03-04T23:30:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community",
+    "arts"
+   ],
+   "venue": {
+    "slug": "mobile-museum-of-art",
+    "name": "Mobile Museum of Art",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilemuseumofart.com/event/mmoa-monthly-volunteer-meeting/2027-03-04/",
+   "source": {
+    "name": "Mobile Museum of Art",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.mobilemuseumofart.com/wp-content/uploads/2026/02/volunteer-meeting.jpg",
+    "credit": "Mobile Museum of Art"
+   },
+   "curation_score": 0,
+   "independent_source_count": 0
+  },
+  {
+   "id": 2114,
+   "series_slug": "2027-sun-belt-women-s-basketball-championships-1st-round-11-30am-2pm",
+   "title": "2027 Sun Belt Women's Basketball Championships-3rd Round-11:30am & 2pm",
+   "start": "2027-03-04T11:30:00-06:00",
+   "end": "2027-03-04T14:30:00-06:00",
+   "all_day": false,
+   "category": "sports",
+   "categories": [
+    "sports",
+    "food"
+   ],
+   "venue": {
+    "slug": "pensacola-bay-center",
+    "name": "Pensacola Bay Center",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/2027-sun-belt-womens-basketball-championships3rd-pensacola-florida-03-04-2027/event/1B006549980AD19A",
+   "info_url": "https://www.ticketmaster.com/2027-sun-belt-womens-basketball-championships3rd-pensacola-florida-03-04-2027/event/1B006549980AD19A",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2071,
+   "series_slug": "gateway-family-day",
+   "title": "GATEWAY Tour",
+   "start": "2027-03-04T18:30:00-06:00",
+   "end": "2027-03-04T19:30:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts"
+   ],
+   "venue": {
+    "slug": "mobile-museum-of-art",
+    "name": "Mobile Museum of Art",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilemuseumofart.com/event/gateway-tour/2027-03-04/",
+   "source": {
+    "name": "Mobile Museum of Art",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.mobilemuseumofart.com/wp-content/uploads/2026/07/3-Spray-Cans-web.png",
+    "credit": "Mobile Museum of Art"
    },
    "curation_score": 0,
    "independent_source_count": 1

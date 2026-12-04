@@ -71,11 +71,6 @@
       "permanent": true
     },
     {
-      "source": "/events/little-tikes-jump(/)?",
-      "destination": "/venues/pump-it-up-mobile/",
-      "permanent": true
-    },
-    {
       "source": "/events/kids-day-young-entrepreneur-showcase(/)?",
       "destination": "/",
       "permanent": true
@@ -93,11 +88,6 @@
     {
       "source": "/events/art-of-the-paw(/)?",
       "destination": "/venues/eastern-shore-art-center/",
-      "permanent": true
-    },
-    {
-      "source": "/events/pop-and-jump(/)?",
-      "destination": "/venues/pump-it-up-mobile/",
       "permanent": true
     },
     {
@@ -743,11 +733,6 @@
     {
       "source": "/events/38th-annual-jubilee-arts-festival(/)?",
       "destination": "/venues/lott-park/",
-      "permanent": true
-    },
-    {
-      "source": "/events/animal-adoption-event(/)?",
-      "destination": "/venues/blakeley-state-park/",
       "permanent": true
     },
     {
@@ -1638,11 +1623,6 @@
     {
       "source": "/events/fright-night-halloween-party-ii(/)?",
       "destination": "/venues/downtown-fairhope/",
-      "permanent": true
-    },
-    {
-      "source": "/events/the-emo-society(/)?",
-      "destination": "/venues/soul-kitchen/",
       "permanent": true
     },
     {
@@ -2711,11 +2691,6 @@
       "permanent": true
     },
     {
-      "source": "/events/the-market-at-the-pillars-2026(/)?",
-      "destination": "/venues/the-pillars-mobile/",
-      "permanent": true
-    },
-    {
       "source": "/events/santa-is-coming-to-fairhope(/)?",
       "destination": "/venues/downtown-fairhope/",
       "permanent": true
@@ -2733,6 +2708,11 @@
     {
       "source": "/events/bartenders-in-bars-doing-comedy(/)?",
       "destination": "/venues/crescent-theater/",
+      "permanent": true
+    },
+    {
+      "source": "/events/north-by-north-w-dirty-fridays-disco-lemonade(/)?",
+      "destination": "/venues/the-merry-widow/",
       "permanent": true
     },
     {
