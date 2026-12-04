@@ -1,6 +1,6 @@
 {
  "region": "mobile",
- "generated": "2026-12-04T07:18:44Z",
+ "generated": "2026-12-04T07:22:15Z",
  "events": [
   {
    "id": 620,
@@ -2999,6 +2999,41 @@
    "independent_source_count": 1
   },
   {
+   "id": 2131,
+   "series_slug": "hand-built-ceramic-gingerbread-house-luminary",
+   "title": "Hand Built Ceramic Gingerbread House Luminary",
+   "start": "2026-12-05T18:00:00-06:00",
+   "end": "2026-12-05T21:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community",
+    "arts"
+   ],
+   "venue": {
+    "slug": "artisans-hive",
+    "name": "Artisans' Hive",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://artisanshive.com/event/hand-built-gingerbread-house-luminary/",
+   "source": {
+    "name": "The Mob Mom",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://i0.wp.com/themobmom.com/wp-content/uploads/2026/12/handmade.jpg?fit=960%2C504&ssl=1",
+    "credit": "The Mob Mom"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
    "id": 1974,
    "series_slug": "robertsdale-christmas-parade",
    "title": "Robertsdale Christmas Parade",
@@ -5363,9 +5398,9 @@
   {
    "id": 1837,
    "series_slug": "central-midtown-holiday-market-and-open-house",
-   "title": "Central Midtown: Second Saturday Market",
+   "title": "Central Midtown Holiday Open House and Market",
    "start": "2026-12-12T10:00:00-06:00",
-   "end": "2026-12-12T13:00:00-06:00",
+   "end": "2026-12-12T15:00:00-06:00",
    "all_day": false,
    "category": "community",
    "categories": [
