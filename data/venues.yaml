@@ -3089,3 +3089,14 @@
   zip: "36551"
   regions: [coastal]
   notes: "Ice cream and candy shop; second location of the Elberta original."
+
+- slug: artisans-hive
+  name: "Artisans' Hive"
+  aliases: ["Artisans' Hive"]
+  domains: ["artisanshive.com"]
+  address: "2410 Dawes Rd, Suite G"
+  city: Mobile
+  state: AL
+  zip: "36695"
+  regions: [mobile]
+  notes: "Craft studio hosting classes and pop-up craft nights."
