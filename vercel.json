@@ -2716,6 +2716,11 @@
       "permanent": true
     },
     {
+      "source": "/events/turkey-trot-for-hope(/)?",
+      "destination": "/venues/mardi-gras-park/",
+      "permanent": true
+    },
+    {
       "source": "/contact(/)?",
       "destination": "/about/",
       "permanent": true
