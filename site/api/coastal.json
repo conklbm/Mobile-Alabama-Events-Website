@@ -1,6 +1,6 @@
 {
  "region": "coastal",
- "generated": "2026-12-04T07:08:41Z",
+ "generated": "2026-12-04T07:18:44Z",
  "events": [
   {
    "id": 1895,
@@ -583,6 +583,41 @@
    "independent_source_count": 1
   },
   {
+   "id": 1973,
+   "series_slug": "pictures-with-santa-sweet-meltdown-loxley",
+   "title": "Pictures With Santa",
+   "start": "2026-12-05T14:00:00-06:00",
+   "end": "2026-12-05T16:00:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family",
+    "arts"
+   ],
+   "venue": {
+    "slug": "sweet-meltdown-loxley",
+    "name": "Sweet Meltdown Loxley",
+    "city": "Loxley",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://themobmom.com/event/pictures-with-santa-2/",
+   "source": {
+    "name": "The Mob Mom",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://i0.wp.com/themobmom.com/wp-content/uploads/2026/11/912544010_1450532847203035_4125722182683564837_n.jpg?fit=877%2C960&ssl=1",
+    "credit": "The Mob Mom"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
    "id": 1987,
    "series_slug": "dauphin-island-cookie-cookoff",
    "title": "Dauphin Island Cookie Cookoff",
@@ -1154,37 +1189,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 1889,
-   "series_slug": "council-work-session",
-   "title": "Council Work Session & Council Meeting",
-   "start": "2026-12-07T16:00:00-06:00",
-   "end": "2026-12-07T17:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "gulf-shores-city-hall",
-    "name": "Gulf Shores City Hall",
-    "city": "Gulf Shores",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.gulfshoresal.gov/m/calendar/event/detail/16370",
-   "source": {
-    "name": "City of Gulf Shores",
-    "tier": "A",
-    "redistributable": true
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
    "id": 1905,
    "series_slug": "indoor-cycling",
    "title": "Indoor Cycling",
@@ -1372,41 +1376,6 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 1
-  },
-  {
-   "id": 1697,
-   "series_slug": "the-horse-soldiers-war-stories-told-firsthand",
-   "title": "The Horse Soldiers, War Stories Told Firsthand",
-   "start": "2026-12-08T17:00:00-06:00",
-   "end": "2026-12-08T21:00:00-06:00",
-   "all_day": false,
-   "category": "food",
-   "categories": [
-    "food",
-    "community"
-   ],
-   "venue": {
-    "slug": "orange-beach-event-center",
-    "name": "Orange Beach Event Center",
-    "city": "Orange Beach",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.downtownmobile.org/event/the-horse-soldiers-war-stories-told-firsthand/",
-   "source": {
-    "name": "Downtown Mobile Alliance",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/11/cPJx12kaQESZBACetIpr5Q.large_.jpg",
-    "credit": "Downtown Mobile Alliance"
-   },
-   "curation_score": 1,
-   "independent_source_count": 2
   },
   {
    "id": 1907,
@@ -6259,9 +6228,9 @@
   {
    "id": 2111,
    "series_slug": "2027-sun-belt-women-s-basketball-championships-1st-round-11-30am-2pm",
-   "title": "2027 Sun Belt Women's Basketball Championships-1st Round-11:30am & 2pm",
-   "start": "2027-03-02T11:30:00-06:00",
-   "end": "2027-03-02T14:30:00-06:00",
+   "title": "2027 Sun Belt Men's Basketball Championships-1st Round-5pm & 7:30pm",
+   "start": "2027-03-02T17:00:00-06:00",
+   "end": "2027-03-02T20:00:00-06:00",
    "all_day": false,
    "category": "sports",
    "categories": [
@@ -6291,9 +6260,9 @@
   {
    "id": 2113,
    "series_slug": "2027-sun-belt-women-s-basketball-championships-1st-round-11-30am-2pm",
-   "title": "2027 Sun Belt Women's Basketball Championships-2nd Round-11:30am & 2pm",
-   "start": "2027-03-03T11:30:00-06:00",
-   "end": "2027-03-03T14:30:00-06:00",
+   "title": "2027 Sun Belt Men's Basketball Championships-2nd Round-5pm & 7:30pm",
+   "start": "2027-03-03T17:00:00-06:00",
+   "end": "2027-03-03T20:00:00-06:00",
    "all_day": false,
    "category": "sports",
    "categories": [
@@ -6323,9 +6292,9 @@
   {
    "id": 2114,
    "series_slug": "2027-sun-belt-women-s-basketball-championships-1st-round-11-30am-2pm",
-   "title": "2027 Sun Belt Women's Basketball Championships-3rd Round-11:30am & 2pm",
-   "start": "2027-03-04T11:30:00-06:00",
-   "end": "2027-03-04T14:30:00-06:00",
+   "title": "2027 Sun Belt Men's Basketball Championships-3rd Round-5pm & 7:30pm",
+   "start": "2027-03-04T17:00:00-06:00",
+   "end": "2027-03-04T20:00:00-06:00",
    "all_day": false,
    "category": "sports",
    "categories": [

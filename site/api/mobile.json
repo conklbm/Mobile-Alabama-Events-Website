@@ -1,6 +1,6 @@
 {
  "region": "mobile",
- "generated": "2026-12-04T07:08:41Z",
+ "generated": "2026-12-04T07:18:44Z",
  "events": [
   {
    "id": 620,
@@ -1347,75 +1347,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 1999,
-   "series_slug": "christmas-at-africatown-heritage-house",
-   "title": "Christmas at Africatown Heritage House",
-   "start": "2026-12-05T00:00:00-06:00",
-   "end": "2026-12-05T23:59:59-06:00",
-   "all_day": true,
-   "category": "family",
-   "categories": [
-    "family",
-    "arts"
-   ],
-   "venue": {
-    "slug": "africatown-heritage-house",
-    "name": "Africatown Heritage House",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-christmas-at-the-africatown-heritage-house-2026-12-05",
-   "source": {
-    "name": "Mobile County community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/AHH-Christmas_8EA4FAE3-975C-EF27-8DD0158CB0072D5A_8ea8b73d-bd15-2163-f8b30b2ac2d6a43f.jpg",
-    "credit": "Visit Mobile"
-   },
-   "curation_score": 2,
-   "independent_source_count": 2
-  },
-  {
-   "id": 2005,
-   "series_slug": "holiday-homes-tour",
-   "title": "Holiday Homes Tour",
-   "start": "2026-12-05T00:00:00-06:00",
-   "end": "2026-12-05T23:59:59-06:00",
-   "all_day": true,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "historic-oakleigh-house-museum",
-    "name": "The Historic Oakleigh House Museum",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilecountyal.gov/community_events/events/holiday-homes-tour-2026-12-05",
-   "source": {
-    "name": "Mobile County community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Oakleigh-Christmas_C75B3181-E412-47B8-0540C607B2DC4B0C_c76364f6-f32e-f082-6c29a586863baddd.jpg",
-    "credit": "Visit Mobile"
-   },
-   "curation_score": 2,
-   "independent_source_count": 2
-  },
-  {
    "id": 2010,
    "series_slug": "monet-on-the-rocks-resin-and-glass-holiday-class",
    "title": "Monet on The Rocks: Resin and Glass Holiday Class",
@@ -1578,6 +1509,41 @@
    },
    "image": {
     "url": "https://i0.wp.com/themobmom.com/wp-content/uploads/2026/11/912605592_1762052399256880_5411575422521282503_n.jpg?fit=960%2C541&ssl=1",
+    "credit": "The Mob Mom"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2121,
+   "series_slug": "pancake-breakfast-with-santa",
+   "title": "Pancake Breakfast with Santa",
+   "start": "2026-12-05T08:00:00-06:00",
+   "end": "2026-12-05T10:00:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family",
+    "community"
+   ],
+   "venue": {
+    "slug": "tillmans-corner-community-center",
+    "name": "Tillman's Corner Community Center",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://themobmom.com/event/pancake-breakfast-with-santa/",
+   "source": {
+    "name": "The Mob Mom",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://i0.wp.com/themobmom.com/wp-content/uploads/2026/12/pancakes-with-santa.jpg?fit=960%2C960&ssl=1",
     "credit": "The Mob Mom"
    },
    "curation_score": 1,
@@ -1902,6 +1868,74 @@
    "independent_source_count": 1
   },
   {
+   "id": 2123,
+   "series_slug": "santa-photos-at-dog-days-barkery",
+   "title": "Santa Photos at Dog Days Barkery",
+   "start": "2026-12-05T09:00:00-06:00",
+   "end": "2026-12-05T12:00:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family"
+   ],
+   "venue": {
+    "slug": "dog-days-barkery",
+    "name": "Dog Days Barkery",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://themobmom.com/event/santa-photos-at-dog-days-barkery/",
+   "source": {
+    "name": "The Mob Mom",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://i0.wp.com/themobmom.com/wp-content/uploads/2026/12/santa-photos.jpg?fit=960%2C702&ssl=1",
+    "credit": "The Mob Mom"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2125,
+   "series_slug": "murphy-makers-market",
+   "title": "Murphy Makers Market",
+   "start": "2026-12-05T09:00:00-06:00",
+   "end": "2026-12-05T15:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "murphy-high-school",
+    "name": "Murphy High School",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://themobmom.com/event/murphy-makers-market/",
+   "source": {
+    "name": "The Mob Mom",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://i0.wp.com/themobmom.com/wp-content/uploads/2026/12/makers-market.jpg?fit=960%2C504&ssl=1",
+    "credit": "The Mob Mom"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
    "id": 2126,
    "series_slug": "little-tikes-jump",
    "title": "Little Tikes Jump",
@@ -2170,6 +2204,40 @@
    "independent_source_count": 1
   },
   {
+   "id": 2005,
+   "series_slug": "holiday-homes-tour",
+   "title": "Holiday Homes Tour",
+   "start": "2026-12-05T10:00:00-06:00",
+   "end": "2026-12-05T17:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "historic-oakleigh-house-museum",
+    "name": "The Historic Oakleigh House Museum",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/holiday-homes-tour-2026-12-05",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Oakleigh-Christmas_C75B3181-E412-47B8-0540C607B2DC4B0C_c76364f6-f32e-f082-6c29a586863baddd.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 2,
+   "independent_source_count": 2
+  },
+  {
    "id": 1695,
    "series_slug": "santa-saturdays-2026",
    "title": "Santa Saturdays - 2026",
@@ -2228,9 +2296,12 @@
     "tier": "C",
     "redistributable": false
    },
-   "image": null,
-   "curation_score": 1,
-   "independent_source_count": 1
+   "image": {
+    "url": "https://i0.wp.com/themobmom.com/wp-content/uploads/2026/12/tc-christmas-parade.jpg?fit=1080%2C1080&ssl=1",
+    "credit": "The Mob Mom"
+   },
+   "curation_score": 2,
+   "independent_source_count": 2
   },
   {
    "id": 1240,
@@ -2526,6 +2597,41 @@
    "independent_source_count": 1
   },
   {
+   "id": 1999,
+   "series_slug": "christmas-at-africatown-heritage-house",
+   "title": "Christmas at the Africatown Heritage House",
+   "start": "2026-12-05T13:00:00-06:00",
+   "end": "2026-12-05T15:00:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family",
+    "arts"
+   ],
+   "venue": {
+    "slug": "africatown-heritage-house",
+    "name": "Africatown Heritage House",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-christmas-at-the-africatown-heritage-house-2026-12-05",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/AHH-Christmas_8EA4FAE3-975C-EF27-8DD0158CB0072D5A_8ea8b73d-bd15-2163-f8b30b2ac2d6a43f.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 2,
+   "independent_source_count": 2
+  },
+  {
    "id": 1162,
    "series_slug": "south-alabama-men-s-basketball-vs-old-dominion",
    "title": "South Alabama Men's Basketball vs UTSA",
@@ -2630,6 +2736,72 @@
    "independent_source_count": 1
   },
   {
+   "id": 1973,
+   "series_slug": "pictures-with-santa-sweet-meltdown-loxley",
+   "title": "Pictures With Santa",
+   "start": "2026-12-05T14:00:00-06:00",
+   "end": "2026-12-05T16:00:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family",
+    "arts"
+   ],
+   "venue": {
+    "slug": "sweet-meltdown-loxley",
+    "name": "Sweet Meltdown Loxley",
+    "city": "Loxley",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://themobmom.com/event/pictures-with-santa-2/",
+   "source": {
+    "name": "The Mob Mom",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://i0.wp.com/themobmom.com/wp-content/uploads/2026/11/912544010_1450532847203035_4125722182683564837_n.jpg?fit=877%2C960&ssl=1",
+    "credit": "The Mob Mom"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2144,
+   "series_slug": "bayou-la-batre-christmas-parade",
+   "title": "Bayou La Batre Christmas Parade",
+   "start": "2026-12-05T14:00:00-06:00",
+   "end": "2026-12-05T17:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "alba-middle-school",
+    "name": "Peter F. Alba Middle School",
+    "city": "Bayou La Batre",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-bayou-la-batre-christmas-parade-2026-12-05",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
    "id": 2130,
    "series_slug": "pop-and-jump",
    "title": "Pop & Jump at Pump It Up",
@@ -2729,38 +2901,6 @@
    },
    "curation_score": 2,
    "independent_source_count": 2
-  },
-  {
-   "id": 643,
-   "series_slug": "paint-and-sip-12-and-up",
-   "title": "Paint and Sip",
-   "start": "2026-12-05T17:00:00-06:00",
-   "end": "2026-12-05T19:00:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family",
-    "arts"
-   ],
-   "venue": {
-    "slug": "downtown-fairhope",
-    "name": "Downtown Fairhope",
-    "city": "Fairhope",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://esartcenter.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F53252",
-   "source": {
-    "name": "Eastern Shore Art Center",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 0
   },
   {
    "id": 1988,
@@ -4104,40 +4244,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 13,
-   "series_slug": "prototyping-lab-open-house-night",
-   "title": "Prototyping Lab Open House Night!",
-   "start": "2026-12-10T16:00:00-06:00",
-   "end": "2026-12-10T17:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "innovation-portal",
-    "name": "Innovation Portal",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.innovation-portal.com/event/prototyping-lab-open-house-night/2026-12-10/",
-   "source": {
-    "name": "Innovation Portal",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.innovation-portal.com/wp-content/uploads/2025/09/Beginner-3D-Modeling-Workshop-2.png",
-    "credit": "Innovation Portal"
-   },
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
    "id": 1867,
    "series_slug": "first-us-bank-holiday-wine-and-cheese-event",
    "title": "First US Bank Holiday Wine and Cheese Event",
@@ -4462,8 +4568,8 @@
     "url": "https://www.downtownmobile.org/wp-content/uploads/2026/11/christmas_final.jpg",
     "credit": "Downtown Mobile Alliance"
    },
-   "curation_score": 2,
-   "independent_source_count": 2
+   "curation_score": 3,
+   "independent_source_count": 3
   },
   {
    "id": 142,
@@ -4502,14 +4608,14 @@
   {
    "id": 1272,
    "series_slug": "second-annual-holiday-member-guest-social",
-   "title": "Second Annual Holiday Member-Guest Social",
+   "title": "Holiday Member Guest Social",
    "start": "2026-12-11T18:00:00-06:00",
    "end": "2026-12-11T20:00:00-06:00",
    "all_day": false,
-   "category": "arts",
+   "category": "music",
    "categories": [
-    "arts",
-    "family"
+    "music",
+    "arts"
    ],
    "venue": {
     "slug": "mobile-museum-of-art",
@@ -5091,38 +5197,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 1310,
-   "series_slug": "saraland-mistletoe-market",
-   "title": "Saraland Mistletoe Market",
-   "start": "2026-12-12T09:00:00-06:00",
-   "end": "2026-12-12T16:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community",
-    "family"
-   ],
-   "venue": {
-    "slug": "town-center-park-saraland",
-    "name": "Town Center Park",
-    "city": "Saraland",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-saraland-mistletoe-market-2026-12-12",
-   "source": {
-    "name": "Mobile County community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
    "id": 1984,
    "series_slug": "grinchmas-at-the-exploreum-exploreum-science-center",
    "title": "Grinchmas at the Exploreum",
@@ -5307,9 +5381,9 @@
    },
    "price": "",
    "ticket_url": "",
-   "info_url": "https://www.mobilearts.org/community-calendar-2",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/central-midtown-holiday-open-house-and-market-2026-12-12",
    "source": {
-    "name": "Mobile Arts Council community calendar",
+    "name": "Mobile County community calendar",
     "tier": "C",
     "redistributable": false
    },
@@ -5317,8 +5391,8 @@
     "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Central_Midtown-600-x-422-px-_F5F7DB42-9E8B-A656-9D11F7AFAB9C3A68_f5fd9042-f5c9-2931-11b4903b90cb5c03.jpg",
     "credit": "Visit Mobile"
    },
-   "curation_score": 1,
-   "independent_source_count": 2
+   "curation_score": 2,
+   "independent_source_count": 3
   },
   {
    "id": 1699,
@@ -7463,6 +7537,38 @@
    "independent_source_count": 1
   },
   {
+   "id": 2136,
+   "series_slug": "25th-annual-santa-run",
+   "title": "25th Annual Santa Run",
+   "start": "2026-12-19T10:00:00-06:00",
+   "end": "2026-12-19T13:00:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family",
+    "active"
+   ],
+   "venue": {
+    "slug": "carpe-diem-coffee-tea-co",
+    "name": "Carpe Diem Coffee & Tea Co.",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/25th-annual-santa-run-2026-12-19",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
    "id": 615,
    "series_slug": "south-alabama-women-s-basketball-vs-southeastern-baptist-exh",
    "title": "South Alabama Women's Basketball vs Marshall - Holiday Hoops",
@@ -7662,38 +7768,6 @@
    "independent_source_count": 0
   },
   {
-   "id": 2093,
-   "series_slug": "it-s-a-wonderful-life",
-   "title": "It's a Wonderful Life",
-   "start": "2026-12-20T14:00:00-06:00",
-   "end": "2026-12-20T17:00:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts",
-    "family"
-   ],
-   "venue": {
-    "slug": "crescent-theater",
-    "name": "Crescent Theater",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "$12.15-14.41",
-   "ticket_url": "https://www.ticketweb.com/event/its-a-wonderful-life-crescent-theater-tickets/15088843",
-   "info_url": "https://www.ticketweb.com/event/its-a-wonderful-life-crescent-theater-tickets/15088843",
-   "source": {
-    "name": "Ticketmaster",
-    "tier": "B",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
    "id": 1978,
    "series_slug": "christmas-and-all-that-jazz",
    "title": "Christmas and All That Jazz",
@@ -7722,11 +7796,43 @@
     "redistributable": false
    },
    "image": {
-    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/11.24.26-FINAL-DRAFT-1-_CF90B140-CF1B-2894-01FD418C7BFDE72D_cf935bea-d17a-2a6b-1a4f4cec7ca68ce0.jpg",
-    "credit": "Visit Mobile"
+    "url": "https://92zew.net/wp-content/uploads/2026/12/Christmas-and-all-that-jazz-feat-346-x-245-px.jpg",
+    "credit": "92ZEW"
    },
-   "curation_score": 2,
-   "independent_source_count": 2
+   "curation_score": 3,
+   "independent_source_count": 3
+  },
+  {
+   "id": 2093,
+   "series_slug": "it-s-a-wonderful-life",
+   "title": "It's a Wonderful Life",
+   "start": "2026-12-20T18:00:00-06:00",
+   "end": "2026-12-20T21:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts",
+    "family"
+   ],
+   "venue": {
+    "slug": "crescent-theater",
+    "name": "Crescent Theater",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "$12.15-14.41",
+   "ticket_url": "https://www.ticketweb.com/event/its-a-wonderful-life-crescent-theater-tickets/15088843",
+   "info_url": "https://www.ticketweb.com/event/its-a-wonderful-life-crescent-theater-tickets/15088843",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
   },
   {
    "id": 1626,
@@ -8279,40 +8385,6 @@
    "independent_source_count": 0
   },
   {
-   "id": 391,
-   "series_slug": "la-ai-meetup",
-   "title": "LA-AI Meetup",
-   "start": "2026-12-25T15:30:00-06:00",
-   "end": "2026-12-25T17:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "innovation-portal",
-    "name": "Innovation Portal",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.innovation-portal.com/event/la-ai-meetup-2-4/2026-12-25/",
-   "source": {
-    "name": "Innovation Portal",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.innovation-portal.com/wp-content/uploads/2024/03/IP_Meetup-2-28-25-copy-scaled.png",
-    "credit": "Innovation Portal"
-   },
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
    "id": 1488,
    "series_slug": "2026-68-ventures-bowl",
    "title": "2026 68 Ventures Bowl",
@@ -8607,40 +8679,6 @@
    },
    "curation_score": 2,
    "independent_source_count": 3
-  },
-  {
-   "id": 392,
-   "series_slug": "prototyping-lab-3d-modeling-workshop",
-   "title": "Prototyping Lab 3D Modeling Workshop",
-   "start": "2026-12-29T16:00:00-06:00",
-   "end": "2026-12-29T17:30:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "innovation-portal",
-    "name": "Innovation Portal",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.innovation-portal.com/event/prototyping-lab-3d-modeling-workshop-4/2026-12-29/",
-   "source": {
-    "name": "Innovation Portal",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.innovation-portal.com/wp-content/uploads/2025/09/Beginner-3D-Modeling-Workshop-1-1.png",
-    "credit": "Innovation Portal"
-   },
-   "curation_score": 0,
-   "independent_source_count": 1
   },
   {
    "id": 1631,
@@ -9284,9 +9322,12 @@
     "tier": "A",
     "redistributable": false
    },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 0
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Mitchell-Ctr-empty_CCE05263-C9AA-8802-9363A72EDAEB76CE_ccecf511-9a53-2085-7d16fbc75a3c4116.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
   },
   {
    "id": 1402,
@@ -10737,14 +10778,14 @@
   {
    "id": 1741,
    "series_slug": "lighting-of-the-tree",
-   "title": "Lighting of the Mardi Gras Tree",
+   "title": "Lighting of the Mardi Gras Tree and Brass Band Showcase",
    "start": "2027-01-09T17:30:00-06:00",
    "end": "2027-01-09T19:00:00-06:00",
    "all_day": false,
-   "category": "family",
+   "category": "music",
    "categories": [
-    "family",
-    "music"
+    "music",
+    "food"
    ],
    "venue": {
     "slug": "mardi-gras-park",
@@ -11422,14 +11463,14 @@
   {
    "id": 1393,
    "series_slug": "jewish-film-festival-the-mad-dog-of-europe",
-   "title": "Jewish Film Festival – The Mad Dog of Europe",
+   "title": "Jewish Film Festival: 'The Mad Dog of Europe'",
    "start": "2027-01-14T14:00:00-06:00",
    "end": "2027-01-14T16:00:00-06:00",
    "all_day": false,
-   "category": "arts",
+   "category": "community",
    "categories": [
-    "arts",
-    "community"
+    "community",
+    "arts"
    ],
    "venue": {
     "slug": "mobile-museum-of-art",
@@ -11453,40 +11494,6 @@
    },
    "curation_score": 1,
    "independent_source_count": 2
-  },
-  {
-   "id": 1124,
-   "series_slug": "prototyping-lab-open-house-night",
-   "title": "Prototyping Lab Open House Night!",
-   "start": "2027-01-14T16:00:00-06:00",
-   "end": "2027-01-14T17:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "innovation-portal",
-    "name": "Innovation Portal",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.innovation-portal.com/event/prototyping-lab-open-house-night/2027-01-14/",
-   "source": {
-    "name": "Innovation Portal",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.innovation-portal.com/wp-content/uploads/2025/09/Beginner-3D-Modeling-Workshop-2.png",
-    "credit": "Innovation Portal"
-   },
-   "curation_score": 0,
-   "independent_source_count": 1
   },
   {
    "id": 1197,
@@ -11588,14 +11595,14 @@
   {
    "id": 1278,
    "series_slug": "family-fun-night-at-the-gardens-karaoke-music-trivia",
-   "title": "Family Fun Night at the Gardens: Karaoke & Music Trivia",
+   "title": "Family Fun Night at the Gardens",
    "start": "2027-01-15T18:00:00-06:00",
    "end": "2027-01-15T20:30:00-06:00",
    "all_day": false,
-   "category": "arts",
+   "category": "family",
    "categories": [
-    "arts",
-    "family"
+    "family",
+    "nightlife"
    ],
    "venue": {
     "slug": "bellingrath-gardens",
@@ -11783,6 +11790,37 @@
    },
    "image": null,
    "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2135,
+   "series_slug": "mob-puzzle-showdown-james-m-seals-jr-community-cen",
+   "title": "Mob Puzzle Showdown",
+   "start": "2027-01-16T08:30:00-06:00",
+   "end": "2027-01-16T12:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "james-seals-community-center",
+    "name": "James M. Seals, Jr. Community Center",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/mob-puzzle-showdown-2027-01-16",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
    "independent_source_count": 1
   },
   {
@@ -12446,7 +12484,7 @@
   {
    "id": 2099,
    "series_slug": "joe-nichols-locash-benefiting-st-jude",
-   "title": "Joe Nichols & Locash benefiting St Jude",
+   "title": "Joe Nichols",
    "start": "2027-01-20T19:00:00-06:00",
    "end": "2027-01-20T22:00:00-06:00",
    "all_day": false,
@@ -13027,40 +13065,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 1269,
-   "series_slug": "prototyping-lab-3d-modeling-workshop",
-   "title": "Prototyping Lab 3D Modeling Workshop",
-   "start": "2027-01-26T16:00:00-06:00",
-   "end": "2027-01-26T17:30:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "innovation-portal",
-    "name": "Innovation Portal",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.innovation-portal.com/event/prototyping-lab-3d-modeling-workshop-4/2027-01-26/",
-   "source": {
-    "name": "Innovation Portal",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.innovation-portal.com/wp-content/uploads/2025/09/Beginner-3D-Modeling-Workshop-1-1.png",
-    "credit": "Innovation Portal"
-   },
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
    "id": 1275,
    "series_slug": "driven-to-draw-tuesday-pm",
    "title": "Driven to Draw Tuesday PM – Jan",
@@ -13386,40 +13390,6 @@
    },
    "image": null,
    "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1343,
-   "series_slug": "la-ai-meetup",
-   "title": "LA-AI Meetup",
-   "start": "2027-01-29T15:30:00-06:00",
-   "end": "2027-01-29T17:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "innovation-portal",
-    "name": "Innovation Portal",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.innovation-portal.com/event/la-ai-meetup-2-4/2027-01-29/",
-   "source": {
-    "name": "Innovation Portal",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.innovation-portal.com/wp-content/uploads/2024/03/IP_Meetup-2-28-25-copy-scaled.png",
-    "credit": "Innovation Portal"
-   },
-   "curation_score": 0,
    "independent_source_count": 1
   },
   {
@@ -14470,40 +14440,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 1721,
-   "series_slug": "prototyping-lab-open-house-night",
-   "title": "Prototyping Lab Open House Night!",
-   "start": "2027-02-11T16:00:00-06:00",
-   "end": "2027-02-11T17:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "innovation-portal",
-    "name": "Innovation Portal",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.innovation-portal.com/event/prototyping-lab-open-house-night/2027-02-11/",
-   "source": {
-    "name": "Innovation Portal",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.innovation-portal.com/wp-content/uploads/2025/09/Beginner-3D-Modeling-Workshop-2.png",
-    "credit": "Innovation Portal"
-   },
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
    "id": 1755,
    "series_slug": "lucky-leaves-bingo-night",
    "title": "Lucky Leaves Bingo Night",
@@ -14710,9 +14646,9 @@
   {
    "id": 2073,
    "series_slug": "south-alabama-softball-vs-coastal-alabama",
-   "title": "South Alabama Softball vs New Haven",
-   "start": "2027-02-12T16:30:00-06:00",
-   "end": "2027-02-12T18:30:00-06:00",
+   "title": "South Alabama Softball vs Belmont",
+   "start": "2027-02-12T19:00:00-06:00",
+   "end": "2027-02-12T21:00:00-06:00",
    "all_day": false,
    "category": "community",
    "categories": [
@@ -14994,37 +14930,6 @@
    "independent_source_count": 0
   },
   {
-   "id": 2074,
-   "series_slug": "south-alabama-softball-vs-coastal-alabama",
-   "title": "South Alabama Softball vs Monmouth",
-   "start": "2027-02-13T14:00:00-06:00",
-   "end": "2027-02-13T16:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "usa-jaguar-field",
-    "name": "Jaguar Field (South Alabama Softball)",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://usajaguars.com/calendar.aspx?game_id=11725&amp;sport_id=9",
-   "source": {
-    "name": "South Alabama Athletics",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 0
-  },
-  {
    "id": 1754,
    "series_slug": "painting-the-figure-part-1",
    "title": "Painting the Figure (Part 2)",
@@ -15083,6 +14988,37 @@
    "info_url": "https://esartcenter.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F53252",
    "source": {
     "name": "Eastern Shore Art Center",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 0
+  },
+  {
+   "id": 2074,
+   "series_slug": "south-alabama-softball-vs-coastal-alabama",
+   "title": "South Alabama Softball vs Southeast Missouri State",
+   "start": "2027-02-13T19:00:00-06:00",
+   "end": "2027-02-13T21:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "usa-jaguar-field",
+    "name": "Jaguar Field (South Alabama Softball)",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://usajaguars.com/calendar.aspx?game_id=11725&amp;sport_id=9",
+   "source": {
+    "name": "South Alabama Athletics",
     "tier": "A",
     "redistributable": false
    },
@@ -15561,37 +15497,6 @@
    "independent_source_count": 0
   },
   {
-   "id": 2076,
-   "series_slug": "south-alabama-softball-vs-coastal-alabama",
-   "title": "South Alabama Softball vs Furman",
-   "start": "2027-02-19T16:30:00-06:00",
-   "end": "2027-02-19T18:30:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "usa-jaguar-field",
-    "name": "Jaguar Field (South Alabama Softball)",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://usajaguars.com/calendar.aspx?game_id=11728&amp;sport_id=9",
-   "source": {
-    "name": "South Alabama Athletics",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 0
-  },
-  {
    "id": 2075,
    "series_slug": "south-alabama-baseball-vs-tulane-university",
    "title": "South Alabama Baseball vs Kentucky",
@@ -15621,6 +15526,37 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 1
+  },
+  {
+   "id": 2076,
+   "series_slug": "south-alabama-softball-vs-coastal-alabama",
+   "title": "South Alabama Softball vs Alabama",
+   "start": "2027-02-19T19:00:00-06:00",
+   "end": "2027-02-19T21:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "usa-jaguar-field",
+    "name": "Jaguar Field (South Alabama Softball)",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://usajaguars.com/calendar.aspx?game_id=11728&amp;sport_id=9",
+   "source": {
+    "name": "South Alabama Athletics",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 0
   },
   {
    "id": 1942,
@@ -15973,6 +15909,37 @@
    "independent_source_count": 1
   },
   {
+   "id": 2079,
+   "series_slug": "south-alabama-softball-vs-coastal-alabama",
+   "title": "South Alabama Softball vs Middle Tennessee",
+   "start": "2027-02-20T19:00:00-06:00",
+   "end": "2027-02-20T21:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "usa-jaguar-field",
+    "name": "Jaguar Field (South Alabama Softball)",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://usajaguars.com/calendar.aspx?game_id=11731&amp;sport_id=9",
+   "source": {
+    "name": "South Alabama Athletics",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 0
+  },
+  {
    "id": 2081,
    "series_slug": "south-alabama-softball-vs-coastal-alabama",
    "title": "South Alabama Softball vs Alabama",
@@ -16067,40 +16034,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 1887,
-   "series_slug": "prototyping-lab-3d-modeling-workshop",
-   "title": "Prototyping Lab 3D Modeling Workshop",
-   "start": "2027-02-23T16:00:00-06:00",
-   "end": "2027-02-23T17:30:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "innovation-portal",
-    "name": "Innovation Portal",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.innovation-portal.com/event/prototyping-lab-3d-modeling-workshop-4/2027-02-23/",
-   "source": {
-    "name": "Innovation Portal",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.innovation-portal.com/wp-content/uploads/2025/09/Beginner-3D-Modeling-Workshop-1-1.png",
-    "credit": "Innovation Portal"
-   },
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
    "id": 1944,
    "series_slug": "sqwerv",
    "title": "Sqwerv",
@@ -16133,40 +16066,6 @@
    },
    "curation_score": 1,
    "independent_source_count": 2
-  },
-  {
-   "id": 2008,
-   "series_slug": "louisiana-lafayette-ragin-cajuns-at-south-alabama-jaguars-womens",
-   "title": "Louisiana Lafayette Ragin Cajuns at South Alabama Jaguars Womens Basketball",
-   "start": "2027-02-24T00:00:00-06:00",
-   "end": "2027-02-24T23:59:59-06:00",
-   "all_day": true,
-   "category": "sports",
-   "categories": [
-    "sports"
-   ],
-   "venue": {
-    "slug": "usa-mitchell-center",
-    "name": "USA Mitchell Center",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobile.org/event/louisiana-lafayette-ragin-cajuns-at-south-alabama-jaguars-womens-basketball/24418/",
-   "source": {
-    "name": "Visit Mobile",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Mitchell-Ctr-empty_2B15AC32-91F7-5E0E-8DF0621C66E27D37_2b162a95-f2a0-1714-2c0cdfee9796f3a2.jpg",
-    "credit": "Visit Mobile"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
   },
   {
    "id": 2009,
@@ -16303,6 +16202,40 @@
     "credit": "Mobile Museum of Art"
    },
    "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2082,
+   "series_slug": "south-alabama-women-s-basketball-vs-louisiana-tech-international",
+   "title": "South Alabama Men's Basketball vs ULM",
+   "start": "2027-02-24T19:00:00-06:00",
+   "end": "2027-02-24T21:00:00-06:00",
+   "all_day": false,
+   "category": "sports",
+   "categories": [
+    "sports"
+   ],
+   "venue": {
+    "slug": "usa-mitchell-center",
+    "name": "USA Mitchell Center",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://usajaguars.com/calendar.aspx?game_id=11656&amp;sport_id=18",
+   "source": {
+    "name": "South Alabama Athletics",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Mitchell-Ctr-empty_2B15AC32-91F7-5E0E-8DF0621C66E27D37_2b162a95-f2a0-1714-2c0cdfee9796f3a2.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 1,
    "independent_source_count": 1
   },
   {
@@ -16726,7 +16659,7 @@
    "series_slug": "shelly-belly",
    "title": "Shelly Belly",
    "start": "2027-02-27T19:00:00-06:00",
-   "end": "2027-02-27T22:00:00-06:00",
+   "end": "2027-02-27T21:00:00-06:00",
    "all_day": false,
    "category": "arts",
    "categories": [
@@ -16856,9 +16789,9 @@
   {
    "id": 2111,
    "series_slug": "2027-sun-belt-women-s-basketball-championships-1st-round-11-30am-2pm",
-   "title": "2027 Sun Belt Women's Basketball Championships-1st Round-11:30am & 2pm",
-   "start": "2027-03-02T11:30:00-06:00",
-   "end": "2027-03-02T14:30:00-06:00",
+   "title": "2027 Sun Belt Men's Basketball Championships-1st Round-5pm & 7:30pm",
+   "start": "2027-03-02T17:00:00-06:00",
+   "end": "2027-03-02T20:00:00-06:00",
    "all_day": false,
    "category": "sports",
    "categories": [
@@ -16954,9 +16887,9 @@
   {
    "id": 2113,
    "series_slug": "2027-sun-belt-women-s-basketball-championships-1st-round-11-30am-2pm",
-   "title": "2027 Sun Belt Women's Basketball Championships-2nd Round-11:30am & 2pm",
-   "start": "2027-03-03T11:30:00-06:00",
-   "end": "2027-03-03T14:30:00-06:00",
+   "title": "2027 Sun Belt Men's Basketball Championships-2nd Round-5pm & 7:30pm",
+   "start": "2027-03-03T17:00:00-06:00",
+   "end": "2027-03-03T20:00:00-06:00",
    "all_day": false,
    "category": "sports",
    "categories": [
@@ -17015,40 +16948,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 2147,
-   "series_slug": "2027-antiques-and-garden-show",
-   "title": "2027 Antiques and Garden Show",
-   "start": "2027-03-04T00:00:00-06:00",
-   "end": "2027-03-07T00:00:00-06:00",
-   "all_day": true,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "mobile-convention-center",
-    "name": "Mobile Convention Center",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilearts.org/community-calendar-2",
-   "source": {
-    "name": "Mobile Arts Council community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Antiques-and-Garden-Show_167D1762-91B4-BA10-49A39FACAEB79546_1686cafd-9073-9028-d14d9a6e0f08472f.jpg",
-    "credit": "Visit Mobile"
-   },
-   "curation_score": 1,
-   "independent_source_count": 2
-  },
-  {
    "id": 2070,
    "series_slug": "mmoa-monthly-volunteer-meeting",
    "title": "MMoA Monthly Volunteer Meeting",
@@ -17086,9 +16985,9 @@
   {
    "id": 2114,
    "series_slug": "2027-sun-belt-women-s-basketball-championships-1st-round-11-30am-2pm",
-   "title": "2027 Sun Belt Women's Basketball Championships-3rd Round-11:30am & 2pm",
-   "start": "2027-03-04T11:30:00-06:00",
-   "end": "2027-03-04T14:30:00-06:00",
+   "title": "2027 Sun Belt Men's Basketball Championships-3rd Round-5pm & 7:30pm",
+   "start": "2027-03-04T17:00:00-06:00",
+   "end": "2027-03-04T20:00:00-06:00",
    "all_day": false,
    "category": "sports",
    "categories": [
@@ -17114,6 +17013,40 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 1
+  },
+  {
+   "id": 2147,
+   "series_slug": "2027-antiques-and-garden-show",
+   "title": "2027 Antiques and Garden Show",
+   "start": "2027-03-04T18:00:00-06:00",
+   "end": "2027-03-04T21:00:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family"
+   ],
+   "venue": {
+    "slug": "mobile-convention-center",
+    "name": "Mobile Convention Center",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilearts.org/community-calendar-2",
+   "source": {
+    "name": "Mobile Arts Council community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Antiques-and-Garden-Show_167D1762-91B4-BA10-49A39FACAEB79546_1686cafd-9073-9028-d14d9a6e0f08472f.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 1,
+   "independent_source_count": 2
   },
   {
    "id": 2071,
