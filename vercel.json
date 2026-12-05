@@ -2721,6 +2721,16 @@
       "permanent": true
     },
     {
+      "source": "/events/flora-bama-s-thanksgiving-potluck(/)?",
+      "destination": "/venues/flora-bama/",
+      "permanent": true
+    },
+    {
+      "source": "/events/thanksgiving-at-le-moynes-chophouse(/)?",
+      "destination": "/venues/the-admiral-hotel/",
+      "permanent": true
+    },
+    {
       "source": "/contact(/)?",
       "destination": "/about/",
       "permanent": true
