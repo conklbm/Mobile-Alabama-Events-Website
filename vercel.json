@@ -2731,6 +2731,36 @@
       "permanent": true
     },
     {
+      "source": "/events/south-alabama-football-vs-app-state-senior-day(/)?",
+      "destination": "/venues/hancock-whitney-stadium/",
+      "permanent": true
+    },
+    {
+      "source": "/events/only-locals-comedy-showcase-black-friday-edition(/)?",
+      "destination": "/venues/crescent-theater/",
+      "permanent": true
+    },
+    {
+      "source": "/events/tko-reunion-w-dj-charles-iii-corey-biggs(/)?",
+      "destination": "/venues/alabama-music-box/",
+      "permanent": true
+    },
+    {
+      "source": "/events/ryan-dyer(/)?",
+      "destination": "/venues/soul-kitchen/",
+      "permanent": true
+    },
+    {
+      "source": "/events/dueling-pianos(/)?",
+      "destination": "/venues/electric-piano-parlor/",
+      "permanent": true
+    },
+    {
+      "source": "/events/mobile-harbor-cruise-featuring-the-uss-enterprise-mobile-convention-center(/)?",
+      "destination": "/venues/mobile-convention-center/",
+      "permanent": true
+    },
+    {
       "source": "/contact(/)?",
       "destination": "/about/",
       "permanent": true
