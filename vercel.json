@@ -2756,8 +2756,48 @@
       "permanent": true
     },
     {
+      "source": "/events/coastal-half-marathon-5k-1-mile-run(/)?",
+      "destination": "/venues/orange-beach-sportsplex/",
+      "permanent": true
+    },
+    {
+      "source": "/events/fairhope-s-small-business-saturday-2026(/)?",
+      "destination": "/venues/downtown-fairhope/",
+      "permanent": true
+    },
+    {
+      "source": "/events/mobile-harbor-cruise-featuring-the-uss-enterprise(/)?",
+      "destination": "/venues/blakeley-state-park/",
+      "permanent": true
+    },
+    {
+      "source": "/events/the-blowout-bar-small-business-saturday(/)?",
+      "destination": "/venues/the-blowout-bar/",
+      "permanent": true
+    },
+    {
       "source": "/events/mobile-harbor-cruise-featuring-the-uss-enterprise-mobile-convention-center(/)?",
       "destination": "/venues/mobile-convention-center/",
+      "permanent": true
+    },
+    {
+      "source": "/events/small-business-saturday-holiday-market(/)?",
+      "destination": "/venues/mardi-gras-park/",
+      "permanent": true
+    },
+    {
+      "source": "/events/hunchofest-presented-by-nmbg-jay(/)?",
+      "destination": "/venues/alabama-music-box/",
+      "permanent": true
+    },
+    {
+      "source": "/events/holiday-hive-christmas-market(/)?",
+      "destination": "/venues/downtown-fairhope/",
+      "permanent": true
+    },
+    {
+      "source": "/events/battle-at-the-bay-florida-state-vs-university-of-west-florida(/)?",
+      "destination": "/venues/pensacola-bay-center/",
       "permanent": true
     },
     {
