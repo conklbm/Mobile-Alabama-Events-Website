@@ -2791,6 +2791,11 @@
       "permanent": true
     },
     {
+      "source": "/events/holiday-paint-sip(/)?",
+      "destination": "/venues/the-frenchmen/",
+      "permanent": true
+    },
+    {
       "source": "/events/holiday-hive-christmas-market(/)?",
       "destination": "/venues/downtown-fairhope/",
       "permanent": true
@@ -2798,6 +2803,11 @@
     {
       "source": "/events/battle-at-the-bay-florida-state-vs-university-of-west-florida(/)?",
       "destination": "/venues/pensacola-bay-center/",
+      "permanent": true
+    },
+    {
+      "source": "/events/mobile-chamber-music-presents-trio-bolero-spanish-themed-art-show(/)?",
+      "destination": "/venues/central-midtown/",
       "permanent": true
     },
     {
