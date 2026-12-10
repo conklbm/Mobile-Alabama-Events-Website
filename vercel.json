@@ -2811,6 +2811,21 @@
       "permanent": true
     },
     {
+      "source": "/events/usa-dept-of-music-fall-honors-recital(/)?",
+      "destination": "/venues/laidlaw-performing-arts-center/",
+      "permanent": true
+    },
+    {
+      "source": "/events/a-christmas-carol(/)?",
+      "destination": "/venues/pensacola-saenger/",
+      "permanent": true
+    },
+    {
+      "source": "/events/mobile-government-plaza-lighting-of-the-atrium-tree(/)?",
+      "destination": "/venues/mobile-government-plaza/",
+      "permanent": true
+    },
+    {
       "source": "/contact(/)?",
       "destination": "/about/",
       "permanent": true
