@@ -1,6 +1,6 @@
 {
  "region": "mobile",
- "generated": "2026-12-11T03:08:35Z",
+ "generated": "2026-12-11T15:18:19Z",
  "events": [
   {
    "id": 1645,
@@ -465,6 +465,36 @@
    "independent_source_count": 1
   },
   {
+   "id": 2228,
+   "series_slug": "92zew-live-virginias-health-foods",
+   "title": "92ZEW Live! @ Virginia’s Health Foods",
+   "start": "2026-12-11T11:00:00-06:00",
+   "end": "2026-12-11T13:00:00-06:00",
+   "all_day": false,
+   "category": "music",
+   "categories": [
+    "music",
+    "community"
+   ],
+   "venue": {
+    "name": ""
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://92zew.net/calendar/92zew-live-virginias-health-foods/",
+   "source": {
+    "name": "92ZEW",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://92zew.net/wp-content/uploads/2026/12/Virginias-Health-Food-feat-346-x-245-px.jpg",
+    "credit": "92ZEW"
+   },
+   "curation_score": 0,
+   "independent_source_count": 0
+  },
+  {
    "id": 1013,
    "series_slug": "mobile-botanical-gardens-sketch-club",
    "title": "Mobile Botanical Gardens: Sketch Club",
@@ -899,6 +929,37 @@
    },
    "curation_score": 2,
    "independent_source_count": 3
+  },
+  {
+   "id": 1178,
+   "series_slug": "17th-annual-charlie-brown-jazz-christmas-concert",
+   "title": "17th Annual Charlie Brown Jazz Christmas Concert",
+   "start": "2026-12-11T19:30:00-06:00",
+   "end": "2026-12-11T21:30:00-06:00",
+   "all_day": false,
+   "category": "music",
+   "categories": [
+    "music"
+   ],
+   "venue": {
+    "slug": "soul-kitchen",
+    "name": "Soul Kitchen Music Hall",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "$26.93-60.87",
+   "ticket_url": "https://www.ticketweb.com/event/17th-annual-charlie-brown-jazz-soul-kitchen-tickets/14385334",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-17th-annual-charlie-brown-jazz-christmas-concert-2026-12-11",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
+   "independent_source_count": 2
   },
   {
    "id": 1192,
