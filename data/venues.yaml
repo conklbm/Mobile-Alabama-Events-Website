@@ -3100,3 +3100,38 @@
   zip: "36695"
   regions: [mobile]
   notes: "Craft studio hosting classes and pop-up craft nights."
+
+# --- resolved from issue #35 (2026-12-11), verified by web research ---
+
+- slug: dauphin-way-united-methodist-church
+  name: Dauphin Way United Methodist Church
+  aliases: ["Dauphin Way United Methodist Church"]
+  domains: []
+  address: "1507 Dauphin St"
+  city: Mobile
+  state: AL
+  zip: "36604"
+  regions: [mobile]
+  notes: "In the Old Dauphin Way Historic District; distinct from Dauphin Way Baptist Church (separate congregation/building)."
+
+- slug: monte-l-moorer-spring-hill-branch-library
+  name: Monte L. Moorer/Spring Hill Branch Library
+  aliases: ["Monte L. Moorer/Spring Hill Branch Library"]
+  domains: ["mobilepubliclibrary.org"]
+  address: "4 S McGregor Ave"
+  city: Mobile
+  state: AL
+  zip: "36608"
+  regions: [mobile]
+  notes: "Mobile Public Library branch; distinct from the Monte L. Moorer Theatre at St. Paul's Episcopal School, a different namesake/building."
+
+- slug: the-outsider
+  name: The Outsider
+  aliases: ["The Outsider"]
+  domains: []
+  address: "522 Dauphin St"
+  city: Mobile
+  state: AL
+  zip: "36602"
+  regions: [mobile]
+  notes: "Downtown Mobile sports lounge; also home to Carmen's Club."
