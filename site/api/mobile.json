@@ -1,6 +1,6 @@
 {
  "region": "mobile",
- "generated": "2026-12-11T02:45:16Z",
+ "generated": "2026-12-11T02:51:29Z",
  "events": [
   {
    "id": 1645,
@@ -496,40 +496,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 2025,
-   "series_slug": "la-ai-meetup",
-   "title": "LA-AI Meetup",
-   "start": "2026-12-11T15:30:00-06:00",
-   "end": "2026-12-11T17:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "innovation-portal",
-    "name": "Innovation Portal",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.innovation-portal.com/event/la-ai-meetup-2-4/2026-12-11/",
-   "source": {
-    "name": "Innovation Portal",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.innovation-portal.com/wp-content/uploads/2024/03/IP_Meetup-2-28-25-copy-scaled.png",
-    "credit": "Innovation Portal"
-   },
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
    "id": 1660,
    "series_slug": "daphnes-movie-night-in-the-park-2026",
    "title": "Daphne’s Movie Night in the Park 2026",
@@ -935,37 +901,6 @@
    "independent_source_count": 3
   },
   {
-   "id": 1178,
-   "series_slug": "17th-annual-charlie-brown-jazz-christmas-concert",
-   "title": "17th Annual Charlie Brown Jazz Christmas Concert",
-   "start": "2026-12-11T19:30:00-06:00",
-   "end": "2026-12-11T21:30:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music"
-   ],
-   "venue": {
-    "slug": "soul-kitchen",
-    "name": "Soul Kitchen Music Hall",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "$26.93-60.87",
-   "ticket_url": "https://www.ticketweb.com/event/17th-annual-charlie-brown-jazz-soul-kitchen-tickets/14385334",
-   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-17th-annual-charlie-brown-jazz-christmas-concert-2026-12-11",
-   "source": {
-    "name": "Mobile County community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 1,
-   "independent_source_count": 2
-  },
-  {
    "id": 1192,
    "series_slug": "pensacola-children-s-chorus-christmas-on-the-coast",
    "title": "Pensacola Children's Chorus: Christmas on the Coast",
@@ -1291,37 +1226,6 @@
    },
    "curation_score": 1,
    "independent_source_count": 2
-  },
-  {
-   "id": 644,
-   "series_slug": "holiday-extravaganza",
-   "title": "Holiday Extravaganza",
-   "start": "2026-12-12T10:00:00-06:00",
-   "end": "2026-12-12T14:00:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family"
-   ],
-   "venue": {
-    "slug": "eastern-shore-art-center",
-    "name": "Eastern Shore Art Center",
-    "city": "Fairhope",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://esartcenter.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F54339",
-   "source": {
-    "name": "Eastern Shore Art Center",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 0
   },
   {
    "id": 1663,
@@ -2183,9 +2087,9 @@
   {
    "id": 2091,
    "series_slug": "the-afterhours-open-mic",
-   "title": "THE AFTERHOURS OPEN MIC",
+   "title": "The Afterhours Open Mic",
    "start": "2026-12-12T21:30:00-06:00",
-   "end": "2026-12-13T00:30:00-06:00",
+   "end": "2026-12-12T23:30:00-06:00",
    "all_day": false,
    "category": "music",
    "categories": [
@@ -2249,41 +2153,6 @@
    },
    "curation_score": 1,
    "independent_source_count": 1
-  },
-  {
-   "id": 2002,
-   "series_slug": "conde-charlotte-museum-s-christmas-open-house",
-   "title": "Condé-Charlotte Museum's Christmas Open House",
-   "start": "2026-12-13T00:00:00-06:00",
-   "end": "2026-12-13T23:59:59-06:00",
-   "all_day": true,
-   "category": "community",
-   "categories": [
-    "community",
-    "arts"
-   ],
-   "venue": {
-    "slug": "conde-charlotte-museum-house",
-    "name": "Condé-Charlotte Museum House",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.downtownmobile.org/event/christmas-at-the-conde-charlotte-museum/",
-   "source": {
-    "name": "Downtown Mobile Alliance",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/11/20241121_124809-scaled.jpg",
-    "credit": "Downtown Mobile Alliance"
-   },
-   "curation_score": 2,
-   "independent_source_count": 2
   },
   {
    "id": 2012,
@@ -2451,6 +2320,41 @@
    "independent_source_count": 1
   },
   {
+   "id": 2002,
+   "series_slug": "conde-charlotte-museum-s-christmas-open-house",
+   "title": "Christmas at the Conde-Charlotte Museum",
+   "start": "2026-12-13T14:00:00-06:00",
+   "end": "2026-12-13T16:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts",
+    "family"
+   ],
+   "venue": {
+    "slug": "conde-charlotte-museum-house",
+    "name": "Condé-Charlotte Museum House",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.downtownmobile.org/event/christmas-at-the-conde-charlotte-museum/",
+   "source": {
+    "name": "Downtown Mobile Alliance",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/11/20241121_124809-scaled.jpg",
+    "credit": "Downtown Mobile Alliance"
+   },
+   "curation_score": 2,
+   "independent_source_count": 2
+  },
+  {
    "id": 1194,
    "series_slug": "pensacola-children-s-chorus-christmas-on-the-coast",
    "title": "Pensacola Children's Chorus: Christmas on the Coast",
@@ -2550,7 +2454,7 @@
    "series_slug": "off-the-cuff-puppet-improv",
    "title": "Off The Cuff Puppet Improv",
    "start": "2026-12-13T17:00:00-06:00",
-   "end": "2026-12-13T20:00:00-06:00",
+   "end": "2026-12-13T19:00:00-06:00",
    "all_day": false,
    "category": "family",
    "categories": [
@@ -2579,6 +2483,38 @@
    },
    "curation_score": 2,
    "independent_source_count": 3
+  },
+  {
+   "id": 2231,
+   "series_slug": "white-christmas-2026",
+   "title": "White Christmas 2026",
+   "start": "2026-12-13T17:30:00-06:00",
+   "end": "2026-12-13T20:30:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family",
+    "music"
+   ],
+   "venue": {
+    "slug": "dauphin-way-united-methodist-church",
+    "name": "Dauphin Way United Methodist Church",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/white-christmas-2026-2026-12-13",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
+   "independent_source_count": 1
   },
   {
    "id": 1983,
@@ -3041,7 +2977,8 @@
    "all_day": false,
    "category": "family",
    "categories": [
-    "family"
+    "family",
+    "music"
    ],
    "venue": {
     "slug": "soul-kitchen",
@@ -3567,7 +3504,7 @@
    "series_slug": "xxx-comedy-show-a-late-night-return-to-1970s-grindhouse-comedy",
    "title": "XXX Comedy Show: A Late-Night Return to 1970s Grindhouse Comedy",
    "start": "2026-12-18T21:30:00-06:00",
-   "end": "2026-12-19T00:30:00-06:00",
+   "end": "2026-12-18T23:30:00-06:00",
    "all_day": false,
    "category": "arts",
    "categories": [
@@ -3832,6 +3769,37 @@
    "independent_source_count": 1
   },
   {
+   "id": 2244,
+   "series_slug": "winter-workshop",
+   "title": "Winter Workshop",
+   "start": "2026-12-19T11:30:00-06:00",
+   "end": "2026-12-19T13:30:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "monte-l-moorer-spring-hill-branch-library",
+    "name": "Monte L. Moorer/Spring Hill Branch Library",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-winter-workshop-2026-12-19",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
    "id": 2232,
    "series_slug": "christmas-party-celebrating-jimmy-buffett-s-birthday",
    "title": "Christmas Party Celebrating Jimmy Buffett's Birthday",
@@ -3893,6 +3861,40 @@
    "image": {
     "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/TS_NCAA_Women_s_Basketball_43E5AC03-B7AF-64BC-B745E05007D48FA0_43e8e167-c807-7345-3a55c9dfd72dd713.jpg",
     "credit": "Visit Mobile"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2248,
+   "series_slug": "the-north-pole-social-a-christmas-bar-crawl",
+   "title": "THE NORTH POLE SOCIAL: A CHRISTMAS BAR CRAWL",
+   "start": "2026-12-19T15:00:00-06:00",
+   "end": "2026-12-19T23:30:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "the-outsider",
+    "name": "The Outsider",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.downtownmobile.org/event/the-north-pole-social-a-christmas-bar-crawl/",
+   "source": {
+    "name": "Downtown Mobile Alliance",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/12/1.png",
+    "credit": "Downtown Mobile Alliance"
    },
    "curation_score": 1,
    "independent_source_count": 1
@@ -4100,14 +4102,14 @@
   {
    "id": 2093,
    "series_slug": "it-s-a-wonderful-life",
-   "title": "It's a Wonderful Life",
+   "title": "It’s a Wonderful Life",
    "start": "2026-12-20T18:00:00-06:00",
-   "end": "2026-12-20T21:00:00-06:00",
+   "end": "2026-12-20T20:30:00-06:00",
    "all_day": false,
-   "category": "arts",
+   "category": "family",
    "categories": [
-    "arts",
-    "family"
+    "family",
+    "arts"
    ],
    "venue": {
     "slug": "crescent-theater",
@@ -4452,37 +4454,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 645,
-   "series_slug": "holiday-extravaganza",
-   "title": "Holiday Extravaganza",
-   "start": "2026-12-23T10:00:00-06:00",
-   "end": "2026-12-23T14:00:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family"
-   ],
-   "venue": {
-    "slug": "eastern-shore-art-center",
-    "name": "Eastern Shore Art Center",
-    "city": "Fairhope",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://esartcenter.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F54339",
-   "source": {
-    "name": "Eastern Shore Art Center",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 0
-  },
-  {
    "id": 1483,
    "series_slug": "community-connections-veterans-resource-pop-up",
    "title": "Community Connections: Veterans Resource Pop-Up",
@@ -4619,14 +4590,14 @@
   {
    "id": 2094,
    "series_slug": "it-s-a-wonderful-life",
-   "title": "It's a Wonderful Life",
+   "title": "It’s a Wonderful Life",
    "start": "2026-12-24T14:00:00-06:00",
-   "end": "2026-12-24T17:00:00-06:00",
+   "end": "2026-12-24T16:30:00-06:00",
    "all_day": false,
-   "category": "arts",
+   "category": "family",
    "categories": [
-    "arts",
-    "family"
+    "family",
+    "arts"
    ],
    "venue": {
     "slug": "crescent-theater",
@@ -4885,11 +4856,12 @@
    "series_slug": "blink-floyd-2-0",
    "title": "Blink Floyd 2.0",
    "start": "2026-12-26T19:00:00-06:00",
-   "end": "2026-12-26T22:00:00-06:00",
+   "end": "2026-12-26T21:00:00-06:00",
    "all_day": false,
    "category": "family",
    "categories": [
-    "family"
+    "family",
+    "arts"
    ],
    "venue": {
     "slug": "crescent-theater",
@@ -4947,37 +4919,6 @@
    },
    "curation_score": 1,
    "independent_source_count": 2
-  },
-  {
-   "id": 1993,
-   "series_slug": "2026-gulf-coast-holiday-high-school-basketball-classic",
-   "title": "2026 Gulf Coast Holiday High School Basketball Classic",
-   "start": "2026-12-28T00:00:00-06:00",
-   "end": "2026-12-30T23:59:59-06:00",
-   "all_day": true,
-   "category": "sports",
-   "categories": [
-    "sports"
-   ],
-   "venue": {
-    "slug": "bishop-state-community-college",
-    "name": "Bishop State Community College",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-2026-gulf-coast-holiday-high-school-basketball-classic-2026-12-28",
-   "source": {
-    "name": "Mobile County community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 1,
-   "independent_source_count": 1
   },
   {
    "id": 1163,
@@ -5734,7 +5675,7 @@
   {
    "id": 1182,
    "series_slug": "blackwater-brass-nye-bash",
-   "title": "BLACKWATER BRASS NYE BASH",
+   "title": "Blackwater Brass Nye Bash",
    "start": "2026-12-31T21:00:00-06:00",
    "end": "2027-01-01T00:00:00-06:00",
    "all_day": false,
@@ -6594,40 +6535,6 @@
    "independent_source_count": 3
   },
   {
-   "id": 1020,
-   "series_slug": "crescent-theater-crescent-comedy-chaos",
-   "title": "Crescent Theater: Crescent Comedy Chaos",
-   "start": "2027-01-06T19:00:00-06:00",
-   "end": "2027-01-06T22:00:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts"
-   ],
-   "venue": {
-    "slug": "crescent-theater",
-    "name": "Crescent Theater",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "$8.76",
-   "ticket_url": "https://www.ticketweb.com/event/crescent-comedy-chaos-crescent-theater-tickets/15085613",
-   "info_url": "https://www.downtownmobile.org/event/crescent-comedy-chaos-7/",
-   "source": {
-    "name": "Downtown Mobile Alliance",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/12/chaos-dec9-poster.png",
-    "credit": "Downtown Mobile Alliance"
-   },
-   "curation_score": 2,
-   "independent_source_count": 4
-  },
-  {
    "id": 1078,
    "series_slug": "judy-collins-sweet-judy-blue-eyes-farewell",
    "title": "Judy Collins-Sweet Judy Blue Eyes: Farewell",
@@ -6657,6 +6564,41 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 1
+  },
+  {
+   "id": 1020,
+   "series_slug": "crescent-theater-crescent-comedy-chaos",
+   "title": "Crescent Comedy Chaos",
+   "start": "2027-01-06T20:00:00-06:00",
+   "end": "2027-01-06T22:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts",
+    "nightlife"
+   ],
+   "venue": {
+    "slug": "crescent-theater",
+    "name": "Crescent Theater",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "$8.76",
+   "ticket_url": "https://www.ticketweb.com/event/crescent-comedy-chaos-crescent-theater-tickets/15085613",
+   "info_url": "https://www.downtownmobile.org/event/crescent-comedy-chaos-7/",
+   "source": {
+    "name": "Downtown Mobile Alliance",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/12/chaos-dec9-poster.png",
+    "credit": "Downtown Mobile Alliance"
+   },
+   "curation_score": 2,
+   "independent_source_count": 4
   },
   {
    "id": 2257,
@@ -7109,40 +7051,6 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 0
-  },
-  {
-   "id": 2027,
-   "series_slug": "la-ai-meetup",
-   "title": "LA-AI Meetup",
-   "start": "2027-01-08T15:30:00-06:00",
-   "end": "2027-01-08T17:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "innovation-portal",
-    "name": "Innovation Portal",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.innovation-portal.com/event/la-ai-meetup-2-4/2027-01-08/",
-   "source": {
-    "name": "Innovation Portal",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.innovation-portal.com/wp-content/uploads/2024/03/IP_Meetup-2-28-25-copy-scaled.png",
-    "credit": "Innovation Portal"
-   },
-   "curation_score": 0,
-   "independent_source_count": 1
   },
   {
    "id": 412,
@@ -7640,9 +7548,9 @@
   {
    "id": 2097,
    "series_slug": "dan-alten",
-   "title": "DAN ALTEN",
+   "title": "Dan Alten",
    "start": "2027-01-10T18:00:00-06:00",
-   "end": "2027-01-10T21:00:00-06:00",
+   "end": "2027-01-10T20:00:00-06:00",
    "all_day": false,
    "category": "arts",
    "categories": [
@@ -8162,11 +8070,12 @@
    "series_slug": "crescent-theater-crescent-comedy-chaos",
    "title": "Crescent Comedy Chaos",
    "start": "2027-01-13T20:00:00-06:00",
-   "end": "2027-01-13T23:00:00-06:00",
+   "end": "2027-01-13T22:00:00-06:00",
    "all_day": false,
    "category": "arts",
    "categories": [
-    "arts"
+    "arts",
+    "nightlife"
    ],
    "venue": {
     "slug": "crescent-theater",
@@ -8691,37 +8600,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 1168,
-   "series_slug": "preschool-paint-party-with-poppy",
-   "title": "Preschool Paint Party with Poppy!",
-   "start": "2027-01-16T10:00:00-06:00",
-   "end": "2027-01-16T12:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "eastern-shore-art-center",
-    "name": "Eastern Shore Art Center",
-    "city": "Fairhope",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://esartcenter.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F61699",
-   "source": {
-    "name": "Eastern Shore Art Center",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 0
-  },
-  {
    "id": 1608,
    "series_slug": "mess-makers-society",
    "title": "Mess Makers Society",
@@ -8924,11 +8802,12 @@
    "series_slug": "queens-kill-comedians-like-kill-tony-but-sassy",
    "title": "QUEENS KILL COMEDIANS",
    "start": "2027-01-16T20:00:00-06:00",
-   "end": "2027-01-16T23:00:00-06:00",
+   "end": "2027-01-16T22:00:00-06:00",
    "all_day": false,
    "category": "arts",
    "categories": [
-    "arts"
+    "arts",
+    "nightlife"
    ],
    "venue": {
     "slug": "crescent-theater",
@@ -9387,40 +9266,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 1249,
-   "series_slug": "crescent-theater-crescent-comedy-chaos",
-   "title": "Crescent Theater: Crescent Comedy Chaos",
-   "start": "2027-01-20T19:00:00-06:00",
-   "end": "2027-01-20T22:00:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts"
-   ],
-   "venue": {
-    "slug": "crescent-theater",
-    "name": "Crescent Theater",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "$8.76",
-   "ticket_url": "https://www.ticketweb.com/event/crescent-comedy-chaos-crescent-theater-tickets/15085643",
-   "info_url": "https://www.downtownmobile.org/event/crescent-comedy-chaos-9/",
-   "source": {
-    "name": "Downtown Mobile Alliance",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/12/chaos-dec9-poster-2.png",
-    "credit": "Downtown Mobile Alliance"
-   },
-   "curation_score": 2,
-   "independent_source_count": 4
-  },
-  {
    "id": 2099,
    "series_slug": "joe-nichols-locash-benefiting-st-jude",
    "title": "Joe Nichols",
@@ -9452,39 +9297,39 @@
    "independent_source_count": 1
   },
   {
-   "id": 2148,
-   "series_slug": "an-evening-with-landon-bryant",
-   "title": "An Evening with Landon Bryant",
-   "start": "2027-01-21T00:00:00-06:00",
-   "end": "2027-01-21T23:59:59-06:00",
-   "all_day": true,
-   "category": "community",
+   "id": 1249,
+   "series_slug": "crescent-theater-crescent-comedy-chaos",
+   "title": "Crescent Comedy Chaos",
+   "start": "2027-01-20T20:00:00-06:00",
+   "end": "2027-01-20T22:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
    "categories": [
-    "community",
-    "arts"
+    "arts",
+    "nightlife"
    ],
    "venue": {
-    "slug": "west-regional-library",
-    "name": "West Regional Library",
+    "slug": "crescent-theater",
+    "name": "Crescent Theater",
     "city": "Mobile",
     "regions": [
      "mobile"
     ]
    },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.downtownmobile.org/event/an-evening-with-landon-bryant/",
+   "price": "$8.76",
+   "ticket_url": "https://www.ticketweb.com/event/crescent-comedy-chaos-crescent-theater-tickets/15085643",
+   "info_url": "https://www.downtownmobile.org/event/crescent-comedy-chaos-9/",
    "source": {
     "name": "Downtown Mobile Alliance",
     "tier": "C",
     "redistributable": false
    },
    "image": {
-    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/12/FACEBOOK-POST-2027-FOL-annual-meeting-1.png",
+    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/12/chaos-dec9-poster-2.png",
     "credit": "Downtown Mobile Alliance"
    },
    "curation_score": 2,
-   "independent_source_count": 2
+   "independent_source_count": 4
   },
   {
    "id": 1280,
@@ -9619,6 +9464,41 @@
     "credit": "Mobile Museum of Art"
    },
    "curation_score": 1,
+   "independent_source_count": 2
+  },
+  {
+   "id": 2148,
+   "series_slug": "an-evening-with-landon-bryant",
+   "title": "An Evening with Landon Bryant",
+   "start": "2027-01-21T17:30:00-06:00",
+   "end": "2027-01-21T19:30:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community",
+    "arts"
+   ],
+   "venue": {
+    "slug": "west-regional-library",
+    "name": "West Regional Library",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.downtownmobile.org/event/an-evening-with-landon-bryant/",
+   "source": {
+    "name": "Downtown Mobile Alliance",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/12/FACEBOOK-POST-2027-FOL-annual-meeting-1.png",
+    "credit": "Downtown Mobile Alliance"
+   },
+   "curation_score": 2,
    "independent_source_count": 2
   },
   {
@@ -9881,38 +9761,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 1824,
-   "series_slug": "teen-girls-self-esteem-forum",
-   "title": "Teen Girls Self-Esteem Forum",
-   "start": "2027-01-23T11:00:00-06:00",
-   "end": "2027-01-23T12:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community",
-    "family"
-   ],
-   "venue": {
-    "slug": "ben-may-main-library",
-    "name": "Ben May Main Library",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilecountyal.gov/community_events/events/teen-girls-self-esteem-forum-2027-01-23",
-   "source": {
-    "name": "Mobile County community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
    "id": 1283,
    "series_slug": "south-alabama-women-s-basketball-vs-southeastern-baptist-exh",
    "title": "South Alabama Women's Basketball vs Arkansas State - Alumni Day",
@@ -10042,9 +9890,9 @@
   {
    "id": 2209,
    "series_slug": "stoned-vs-drunk-vs-sober-vs-mardi-gras",
-   "title": "STONED vs DRUNK vs SOBER vs MARDI GRAS",
-   "start": "2027-01-23T21:00:00-06:00",
-   "end": "2027-01-24T00:00:00-06:00",
+   "title": "Stoned vs Drunk vs Sober vs Mardi Gras",
+   "start": "2027-01-23T20:00:00-06:00",
+   "end": "2027-01-23T23:00:00-06:00",
    "all_day": false,
    "category": "arts",
    "categories": [
@@ -10376,11 +10224,12 @@
    "series_slug": "crescent-theater-crescent-comedy-chaos",
    "title": "Crescent Comedy Chaos",
    "start": "2027-01-27T20:00:00-06:00",
-   "end": "2027-01-27T23:00:00-06:00",
+   "end": "2027-01-27T22:00:00-06:00",
    "all_day": false,
    "category": "arts",
    "categories": [
-    "arts"
+    "arts",
+    "nightlife"
    ],
    "venue": {
     "slug": "crescent-theater",
@@ -11943,40 +11792,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 2029,
-   "series_slug": "la-ai-meetup",
-   "title": "LA-AI Meetup",
-   "start": "2027-02-12T15:30:00-06:00",
-   "end": "2027-02-12T17:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "innovation-portal",
-    "name": "Innovation Portal",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.innovation-portal.com/event/la-ai-meetup-2-4/2027-02-12/",
-   "source": {
-    "name": "Innovation Portal",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.innovation-portal.com/wp-content/uploads/2024/03/IP_Meetup-2-28-25-copy-scaled.png",
-    "credit": "Innovation Portal"
-   },
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
    "id": 2073,
    "series_slug": "south-alabama-softball-vs-coastal-alabama",
    "title": "South Alabama Softball vs Belmont",
@@ -12126,37 +11941,6 @@
    "price": "",
    "ticket_url": "",
    "info_url": "https://esartcenter.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F54132",
-   "source": {
-    "name": "Eastern Shore Art Center",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 0
-  },
-  {
-   "id": 1760,
-   "series_slug": "preschool-paint-party-with-poppy",
-   "title": "Preschool Paint Party with Poppy!",
-   "start": "2027-02-13T10:00:00-06:00",
-   "end": "2027-02-13T12:00:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts"
-   ],
-   "venue": {
-    "slug": "eastern-shore-art-center",
-    "name": "Eastern Shore Art Center",
-    "city": "Fairhope",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://esartcenter.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F61699",
    "source": {
     "name": "Eastern Shore Art Center",
     "tier": "A",
@@ -12557,41 +12341,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 2003,
-   "series_slug": "doc-rock-2027",
-   "title": "Doc Rock 2027",
-   "start": "2027-02-18T00:00:00-06:00",
-   "end": "2027-02-18T23:59:59-06:00",
-   "all_day": true,
-   "category": "music",
-   "categories": [
-    "music",
-    "community"
-   ],
-   "venue": {
-    "slug": "soul-kitchen",
-    "name": "Soul Kitchen Music Hall",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilecountyal.gov/community_events/events/doc-rock-2027-02-18",
-   "source": {
-    "name": "Mobile County community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Doc-Rock_DF4F760D-FDC7-108C-E78BF20480CF2862_df5389f4-a05e-c901-47f403d8bf1f853a.jpg",
-    "credit": "Visit Mobile"
-   },
-   "curation_score": 2,
-   "independent_source_count": 2
-  },
-  {
    "id": 1923,
    "series_slug": "family-art",
    "title": "Family Art",
@@ -12660,6 +12409,41 @@
    },
    "curation_score": 0,
    "independent_source_count": 1
+  },
+  {
+   "id": 2003,
+   "series_slug": "doc-rock-2027",
+   "title": "Doc Rock",
+   "start": "2027-02-18T18:30:00-06:00",
+   "end": "2027-02-18T22:00:00-06:00",
+   "all_day": false,
+   "category": "music",
+   "categories": [
+    "music",
+    "community"
+   ],
+   "venue": {
+    "slug": "soul-kitchen",
+    "name": "Soul Kitchen Music Hall",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/doc-rock-2027-02-18",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Doc-Rock_DF4F760D-FDC7-108C-E78BF20480CF2862_df5389f4-a05e-c901-47f403d8bf1f853a.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 2,
+   "independent_source_count": 2
   },
   {
    "id": 1929,
@@ -14180,41 +13964,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 2215,
-   "series_slug": "cameron-esposito",
-   "title": "Cameron Esposito",
-   "start": "2027-02-28T18:00:00-06:00",
-   "end": "2027-02-28T21:00:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts",
-    "nightlife"
-   ],
-   "venue": {
-    "slug": "crescent-theater",
-    "name": "Crescent Theater",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "$32.05-83.08",
-   "ticket_url": "https://www.ticketweb.com/event/cameron-esposito-crescent-theater-tickets/15101783",
-   "info_url": "https://www.ticketweb.com/event/cameron-esposito-crescent-theater-tickets/15101783",
-   "source": {
-    "name": "Ticketmaster",
-    "tier": "B",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Cameron-Espisito_C709A1C7-FBFB-BAE4-A993176D88DDEFB2_c70bdf1c-e93e-ef9e-5b4767144d37fc89.jpg",
-    "credit": "Visit Mobile"
-   },
-   "curation_score": 1,
-   "independent_source_count": 2
-  },
-  {
    "id": 2109,
    "series_slug": "swan-lake-by-international-ballet-stars",
    "title": "Swan Lake by International Ballet Stars",
@@ -14245,6 +13994,41 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 1
+  },
+  {
+   "id": 2215,
+   "series_slug": "cameron-esposito",
+   "title": "Cameron Esposito",
+   "start": "2027-02-28T20:00:00-06:00",
+   "end": "2027-02-28T23:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts",
+    "nightlife"
+   ],
+   "venue": {
+    "slug": "crescent-theater",
+    "name": "Crescent Theater",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "$32.05-83.08",
+   "ticket_url": "https://www.ticketweb.com/event/cameron-esposito-crescent-theater-tickets/15101783",
+   "info_url": "https://www.ticketweb.com/event/cameron-esposito-crescent-theater-tickets/15101783",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Cameron-Espisito_C709A1C7-FBFB-BAE4-A993176D88DDEFB2_c70bdf1c-e93e-ef9e-5b4767144d37fc89.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 1,
+   "independent_source_count": 2
   },
   {
    "id": 2068,
@@ -14382,13 +14166,13 @@
   {
    "id": 2216,
    "series_slug": "houndmouth",
-   "title": "HOUNDMOUTH",
+   "title": "Houndmouth",
    "start": "2027-03-02T20:00:00-06:00",
    "end": "2027-03-02T23:00:00-06:00",
    "all_day": false,
-   "category": "community",
+   "category": "music",
    "categories": [
-    "community"
+    "music"
    ],
    "venue": {
     "slug": "soul-kitchen",
@@ -14612,38 +14396,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 2222,
-   "series_slug": "2027-sun-belt-women-s-basketball-championships-1st-round-11-30am-2pm",
-   "title": "2027 Sun Belt Women's Basketball Championships-4th Round-11:30am & 2pm",
-   "start": "2027-03-05T11:30:00-06:00",
-   "end": "2027-03-05T14:30:00-06:00",
-   "all_day": false,
-   "category": "sports",
-   "categories": [
-    "sports",
-    "food"
-   ],
-   "venue": {
-    "slug": "pensacola-bay-center",
-    "name": "Pensacola Bay Center",
-    "city": "Pensacola",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "https://www.ticketmaster.com/2027-sun-belt-womens-basketball-championships4th-pensacola-florida-03-05-2027/event/1B0065499814D1B7",
-   "info_url": "https://www.ticketmaster.com/2027-sun-belt-womens-basketball-championships4th-pensacola-florida-03-05-2027/event/1B0065499814D1B7",
-   "source": {
-    "name": "Ticketmaster",
-    "tier": "B",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
    "id": 2258,
    "series_slug": "free-southern-georgia-home-show-march-2027",
    "title": "FREE Southern Georgia Home Show, March 2027",
@@ -14668,6 +14420,38 @@
    "source": {
     "name": "Mobile Arts Council community calendar",
     "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2222,
+   "series_slug": "2027-sun-belt-women-s-basketball-championships-1st-round-11-30am-2pm",
+   "title": "2027 Sun Belt Men's Basketball Championships-4th Round-5pm & 7:30pm",
+   "start": "2027-03-05T17:00:00-06:00",
+   "end": "2027-03-05T20:00:00-06:00",
+   "all_day": false,
+   "category": "sports",
+   "categories": [
+    "sports",
+    "food"
+   ],
+   "venue": {
+    "slug": "pensacola-bay-center",
+    "name": "Pensacola Bay Center",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/2027-sun-belt-womens-basketball-championships4th-pensacola-florida-03-05-2027/event/1B0065499814D1B7",
+   "info_url": "https://www.ticketmaster.com/2027-sun-belt-womens-basketball-championships4th-pensacola-florida-03-05-2027/event/1B0065499814D1B7",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
     "redistributable": false
    },
    "image": null,
@@ -14740,38 +14524,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 2223,
-   "series_slug": "2027-sun-belt-women-s-basketball-championships-quarter-noon-2-30pm",
-   "title": "2027 Sun Belt Women's Basketball Championships-Quarter.-Noon & 2:30pm",
-   "start": "2027-03-06T12:00:00-06:00",
-   "end": "2027-03-06T15:00:00-06:00",
-   "all_day": false,
-   "category": "sports",
-   "categories": [
-    "sports",
-    "food"
-   ],
-   "venue": {
-    "slug": "pensacola-bay-center",
-    "name": "Pensacola Bay Center",
-    "city": "Pensacola",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "https://www.ticketmaster.com/2027-sun-belt-womens-basketball-championshipsquarternoon-pensacola-florida-03-06-2027/event/1B006549981ED1E4",
-   "info_url": "https://www.ticketmaster.com/2027-sun-belt-womens-basketball-championshipsquarternoon-pensacola-florida-03-06-2027/event/1B006549981ED1E4",
-   "source": {
-    "name": "Ticketmaster",
-    "tier": "B",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
    "id": 2193,
    "series_slug": "expressive-realism-in-oils",
    "title": "Expressive Realism in Oils",
@@ -14839,11 +14591,43 @@
    "independent_source_count": 0
   },
   {
+   "id": 2223,
+   "series_slug": "2027-sun-belt-women-s-basketball-championships-quarter-noon-2-30pm",
+   "title": "2027 Sun Belt Men's Basketball Championships-Quarter.-5:30pm & 8pm",
+   "start": "2027-03-06T17:30:00-06:00",
+   "end": "2027-03-06T20:30:00-06:00",
+   "all_day": false,
+   "category": "sports",
+   "categories": [
+    "sports",
+    "food"
+   ],
+   "venue": {
+    "slug": "pensacola-bay-center",
+    "name": "Pensacola Bay Center",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/2027-sun-belt-womens-basketball-championshipsquarternoon-pensacola-florida-03-06-2027/event/1B006549981ED1E4",
+   "info_url": "https://www.ticketmaster.com/2027-sun-belt-womens-basketball-championshipsquarternoon-pensacola-florida-03-06-2027/event/1B006549981ED1E4",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 2218,
    "series_slug": "killer-beaz",
    "title": "Killer Beaz",
    "start": "2027-03-06T19:00:00-06:00",
-   "end": "2027-03-06T22:00:00-06:00",
+   "end": "2027-03-06T21:00:00-06:00",
    "all_day": false,
    "category": "arts",
    "categories": [
@@ -14909,9 +14693,9 @@
   {
    "id": 2225,
    "series_slug": "2027-sun-belt-women-s-basketball-championships-1st-round-11-30am-2pm",
-   "title": "2027 Sun Belt Women's Basketball Championships-Semi-Finals-11:30am&2pm",
-   "start": "2027-03-07T11:30:00-06:00",
-   "end": "2027-03-07T14:30:00-06:00",
+   "title": "2027 Sun Belt Men's Basketball Championships-Semi-Finals-5pm & 7:30pm",
+   "start": "2027-03-07T17:00:00-06:00",
+   "end": "2027-03-07T20:00:00-06:00",
    "all_day": false,
    "category": "sports",
    "categories": [
@@ -14972,9 +14756,9 @@
   {
    "id": 2227,
    "series_slug": "2027-sun-belt-women-s-basketball-championships-1st-round-11-30am-2pm",
-   "title": "2027 Sun Belt Women's Basketball Championships-Final -1pm",
-   "start": "2027-03-08T13:00:00-06:00",
-   "end": "2027-03-08T16:00:00-06:00",
+   "title": "2027 Sun Belt Men's Basketball Championships-Final-6pm",
+   "start": "2027-03-08T18:00:00-06:00",
+   "end": "2027-03-08T21:00:00-06:00",
    "all_day": false,
    "category": "sports",
    "categories": [
@@ -15076,12 +14860,12 @@
    "series_slug": "cliff-cash",
    "title": "Cliff Cash",
    "start": "2027-03-09T19:00:00-06:00",
-   "end": "2027-03-09T22:00:00-06:00",
+   "end": "2027-03-09T21:00:00-06:00",
    "all_day": false,
-   "category": "music",
+   "category": "arts",
    "categories": [
-    "music",
-    "active"
+    "arts",
+    "nightlife"
    ],
    "venue": {
     "slug": "crescent-theater",

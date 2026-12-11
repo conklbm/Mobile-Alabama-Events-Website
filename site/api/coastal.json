@@ -1,6 +1,6 @@
 {
  "region": "coastal",
- "generated": "2026-12-11T02:45:16Z",
+ "generated": "2026-12-11T02:51:29Z",
  "events": [
   {
    "id": 1920,
@@ -5362,9 +5362,9 @@
   {
    "id": 2222,
    "series_slug": "2027-sun-belt-women-s-basketball-championships-1st-round-11-30am-2pm",
-   "title": "2027 Sun Belt Women's Basketball Championships-4th Round-11:30am & 2pm",
-   "start": "2027-03-05T11:30:00-06:00",
-   "end": "2027-03-05T14:30:00-06:00",
+   "title": "2027 Sun Belt Men's Basketball Championships-4th Round-5pm & 7:30pm",
+   "start": "2027-03-05T17:00:00-06:00",
+   "end": "2027-03-05T20:00:00-06:00",
    "all_day": false,
    "category": "sports",
    "categories": [
@@ -5394,9 +5394,9 @@
   {
    "id": 2223,
    "series_slug": "2027-sun-belt-women-s-basketball-championships-quarter-noon-2-30pm",
-   "title": "2027 Sun Belt Women's Basketball Championships-Quarter.-Noon & 2:30pm",
-   "start": "2027-03-06T12:00:00-06:00",
-   "end": "2027-03-06T15:00:00-06:00",
+   "title": "2027 Sun Belt Men's Basketball Championships-Quarter.-5:30pm & 8pm",
+   "start": "2027-03-06T17:30:00-06:00",
+   "end": "2027-03-06T20:30:00-06:00",
    "all_day": false,
    "category": "sports",
    "categories": [
@@ -5458,9 +5458,9 @@
   {
    "id": 2225,
    "series_slug": "2027-sun-belt-women-s-basketball-championships-1st-round-11-30am-2pm",
-   "title": "2027 Sun Belt Women's Basketball Championships-Semi-Finals-11:30am&2pm",
-   "start": "2027-03-07T11:30:00-06:00",
-   "end": "2027-03-07T14:30:00-06:00",
+   "title": "2027 Sun Belt Men's Basketball Championships-Semi-Finals-5pm & 7:30pm",
+   "start": "2027-03-07T17:00:00-06:00",
+   "end": "2027-03-07T20:00:00-06:00",
    "all_day": false,
    "category": "sports",
    "categories": [
@@ -5521,9 +5521,9 @@
   {
    "id": 2227,
    "series_slug": "2027-sun-belt-women-s-basketball-championships-1st-round-11-30am-2pm",
-   "title": "2027 Sun Belt Women's Basketball Championships-Final -1pm",
-   "start": "2027-03-08T13:00:00-06:00",
-   "end": "2027-03-08T16:00:00-06:00",
+   "title": "2027 Sun Belt Men's Basketball Championships-Final-6pm",
+   "start": "2027-03-08T18:00:00-06:00",
+   "end": "2027-03-08T21:00:00-06:00",
    "all_day": false,
    "category": "sports",
    "categories": [
