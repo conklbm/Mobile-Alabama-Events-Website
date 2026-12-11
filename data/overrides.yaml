@@ -117,6 +117,8 @@ not_cancelled:
   # 2026-11-27, issue #30:
   - 1218  # Gilded Age Christmas Tours of Richards-Dar House, Dec 4: organizer's own Zeffy ticketing page ("A Gilded Age Christmas: The Golden Gala & Christmas Tours", Dec 3-6) still selling tickets; corroborated by mobile.org's December happenings blog post
   - 1770  # Black Jacket Symphony 'Thriller', Saenger Theatre, Feb 13 2027: still listed 7:30pm on concerts50.com ticket aggregator
+  # 2026-12-11, issue #35:
+  - 1178  # 17th Annual Charlie Brown Jazz Christmas Concert, Soul Kitchen, Dec 11: Fox10 (2026-12-08) and an independent ticket aggregator (eventticketscenter.com) both confirm 7:30pm tonight
 
 # Publish a held item as-is (occurrence id). Use when the venue is genuinely
 # unknown but the event is real — better to add an alias in venues.yaml.
@@ -138,3 +140,5 @@ force_publish:
   - 1657  # Home Depot Kids Workshop- Holiday Train, Dec 5 (themobmom): same multi-store Home Depot Kids Workshop issue as #1647
   - 1663  # Lowe's Holiday Trolley Car Kids Workshop, Dec 12 (themobmom): same multi-store national-program issue as #682
   - 1634  # Lyle Lovett + Hayes Carll, Feb 2 2027: venue_name_raw blank at source (92zew); date/lineup match a confirmed Pensacola Saenger Theatre show (eventworld.com listing, Feb 2 2027, 7pm), already in venues.yaml; same blank-raw issue as the other force_publish entries above
+  # 2026-12-11, issue #35:
+  - 2228  # 92ZEW Live! @ Virginia's Health Foods, Dec 11: venue_name_raw blank at source (92zew); title names the venue, confirmed at 3055 Dauphin St, Mobile (now in venues.yaml), same blank-raw-field issue as the entries above

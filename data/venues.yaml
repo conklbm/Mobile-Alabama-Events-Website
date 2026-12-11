@@ -3135,3 +3135,14 @@
   zip: "36602"
   regions: [mobile]
   notes: "Downtown Mobile sports lounge; also home to Carmen's Club."
+
+- slug: virginias-health-foods
+  name: Virginia's Health Foods
+  aliases: ["Virginia's Health Foods", "Virginias Health Foods"]
+  domains: []
+  address: "3055 Dauphin St"
+  city: Mobile
+  state: AL
+  zip: "36606"
+  regions: [mobile]
+  notes: "Health food store in Midtown Mobile; occasional in-store events (e.g. 92ZEW remote broadcasts)."
