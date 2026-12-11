@@ -1386,11 +1386,6 @@
       "permanent": true
     },
     {
-      "source": "/events/great-movie-adventure-hotel-transylvania-3(/)?",
-      "destination": "/venues/virginia-dillard-smith-toulminville-library/",
-      "permanent": true
-    },
-    {
       "source": "/events/5th-annual-trunk-or-treat(/)?",
       "destination": "/venues/dumas-wesley-community-center/",
       "permanent": true
@@ -1653,11 +1648,6 @@
     {
       "source": "/events/an-evening-with-amanda-cook-band(/)?",
       "destination": "/venues/the-peoples-room-of-mobile/",
-      "permanent": true
-    },
-    {
-      "source": "/events/sunday-funniez-comedy-showcase(/)?",
-      "destination": "/venues/crescent-theater/",
       "permanent": true
     },
     {
@@ -2132,11 +2122,6 @@
     },
     {
       "source": "/events/alabama-coastal-health-connections-x-asms-science-art-exhibition(/)?",
-      "destination": "/venues/the-frenchmen/",
-      "permanent": true
-    },
-    {
-      "source": "/events/pottery-wheel-throwing-intro-classes(/)?",
       "destination": "/venues/the-frenchmen/",
       "permanent": true
     },
@@ -2821,8 +2806,53 @@
       "permanent": true
     },
     {
+      "source": "/events/annual-christmas-tree-lighting(/)?",
+      "destination": "/venues/the-wharf-amphitheater/",
+      "permanent": true
+    },
+    {
+      "source": "/events/get-ready-for-iso-2026-three-day-training-series(/)?",
+      "destination": "/venues/innovation-portal/",
+      "permanent": true
+    },
+    {
       "source": "/events/mobile-government-plaza-lighting-of-the-atrium-tree(/)?",
       "destination": "/venues/mobile-government-plaza/",
+      "permanent": true
+    },
+    {
+      "source": "/events/43rd-annual-christmas-banquet(/)?",
+      "destination": "/venues/saraland-event-center/",
+      "permanent": true
+    },
+    {
+      "source": "/events/dolly-parton-s-smoky-mountain-christmas(/)?",
+      "destination": "/venues/pensacola-saenger/",
+      "permanent": true
+    },
+    {
+      "source": "/events/usa-holiday-choral-concert(/)?",
+      "destination": "/venues/laidlaw-performing-arts-center/",
+      "permanent": true
+    },
+    {
+      "source": "/events/american-aquarium(/)?",
+      "destination": "/venues/the-merry-widow/",
+      "permanent": true
+    },
+    {
+      "source": "/events/december-presidential-business-luncheon(/)?",
+      "destination": "/venues/tillmans-corner-community-center/",
+      "permanent": true
+    },
+    {
+      "source": "/events/december-delights-homemade-holidays(/)?",
+      "destination": "/venues/ben-may-main-library/",
+      "permanent": true
+    },
+    {
+      "source": "/events/satsuma-christmas-tree-lighting(/)?",
+      "destination": "/venues/satsuma-city-hall/",
       "permanent": true
     },
     {
