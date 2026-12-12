@@ -2736,11 +2736,6 @@
       "permanent": true
     },
     {
-      "source": "/events/dueling-pianos(/)?",
-      "destination": "/venues/electric-piano-parlor/",
-      "permanent": true
-    },
-    {
       "source": "/events/coastal-half-marathon-5k-1-mile-run(/)?",
       "destination": "/venues/orange-beach-sportsplex/",
       "permanent": true
@@ -2856,6 +2851,11 @@
       "permanent": true
     },
     {
+      "source": "/events/annual-christmas-sip-n-shop(/)?",
+      "destination": "/venues/summers-reverie-vintage-antiques/",
+      "permanent": true
+    },
+    {
       "source": "/events/christmas-tree-lighting-at-escatawpa-hollow-park-campground(/)?",
       "destination": "/venues/escatawpa-hollow-park-campground/",
       "permanent": true
@@ -2873,6 +2873,21 @@
     {
       "source": "/events/comedy-writer-s-workshop-showcase(/)?",
       "destination": "/venues/crescent-theater/",
+      "permanent": true
+    },
+    {
+      "source": "/events/croce-plays-croce(/)?",
+      "destination": "/venues/pensacola-saenger/",
+      "permanent": true
+    },
+    {
+      "source": "/events/65-north-pickers(/)?",
+      "destination": "/venues/the-merry-widow/",
+      "permanent": true
+    },
+    {
+      "source": "/events/nik-parr-the-selfless-lovers(/)?",
+      "destination": "/venues/soul-kitchen/",
       "permanent": true
     },
     {
