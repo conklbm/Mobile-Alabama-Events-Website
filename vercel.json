@@ -2856,6 +2856,26 @@
       "permanent": true
     },
     {
+      "source": "/events/christmas-tree-lighting-at-escatawpa-hollow-park-campground(/)?",
+      "destination": "/venues/escatawpa-hollow-park-campground/",
+      "permanent": true
+    },
+    {
+      "source": "/events/daphne-annual-tree-lighting-2026(/)?",
+      "destination": "/venues/daphne-city-hall/",
+      "permanent": true
+    },
+    {
+      "source": "/events/salt-sip-sprout-christmas(/)?",
+      "destination": "/venues/downtown-fairhope/",
+      "permanent": true
+    },
+    {
+      "source": "/events/comedy-writer-s-workshop-showcase(/)?",
+      "destination": "/venues/crescent-theater/",
+      "permanent": true
+    },
+    {
       "source": "/contact(/)?",
       "destination": "/about/",
       "permanent": true
