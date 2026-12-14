@@ -2891,6 +2891,11 @@
       "permanent": true
     },
     {
+      "source": "/events/wheel-and-reels-drive-in-best-christmas-pageant-ever(/)?",
+      "destination": "/venues/mobile-flea-market/",
+      "permanent": true
+    },
+    {
       "source": "/events/holiday-art-sale(/)?",
       "destination": "/venues/university-of-south-alabama/",
       "permanent": true
@@ -2898,6 +2903,221 @@
     {
       "source": "/events/childrens-make-n-take(/)?",
       "destination": "/venues/daphne-public-library/",
+      "permanent": true
+    },
+    {
+      "source": "/events/biggest-little-holiday-party(/)?",
+      "destination": "/venues/mobile-convention-center/",
+      "permanent": true
+    },
+    {
+      "source": "/events/wheels-reels-drive-in-movies(/)?",
+      "destination": "/venues/laun-park/",
+      "permanent": true
+    },
+    {
+      "source": "/events/wheels-and-reels-drive-in-movies(/)?",
+      "destination": "/venues/mobile-flea-market/",
+      "permanent": true
+    },
+    {
+      "source": "/events/small-town-christmas-silverhill-christmas-parade(/)?",
+      "destination": "/venues/downtown-silverhill/",
+      "permanent": true
+    },
+    {
+      "source": "/events/vip-pancakes-pajamas-with-santa(/)?",
+      "destination": "/venues/tillmans-corner-community-center/",
+      "permanent": true
+    },
+    {
+      "source": "/events/christmas-with-chris-tomlin(/)?",
+      "destination": "/venues/pensacola-saenger/",
+      "permanent": true
+    },
+    {
+      "source": "/events/hunter-flynn-back-to-my-roots-tour(/)?",
+      "destination": "/venues/soul-kitchen/",
+      "permanent": true
+    },
+    {
+      "source": "/events/south-mobile-county-operation-clean-sweep(/)?",
+      "destination": "/venues/irvington-landfill/",
+      "permanent": true
+    },
+    {
+      "source": "/events/breakfast-with-santa-at-california-dreaming(/)?",
+      "destination": "/venues/california-dreaming-spanish-fort/",
+      "permanent": true
+    },
+    {
+      "source": "/events/pancake-breakfast-with-santa(/)?",
+      "destination": "/venues/tillmans-corner-community-center/",
+      "permanent": true
+    },
+    {
+      "source": "/events/holiday-5k-10k-and-half-marathon(/)?",
+      "destination": "/venues/medal-of-honor-park/",
+      "permanent": true
+    },
+    {
+      "source": "/events/mighty-minis(/)?",
+      "destination": "/venues/eastern-shore-art-center/",
+      "permanent": true
+    },
+    {
+      "source": "/events/a-walk-to-remember-in-december(/)?",
+      "destination": "/venues/semmes-walking-trail/",
+      "permanent": true
+    },
+    {
+      "source": "/events/winter-craft-fair(/)?",
+      "destination": "/venues/providence-presbyterian-church/",
+      "permanent": true
+    },
+    {
+      "source": "/events/home-depot-kids-workshop-holiday-train(/)?",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/events/pancakes-pjs-with-santapaws-and-miss-pawla(/)?",
+      "destination": "/venues/university-of-south-alabama/",
+      "permanent": true
+    },
+    {
+      "source": "/events/christmas-in-satsuma(/)?",
+      "destination": "/venues/baldwin-square/",
+      "permanent": true
+    },
+    {
+      "source": "/events/excursion-to-the-bottle-creek-indian-mound-complex-live-oak-landing-stockton-al(/)?",
+      "destination": "/venues/live-oak-landing/",
+      "permanent": true
+    },
+    {
+      "source": "/events/breakfast-at-the-manger(/)?",
+      "destination": "/venues/downtown-fairhope/",
+      "permanent": true
+    },
+    {
+      "source": "/events/santa-photos-at-dog-days-barkery(/)?",
+      "destination": "/venues/dog-days-barkery/",
+      "permanent": true
+    },
+    {
+      "source": "/events/murphy-makers-market(/)?",
+      "destination": "/venues/murphy-high-school/",
+      "permanent": true
+    },
+    {
+      "source": "/events/workshop-yuletide-embers-woodburning(/)?",
+      "destination": "/venues/eastern-shore-art-center/",
+      "permanent": true
+    },
+    {
+      "source": "/events/foley-kiwanis-christmas-parade(/)?",
+      "destination": "/venues/downtown-mobile/",
+      "permanent": true
+    },
+    {
+      "source": "/events/christmas-tree-carving-at-the-kiln-studio(/)?",
+      "destination": "/venues/downtown-fairhope/",
+      "permanent": true
+    },
+    {
+      "source": "/events/photos-with-santa-keller-williams-mobile(/)?",
+      "destination": "/venues/keller-williams-mobile/",
+      "permanent": true
+    },
+    {
+      "source": "/events/christmas-with-cadets(/)?",
+      "destination": "/venues/barnes-noble-mobile/",
+      "permanent": true
+    },
+    {
+      "source": "/events/dms-holiday-market(/)?",
+      "destination": "/venues/daphne-middle-school/",
+      "permanent": true
+    },
+    {
+      "source": "/events/holiday-homes-tour(/)?",
+      "destination": "/venues/historic-oakleigh-house-museum/",
+      "permanent": true
+    },
+    {
+      "source": "/events/tillman-s-corner-christmas-parade(/)?",
+      "destination": "/venues/wc-griggs-elementary-school/",
+      "permanent": true
+    },
+    {
+      "source": "/events/flora-bama-s-annual-santa-drop(/)?",
+      "destination": "/venues/flora-bama/",
+      "permanent": true
+    },
+    {
+      "source": "/events/daphnes-christmas-parade-2026(/)?",
+      "destination": "/venues/lott-park/",
+      "permanent": true
+    },
+    {
+      "source": "/events/city-of-daphne-christmas-parade-2026(/)?",
+      "destination": "/venues/main-street-daphne/",
+      "permanent": true
+    },
+    {
+      "source": "/events/saturday-with-st-nick(/)?",
+      "destination": "/venues/pops-midtown/",
+      "permanent": true
+    },
+    {
+      "source": "/events/cookie-fun-open-jump(/)?",
+      "destination": "/venues/pump-it-up-mobile/",
+      "permanent": true
+    },
+    {
+      "source": "/events/holiday-market-open-house(/)?",
+      "destination": "/venues/mobile-museum-of-art/",
+      "permanent": true
+    },
+    {
+      "source": "/events/december-graduation-and-open-house-at-the-v(/)?",
+      "destination": "/venues/visionary-health-career-training-institute/",
+      "permanent": true
+    },
+    {
+      "source": "/events/mifflin-lake-cruise-live-oak-landing-stockton-al(/)?",
+      "destination": "/venues/live-oak-landing/",
+      "permanent": true
+    },
+    {
+      "source": "/events/christmas-at-africatown-heritage-house(/)?",
+      "destination": "/venues/africatown-heritage-house/",
+      "permanent": true
+    },
+    {
+      "source": "/events/christmas-rescue-roundup(/)?",
+      "destination": "/venues/garrett-park-robertsdale/",
+      "permanent": true
+    },
+    {
+      "source": "/events/pictures-with-santa-sweet-meltdown-loxley(/)?",
+      "destination": "/venues/sweet-meltdown-loxley/",
+      "permanent": true
+    },
+    {
+      "source": "/events/bayou-la-batre-christmas-parade(/)?",
+      "destination": "/venues/alba-middle-school/",
+      "permanent": true
+    },
+    {
+      "source": "/events/dauphin-island-cookie-cookoff(/)?",
+      "destination": "/venues/dauphin-island/",
+      "permanent": true
+    },
+    {
+      "source": "/events/carols-cocoa-cookies(/)?",
+      "destination": "/venues/chickasabogue-park/",
       "permanent": true
     },
     {
