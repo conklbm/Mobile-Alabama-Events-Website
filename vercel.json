@@ -2811,6 +2811,11 @@
       "permanent": true
     },
     {
+      "source": "/events/2026-ahsaa-girls-flag-football-state-championships-4-games(/)?",
+      "destination": "/venues/hancock-whitney-stadium/",
+      "permanent": true
+    },
+    {
       "source": "/events/mobile-government-plaza-lighting-of-the-atrium-tree(/)?",
       "destination": "/venues/mobile-government-plaza/",
       "permanent": true
@@ -2871,6 +2876,11 @@
       "permanent": true
     },
     {
+      "source": "/events/a-gilded-age-christmas-golden-gala-tours(/)?",
+      "destination": "/venues/richards-dar-house/",
+      "permanent": true
+    },
+    {
       "source": "/events/comedy-writer-s-workshop-showcase(/)?",
       "destination": "/venues/crescent-theater/",
       "permanent": true
@@ -2896,8 +2906,28 @@
       "permanent": true
     },
     {
+      "source": "/events/gilded-age-christmas-tours-of-richards-dar-house(/)?",
+      "destination": "/venues/richards-dar-house/",
+      "permanent": true
+    },
+    {
+      "source": "/events/foodeesfest(/)?",
+      "destination": "/venues/spanish-plaza-park/",
+      "permanent": true
+    },
+    {
       "source": "/events/holiday-art-sale(/)?",
       "destination": "/venues/university-of-south-alabama/",
+      "permanent": true
+    },
+    {
+      "source": "/events/come-and-behold-him-a-festival-of-nativities(/)?",
+      "destination": "/venues/st-pauls-episcopal-church-daphne/",
+      "permanent": true
+    },
+    {
+      "source": "/events/foodees-fest(/)?",
+      "destination": "/venues/spanish-plaza-park/",
       "permanent": true
     },
     {
@@ -2936,8 +2966,28 @@
       "permanent": true
     },
     {
+      "source": "/events/for-the-love-of-crescent-supporter-appreciation-weekend-feat-luke(/)?",
+      "destination": "/venues/crescent-theater/",
+      "permanent": true
+    },
+    {
       "source": "/events/hunter-flynn-back-to-my-roots-tour(/)?",
       "destination": "/venues/soul-kitchen/",
+      "permanent": true
+    },
+    {
+      "source": "/events/excursion-to-the-bottle-creek-indian-mound-complex(/)?",
+      "destination": "/venues/blakeley-state-park/",
+      "permanent": true
+    },
+    {
+      "source": "/events/mifflin-lake-cruise(/)?",
+      "destination": "/venues/blakeley-state-park/",
+      "permanent": true
+    },
+    {
+      "source": "/events/monet-on-the-rocks-resin-and-glass-holiday-class(/)?",
+      "destination": "/venues/the-frenchmen/",
       "permanent": true
     },
     {
@@ -3021,6 +3071,11 @@
       "permanent": true
     },
     {
+      "source": "/events/come-behold-him-a-festival-of-nativities(/)?",
+      "destination": "/venues/st-pauls-episcopal-church-daphne/",
+      "permanent": true
+    },
+    {
       "source": "/events/christmas-tree-carving-at-the-kiln-studio(/)?",
       "destination": "/venues/downtown-fairhope/",
       "permanent": true
@@ -3061,6 +3116,11 @@
       "permanent": true
     },
     {
+      "source": "/events/st-lawrence-christmas-bazaar(/)?",
+      "destination": "/venues/downtown-fairhope/",
+      "permanent": true
+    },
+    {
       "source": "/events/city-of-daphne-christmas-parade-2026(/)?",
       "destination": "/venues/main-street-daphne/",
       "permanent": true
@@ -3096,6 +3156,11 @@
       "permanent": true
     },
     {
+      "source": "/events/lighting-up-midtown-festival(/)?",
+      "destination": "/venues/st-marys-catholic-church-mobile/",
+      "permanent": true
+    },
+    {
       "source": "/events/christmas-rescue-roundup(/)?",
       "destination": "/venues/garrett-park-robertsdale/",
       "permanent": true
@@ -3118,6 +3183,101 @@
     {
       "source": "/events/carols-cocoa-cookies(/)?",
       "destination": "/venues/chickasabogue-park/",
+      "permanent": true
+    },
+    {
+      "source": "/events/satsuma-christmas-boat-parade(/)?",
+      "destination": "/venues/steele-creek-lodge/",
+      "permanent": true
+    },
+    {
+      "source": "/events/21-after-hours-gremlins(/)?",
+      "destination": "/venues/gulf-coast-exploreum/",
+      "permanent": true
+    },
+    {
+      "source": "/events/rwc-wrestling-live-at-the-happy-flea-market(/)?",
+      "destination": "/venues/happy-flea-market/",
+      "permanent": true
+    },
+    {
+      "source": "/events/hand-built-ceramic-gingerbread-house-luminary(/)?",
+      "destination": "/venues/artisans-hive/",
+      "permanent": true
+    },
+    {
+      "source": "/events/robertsdale-christmas-parade(/)?",
+      "destination": "/venues/honeybee-park-robertsdale/",
+      "permanent": true
+    },
+    {
+      "source": "/events/foster-by-clare-keegan(/)?",
+      "destination": "/venues/sophiella-gallery/",
+      "permanent": true
+    },
+    {
+      "source": "/events/paid-to-pretend-katie-dineen-band-snake-and-the-rabbit(/)?",
+      "destination": "/venues/the-merry-widow/",
+      "permanent": true
+    },
+    {
+      "source": "/events/get-the-led-out(/)?",
+      "destination": "/venues/saenger-theatre/",
+      "permanent": true
+    },
+    {
+      "source": "/events/kenny-g-the-miracles-holiday-and-hits-tour(/)?",
+      "destination": "/venues/pensacola-saenger/",
+      "permanent": true
+    },
+    {
+      "source": "/events/kids-afternoon-out-for-the-nutcracker(/)?",
+      "destination": "/venues/the-frenchmen/",
+      "permanent": true
+    },
+    {
+      "source": "/events/holiday-market-at-spring-hill-college(/)?",
+      "destination": "/venues/spring-hill-college/",
+      "permanent": true
+    },
+    {
+      "source": "/events/a-very-merry-coastal-grinchmas(/)?",
+      "destination": "/venues/gulf-state-park/",
+      "permanent": true
+    },
+    {
+      "source": "/events/santa-drop-at-flora-bama(/)?",
+      "destination": "/venues/flora-bama/",
+      "permanent": true
+    },
+    {
+      "source": "/events/christmas-market-at-the-village(/)?",
+      "destination": "/venues/fort-conde/",
+      "permanent": true
+    },
+    {
+      "source": "/events/christmas-concert-heaven-and-nature-sing(/)?",
+      "destination": "/venues/cathedral-basilica-of-the-immaculate-conception/",
+      "permanent": true
+    },
+    {
+      "source": "/events/neu-dawn-9(/)?",
+      "destination": "/venues/alabama-contemporary-art-center/",
+      "permanent": true
+    },
+    {
+      "source": "/events/christ-united-live-nativity-drive-thru(/)?",
+      "destination": "/venues/christ-united-methodist-church/",
+      "permanent": true
+    },
+    {
+      "source": "/events/tubachristmas-concert(/)?",
+      "destination": "/venues/first-baptist-church-mobile/",
+      "permanent": true
+    },
+    {
+      "source": "/events/jodeci-35th-anniversary-tour-of-forever-my-lady(/)?",
+      "destination": "/venues/saenger-theatre/",
       "permanent": true
     },
     {

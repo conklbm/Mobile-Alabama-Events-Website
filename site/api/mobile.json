@@ -1,6 +1,6 @@
 {
  "region": "mobile",
- "generated": "2026-12-14T01:39:27Z",
+ "generated": "2026-12-15T07:27:04Z",
  "events": [
   {
    "id": 1645,
@@ -31,40 +31,6 @@
    },
    "image": {
     "url": "https://i0.wp.com/themobmom.com/wp-content/uploads/2026/11/888416447_1747744214021032_6451279919303711534_n.jpg?fit=960%2C540&ssl=1",
-    "credit": "The Mob Mom"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1953,
-   "series_slug": "letters-to-santa",
-   "title": "Letters to Santa",
-   "start": "2026-11-29T11:00:00-06:00",
-   "end": "2026-12-14T17:00:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family"
-   ],
-   "venue": {
-    "slug": "eastern-shore-lanes",
-    "name": "Eastern Shore Lanes",
-    "city": "Spanish Fort",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://themobmom.com/event/letters-to-santa/",
-   "source": {
-    "name": "The Mob Mom",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://i0.wp.com/themobmom.com/wp-content/uploads/2026/11/848045070_2718928375188733_4074051141754191471_n.jpg?fit=960%2C540&ssl=1",
     "credit": "The Mob Mom"
    },
    "curation_score": 1,
@@ -168,142 +134,6 @@
     "url": "https://i0.wp.com/themobmom.com/wp-content/uploads/2026/11/829730939_1627971635784974_2505671107439685862_n.jpg?fit=960%2C540&ssl=1",
     "credit": "The Mob Mom"
    },
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
-   "id": 2001,
-   "series_slug": "christmas-theme-wine-and-resin-with-leo-phillip",
-   "title": "Christmas Theme Wine and Resin with Leo Phillip",
-   "start": "2026-12-13T00:00:00-06:00",
-   "end": "2026-12-13T23:59:59-06:00",
-   "all_day": true,
-   "category": "food",
-   "categories": [
-    "food",
-    "community"
-   ],
-   "venue": {
-    "slug": "the-frenchmen",
-    "name": "The Frenchmen",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobile.org/event/christmas-theme-wine-and-resin-with-leo-phillip/24463/",
-   "source": {
-    "name": "Visit Mobile",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/image_1c438850_5EA62C3F-9F41-D6EE-C868E4207CEEAC3B_5ea8c488-0d1b-f2ad-24200ad0d67b4850.jpg",
-    "credit": "Visit Mobile"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
-   "id": 2012,
-   "series_slug": "paris-christmas-splendor",
-   "title": "Paris Christmas Splendor",
-   "start": "2026-12-13T00:00:00-06:00",
-   "end": "2026-12-13T23:59:59-06:00",
-   "all_day": true,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "the-frenchmen",
-    "name": "The Frenchmen",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobile.org/event/paris-christmas-splendor/24462/",
-   "source": {
-    "name": "Visit Mobile",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/896826943_1147323774742457_6911123215685806202_n_5E6889B3-ACD0-5E3B-3927A11CDDC614BB_5e6c78c8-dbc2-051d-0134e8365dbba41e.jpg",
-    "credit": "Visit Mobile"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1936,
-   "series_slug": "off-the-cuff-puppet-improv",
-   "title": "Off The Cuff Puppet Improv",
-   "start": "2026-12-13T17:00:00-06:00",
-   "end": "2026-12-13T19:00:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family",
-    "arts"
-   ],
-   "venue": {
-    "slug": "crescent-theater",
-    "name": "Crescent Theater",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "$12.15-14.41",
-   "ticket_url": "https://www.ticketweb.com/event/off-the-cuff-puppet-improv-crescent-theater-tickets/15067763",
-   "info_url": "https://www.downtownmobile.org/event/off-the-cuff-puppet-improv-2/",
-   "source": {
-    "name": "Downtown Mobile Alliance",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/11/off-the-cuff-dec13.png",
-    "credit": "Downtown Mobile Alliance"
-   },
-   "curation_score": 2,
-   "independent_source_count": 3
-  },
-  {
-   "id": 2231,
-   "series_slug": "white-christmas-2026",
-   "title": "White Christmas 2026",
-   "start": "2026-12-13T17:30:00-06:00",
-   "end": "2026-12-13T20:30:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family",
-    "music"
-   ],
-   "venue": {
-    "slug": "dauphin-way-united-methodist-church",
-    "name": "Dauphin Way United Methodist Church",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilecountyal.gov/community_events/events/white-christmas-2026-2026-12-13",
-   "source": {
-    "name": "Mobile County community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
    "curation_score": 1,
    "independent_source_count": 1
   },
