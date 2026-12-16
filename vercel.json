@@ -3281,6 +3281,11 @@
       "permanent": true
     },
     {
+      "source": "/events/baldwin-pops-christmas-concert-foley-civic-center(/)?",
+      "destination": "/venues/mobile-civic-center/",
+      "permanent": true
+    },
+    {
       "source": "/contact(/)?",
       "destination": "/about/",
       "permanent": true

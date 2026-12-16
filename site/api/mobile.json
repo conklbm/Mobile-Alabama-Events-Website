@@ -1,6 +1,6 @@
 {
  "region": "mobile",
- "generated": "2026-12-15T07:27:04Z",
+ "generated": "2026-12-16T04:41:17Z",
  "events": [
   {
    "id": 1645,
@@ -166,105 +166,6 @@
    },
    "image": null,
    "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
-   "id": 344,
-   "series_slug": "executive-roundtable-october-20-2026",
-   "title": "Executive Roundtable - December 15, 2026",
-   "start": "2026-12-15T08:00:00-06:00",
-   "end": "2026-12-15T09:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "mobile-chamber",
-    "name": "Mobile Chamber",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://my.mobilechamber.com/boacalendar/Details/executive-roundtable-december-15-2026-1588401?sourceTypeId=Hub",
-   "source": {
-    "name": "Mobile Chamber",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 566,
-   "series_slug": "tuesday-am-watercolor",
-   "title": "Tuesday AM Watercolor (Nov – Dec)",
-   "start": "2026-12-15T10:00:00-06:00",
-   "end": "2026-12-15T12:00:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts"
-   ],
-   "venue": {
-    "slug": "mobile-museum-of-art",
-    "name": "Mobile Museum of Art",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilemuseumofart.com/event/tuesday-am-watercolor-nov-dec/2026-12-15/",
-   "source": {
-    "name": "Mobile Museum of Art",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.mobilemuseumofart.com/wp-content/uploads/2026/08/watercolorTam.jpg",
-    "credit": "Mobile Museum of Art"
-   },
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 2026,
-   "series_slug": "prototyping-lab-3d-modeling-workshop",
-   "title": "Prototyping Lab 3D Modeling Workshop",
-   "start": "2026-12-15T16:00:00-06:00",
-   "end": "2026-12-15T17:30:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "innovation-portal",
-    "name": "Innovation Portal",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.innovation-portal.com/event/prototyping-lab-3d-modeling-workshop-4-2/2026-12-15/",
-   "source": {
-    "name": "Innovation Portal",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.innovation-portal.com/wp-content/uploads/2025/09/Beginner-3D-Modeling-Workshop-1-1.png",
-    "credit": "Innovation Portal"
-   },
-   "curation_score": 0,
    "independent_source_count": 1
   },
   {
