@@ -1,6 +1,6 @@
 {
  "region": "coastal",
- "generated": "2026-12-17T15:57:35Z",
+ "generated": "2026-12-17T16:07:03Z",
  "events": [
   {
    "id": 2052,
@@ -157,6 +157,37 @@
    },
    "image": null,
    "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2356,
+   "series_slug": "annual-trim-a-tree",
+   "title": "Annual Trim-a-Tree",
+   "start": "2026-12-18T00:00:00-06:00",
+   "end": "2026-12-23T23:59:59-06:00",
+   "all_day": true,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "foley-art-center",
+    "name": "Foley Art Center",
+    "city": "Foley",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.gulfshores.com/events-calendar/annual-events-and-festivals/annual-trim-a-tree/",
+   "source": {
+    "name": "Gulf Shores & Orange Beach Tourism (festivals)",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
    "independent_source_count": 1
   },
   {
@@ -2717,9 +2748,9 @@
   {
    "id": 2325,
    "series_slug": "pensacola-bay-center-public-ice-skating-1-30-2-30pm",
-   "title": "Pensacola Bay Center Public Skate 1:30-2:30pm",
-   "start": "2027-01-02T13:30:00-06:00",
-   "end": "2027-01-02T16:30:00-06:00",
+   "title": "Pensacola Bay Center Public Skate 4:30-5:30pm",
+   "start": "2027-01-02T16:30:00-06:00",
+   "end": "2027-01-02T19:30:00-06:00",
    "all_day": false,
    "category": "family",
    "categories": [
@@ -2779,9 +2810,9 @@
   {
    "id": 2326,
    "series_slug": "pensacola-bay-center-public-ice-skating-1-30-2-30pm",
-   "title": "Pensacola Bay Center Public Skate 1:30-2:30pm",
-   "start": "2027-01-03T13:30:00-06:00",
-   "end": "2027-01-03T16:30:00-06:00",
+   "title": "Pensacola Bay Center Public Skate 4:30-5:30pm",
+   "start": "2027-01-03T16:30:00-06:00",
+   "end": "2027-01-03T19:30:00-06:00",
    "all_day": false,
    "category": "family",
    "categories": [
@@ -3624,9 +3655,9 @@
   {
    "id": 2330,
    "series_slug": "pensacola-bay-center-public-ice-skating-1-30-2-30pm",
-   "title": "Pensacola Bay Center Public Skate 1:30-2:30pm",
-   "start": "2027-01-23T13:30:00-06:00",
-   "end": "2027-01-23T16:30:00-06:00",
+   "title": "Pensacola Bay Center Public Skate 4:30-5:30pm",
+   "start": "2027-01-23T16:30:00-06:00",
+   "end": "2027-01-23T19:30:00-06:00",
    "all_day": false,
    "category": "family",
    "categories": [
@@ -3684,37 +3715,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 2331,
-   "series_slug": "pensacola-bay-center-public-ice-skating-1-30-2-30pm",
-   "title": "Pensacola Bay Center Public Skate 1:30-2:30pm",
-   "start": "2027-01-24T13:30:00-06:00",
-   "end": "2027-01-24T16:30:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family"
-   ],
-   "venue": {
-    "slug": "pensacola-bay-center",
-    "name": "Pensacola Bay Center",
-    "city": "Pensacola",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "https://www.ticketmaster.com/pensacola-bay-center-public-skate-130230pm-pensacola-florida-01-24-2027/event/1B006585BE350FF8",
-   "info_url": "https://www.ticketmaster.com/pensacola-bay-center-public-skate-130230pm-pensacola-florida-01-24-2027/event/1B006585BE350FF8",
-   "source": {
-    "name": "Ticketmaster",
-    "tier": "B",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
    "id": 1302,
    "series_slug": "pensacola-opera-tosca-puccini",
    "title": "Pensacola Opera-Tosca Puccini",
@@ -3736,6 +3736,37 @@
    "price": "",
    "ticket_url": "https://www.ticketmaster.com/pensacola-operatosca-puccini-pensacola-florida-01-24-2027/event/1B006518DEAF1F2C",
    "info_url": "https://www.ticketmaster.com/pensacola-operatosca-puccini-pensacola-florida-01-24-2027/event/1B006518DEAF1F2C",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2331,
+   "series_slug": "pensacola-bay-center-public-ice-skating-1-30-2-30pm",
+   "title": "Pensacola Bay Center Public Skate 4:30-5:30pm",
+   "start": "2027-01-24T16:30:00-06:00",
+   "end": "2027-01-24T19:30:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family"
+   ],
+   "venue": {
+    "slug": "pensacola-bay-center",
+    "name": "Pensacola Bay Center",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/pensacola-bay-center-public-skate-130230pm-pensacola-florida-01-24-2027/event/1B006585BE350FF8",
+   "info_url": "https://www.ticketmaster.com/pensacola-bay-center-public-skate-130230pm-pensacola-florida-01-24-2027/event/1B006585BE350FF8",
    "source": {
     "name": "Ticketmaster",
     "tier": "B",
@@ -5500,6 +5531,38 @@
    "price": "",
    "ticket_url": "",
    "info_url": "https://www.gulfshores.com/events-calendar/annual-events-and-festivals/foley-bbq-blues-cook-off/",
+   "source": {
+    "name": "Gulf Shores & Orange Beach Tourism (festivals)",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2359,
+   "series_slug": "orange-beach-festival-of-art",
+   "title": "Orange Beach Festival of Art",
+   "start": "2027-03-13T00:00:00-06:00",
+   "end": "2027-03-14T23:59:59-05:00",
+   "all_day": true,
+   "category": "community",
+   "categories": [
+    "community",
+    "arts"
+   ],
+   "venue": {
+    "slug": "orange-beach-waterfront-park",
+    "name": "Orange Beach Waterfront Park",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.gulfshores.com/events-calendar/annual-events-and-festivals/orange-beach-festival-of-art/",
    "source": {
     "name": "Gulf Shores & Orange Beach Tourism (festivals)",
     "tier": "C",

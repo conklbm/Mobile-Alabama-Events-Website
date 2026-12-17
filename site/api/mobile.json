@@ -1,6 +1,6 @@
 {
  "region": "mobile",
- "generated": "2026-12-17T15:57:35Z",
+ "generated": "2026-12-17T16:07:03Z",
  "events": [
   {
    "id": 1645,
@@ -502,6 +502,37 @@
    "independent_source_count": 1
   },
   {
+   "id": 2356,
+   "series_slug": "annual-trim-a-tree",
+   "title": "Annual Trim-a-Tree",
+   "start": "2026-12-18T00:00:00-06:00",
+   "end": "2026-12-23T23:59:59-06:00",
+   "all_day": true,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "foley-art-center",
+    "name": "Foley Art Center",
+    "city": "Foley",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.gulfshores.com/events-calendar/annual-events-and-festivals/annual-trim-a-tree/",
+   "source": {
+    "name": "Gulf Shores & Orange Beach Tourism (festivals)",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
    "id": 1018,
    "series_slug": "mobile-botanical-gardens-sketch-club",
    "title": "Mobile Botanical Gardens: Sketch Club",
@@ -529,40 +560,6 @@
     "redistributable": false
    },
    "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 2163,
-   "series_slug": "la-ai-meetup",
-   "title": "LA-AI Meetup",
-   "start": "2026-12-18T15:30:00-06:00",
-   "end": "2026-12-18T17:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "innovation-portal",
-    "name": "Innovation Portal",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.innovation-portal.com/event/la-ai-meetup-2-4/2026-12-18/",
-   "source": {
-    "name": "Innovation Portal",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.innovation-portal.com/wp-content/uploads/2024/03/IP_Meetup-2-28-25-copy-scaled.png",
-    "credit": "Innovation Portal"
-   },
    "curation_score": 0,
    "independent_source_count": 1
   },
@@ -767,14 +764,13 @@
   {
    "id": 834,
    "series_slug": "mobile-ballet-presents-the-nutcracker",
-   "title": "Mobile Ballet presents The Nutcracker",
+   "title": "THE NUTCRACKER – MOBILE BALLET",
    "start": "2026-12-19T00:00:00-06:00",
-   "end": "2026-12-20T00:00:00-06:00",
-   "all_day": true,
+   "end": "2026-12-20T23:59:00-06:00",
+   "all_day": false,
    "category": "arts",
    "categories": [
-    "arts",
-    "family"
+    "arts"
    ],
    "venue": {
     "slug": "saenger-theatre",
@@ -899,40 +895,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 2256,
-   "series_slug": "wire-wrapped-pendant",
-   "title": "Wire Wrapped Pendant",
-   "start": "2026-12-19T00:00:00-06:00",
-   "end": "2026-12-19T23:59:59-06:00",
-   "all_day": true,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "love-and-adventure-studios",
-    "name": "Love and Adventure Studios",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.downtownmobile.org/event/wire-wrapped-pendant/",
-   "source": {
-    "name": "Downtown Mobile Alliance",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/12/929816478_40219701730978079_2727613115612641342_n.jpg",
-    "credit": "Downtown Mobile Alliance"
-   },
-   "curation_score": 2,
-   "independent_source_count": 2
-  },
-  {
    "id": 2136,
    "series_slug": "25th-annual-santa-run",
    "title": "25th Annual Santa Run",
@@ -1026,6 +988,40 @@
    "image": null,
    "curation_score": 1,
    "independent_source_count": 1
+  },
+  {
+   "id": 2256,
+   "series_slug": "wire-wrapped-pendant",
+   "title": "Wire Wrapped Pendant",
+   "start": "2026-12-19T13:00:00-06:00",
+   "end": "2026-12-19T14:30:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "love-and-adventure-studios",
+    "name": "Love and Adventure Studios",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.downtownmobile.org/event/wire-wrapped-pendant/",
+   "source": {
+    "name": "Downtown Mobile Alliance",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/12/929816478_40219701730978079_2727613115612641342_n.jpg",
+    "credit": "Downtown Mobile Alliance"
+   },
+   "curation_score": 2,
+   "independent_source_count": 2
   },
   {
    "id": 615,
@@ -1299,37 +1295,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 1285,
-   "series_slug": "adult-christmas-crafternoon",
-   "title": "Adult Christmas Crafternoon",
-   "start": "2026-12-20T13:00:00-06:00",
-   "end": "2026-12-20T23:59:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "eastern-shore-art-center",
-    "name": "Eastern Shore Art Center",
-    "city": "Fairhope",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://esartcenter.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F63066",
-   "source": {
-    "name": "Eastern Shore Art Center",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 0
-  },
-  {
    "id": 1978,
    "series_slug": "christmas-and-all-that-jazz",
    "title": "Christmas and All That Jazz",
@@ -1431,20 +1396,20 @@
    "independent_source_count": 1
   },
   {
-   "id": 2251,
-   "series_slug": "heathen-soltice",
-   "title": "Heathen Soltice",
+   "id": 2355,
+   "series_slug": "pancake-decorating-at-ruby-slipper",
+   "title": "Pancake Decorating at Ruby Slipper",
    "start": "2026-12-21T00:00:00-06:00",
-   "end": "2026-12-21T23:59:59-06:00",
+   "end": "2026-12-24T00:00:00-06:00",
    "all_day": true,
-   "category": "music",
+   "category": "family",
    "categories": [
-    "music",
-    "arts"
+    "family",
+    "food"
    ],
    "venue": {
-    "slug": "crescent-theater",
-    "name": "Crescent Theater",
+    "slug": "ruby-slipper-cafe-mobile",
+    "name": "The Ruby Slipper Café (Mobile)",
     "city": "Mobile",
     "regions": [
      "mobile"
@@ -1452,18 +1417,18 @@
    },
    "price": "",
    "ticket_url": "",
-   "info_url": "https://www.downtownmobile.org/event/heathen-solstice/",
+   "info_url": "https://www.mobile.org/event/pancake-decorating-at-ruby-slipper/24599/",
    "source": {
-    "name": "Downtown Mobile Alliance",
+    "name": "Visit Mobile",
     "tier": "C",
     "redistributable": false
    },
    "image": {
-    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/12/heathen-solstice-dec21.png",
-    "credit": "Downtown Mobile Alliance"
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Ruby-Slipper-Pancakes2_C7971D49-B14E-CB8C-9DF995C348060F3F_c798deea-d039-a81d-e30977d668ee0fde.jpg",
+    "credit": "Visit Mobile"
    },
-   "curation_score": 2,
-   "independent_source_count": 2
+   "curation_score": 1,
+   "independent_source_count": 1
   },
   {
    "id": 973,
@@ -1558,6 +1523,41 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 1
+  },
+  {
+   "id": 2251,
+   "series_slug": "heathen-soltice",
+   "title": "HEATHEN SOLSTICE!",
+   "start": "2026-12-21T18:00:00-06:00",
+   "end": "2026-12-21T22:00:00-06:00",
+   "all_day": false,
+   "category": "music",
+   "categories": [
+    "music",
+    "arts"
+   ],
+   "venue": {
+    "slug": "crescent-theater",
+    "name": "Crescent Theater",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.downtownmobile.org/event/heathen-solstice/",
+   "source": {
+    "name": "Downtown Mobile Alliance",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/12/heathen-solstice-dec21.png",
+    "credit": "Downtown Mobile Alliance"
+   },
+   "curation_score": 2,
+   "independent_source_count": 2
   },
   {
    "id": 1627,
@@ -2119,9 +2119,9 @@
   {
    "id": 2202,
    "series_slug": "gulf-coast-comedy-showcase",
-   "title": "GULF COAST COMEDY SHOWCASE",
+   "title": "Gulf Coast Comedy Showcase",
    "start": "2026-12-27T18:00:00-06:00",
-   "end": "2026-12-27T21:00:00-06:00",
+   "end": "2026-12-27T20:00:00-06:00",
    "all_day": false,
    "category": "arts",
    "categories": [
@@ -3064,13 +3064,13 @@
   {
    "id": 2203,
    "series_slug": "50-first-jokes",
-   "title": "50 First Jokes",
-   "start": "2027-01-01T19:00:00-06:00",
+   "title": "50 FIRST JOKES",
+   "start": "2027-01-01T18:00:00-06:00",
    "end": "2027-01-01T22:00:00-06:00",
    "all_day": false,
-   "category": "community",
+   "category": "arts",
    "categories": [
-    "community"
+    "arts"
    ],
    "venue": {
     "slug": "crescent-theater",
@@ -4217,9 +4217,9 @@
   {
    "id": 2204,
    "series_slug": "crescent-comedy-workshop-crescent-theater",
-   "title": "Improv Workshop at the Crescent",
+   "title": "IMPROV WORKSHOP AT THE CRESCENT",
    "start": "2027-01-07T17:30:00-06:00",
-   "end": "2027-01-07T20:30:00-06:00",
+   "end": "2027-01-07T19:30:00-06:00",
    "all_day": false,
    "category": "community",
    "categories": [
@@ -4318,38 +4318,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 1820,
-   "series_slug": "roman-street-3-performances",
-   "title": "Roman Street (3 Performances)",
-   "start": "2027-01-08T00:00:00-06:00",
-   "end": "2027-01-10T23:59:59-06:00",
-   "all_day": true,
-   "category": "music",
-   "categories": [
-    "music",
-    "community"
-   ],
-   "venue": {
-    "slug": "the-peoples-room-of-mobile",
-    "name": "The People's Room of Mobile",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilecountyal.gov/community_events/events/roman-street-3-performances-2027-01-08",
-   "source": {
-    "name": "Mobile County community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
    "id": 1068,
    "series_slug": "animals-in-clay",
    "title": "Animals in Clay",
@@ -4383,13 +4351,13 @@
   {
    "id": 412,
    "series_slug": "rhett-miller-of-old-97-s",
-   "title": "RHETT MILLER OF OLD 97'S",
+   "title": "Rhett Miller of Old 97S",
    "start": "2027-01-08T20:00:00-06:00",
    "end": "2027-01-08T23:00:00-06:00",
    "all_day": false,
-   "category": "community",
+   "category": "music",
    "categories": [
-    "community"
+    "music"
    ],
    "venue": {
     "slug": "the-merry-widow",
@@ -5599,9 +5567,9 @@
   {
    "id": 2205,
    "series_slug": "crescent-comedy-workshop-crescent-theater",
-   "title": "Improv Workshop at the Crescent",
+   "title": "IMPROV WORKSHOP AT THE CRESCENT",
    "start": "2027-01-14T17:30:00-06:00",
-   "end": "2027-01-14T20:30:00-06:00",
+   "end": "2027-01-14T19:30:00-06:00",
    "all_day": false,
    "category": "community",
    "categories": [
@@ -5727,40 +5695,6 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 0
-  },
-  {
-   "id": 2164,
-   "series_slug": "la-ai-meetup",
-   "title": "LA-AI Meetup",
-   "start": "2027-01-15T15:30:00-06:00",
-   "end": "2027-01-15T17:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "innovation-portal",
-    "name": "Innovation Portal",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.innovation-portal.com/event/la-ai-meetup-2-4/2027-01-15/",
-   "source": {
-    "name": "Innovation Portal",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.innovation-portal.com/wp-content/uploads/2024/03/IP_Meetup-2-28-25-copy-scaled.png",
-    "credit": "Innovation Portal"
-   },
-   "curation_score": 0,
-   "independent_source_count": 1
   },
   {
    "id": 1278,
@@ -6263,14 +6197,13 @@
   {
    "id": 2207,
    "series_slug": "sunday-funniez-comedy-showcase",
-   "title": "Sunday Funniez",
-   "start": "2027-01-17T18:00:00-06:00",
+   "title": "SUNDAY FUNNIEZ",
+   "start": "2027-01-17T17:00:00-06:00",
    "end": "2027-01-17T21:00:00-06:00",
    "all_day": false,
    "category": "arts",
    "categories": [
-    "arts",
-    "nightlife"
+    "arts"
    ],
    "venue": {
     "slug": "crescent-theater",
@@ -6999,9 +6932,9 @@
   {
    "id": 2208,
    "series_slug": "crescent-comedy-workshop-crescent-theater",
-   "title": "Improv Workshop at the Crescent",
+   "title": "IMPROV WORKSHOP AT THE CRESCENT",
    "start": "2027-01-21T17:30:00-06:00",
-   "end": "2027-01-21T20:30:00-06:00",
+   "end": "2027-01-21T19:30:00-06:00",
    "all_day": false,
    "category": "community",
    "categories": [
@@ -7131,13 +7064,13 @@
   {
    "id": 1298,
    "series_slug": "the-retrograde",
-   "title": "THE RETROGRADE",
+   "title": "The Retrograde",
    "start": "2027-01-22T20:00:00-06:00",
    "end": "2027-01-22T23:00:00-06:00",
    "all_day": false,
-   "category": "community",
+   "category": "music",
    "categories": [
-    "community"
+    "music"
    ],
    "venue": {
     "slug": "the-merry-widow",
@@ -7850,9 +7783,9 @@
   {
    "id": 2210,
    "series_slug": "crescent-comedy-workshop-crescent-theater",
-   "title": "Improv Workshop at the Crescent",
+   "title": "IMPROV WORKSHOP AT THE CRESCENT",
    "start": "2027-01-28T17:30:00-06:00",
-   "end": "2027-01-28T20:30:00-06:00",
+   "end": "2027-01-28T19:30:00-06:00",
    "all_day": false,
    "category": "community",
    "categories": [
@@ -9250,37 +9183,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 2191,
-   "series_slug": "snowbird-lecture-home-away-from-home-the-uso-in-world-war-ii",
-   "title": "Snowbird Lecture: Home Away from Home: The USO in World War II",
-   "start": "2027-02-11T11:00:00-06:00",
-   "end": "2027-02-11T23:45:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "uss-alabama-battleship-park",
-    "name": "USS Alabama Battleship Memorial Park",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.ussalabama.com/event/snowbird-lecture-home-away-from-home-the-uso-in-world-war-ii/",
-   "source": {
-    "name": "USS ALABAMA Battleship Memorial Park",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
    "id": 1755,
    "series_slug": "lucky-leaves-bingo-night",
    "title": "Lucky Leaves Bingo Night",
@@ -9380,41 +9282,6 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 1
-  },
-  {
-   "id": 1768,
-   "series_slug": "tab-benoit-with-duane-betts-the-southern-gentlemen-tour",
-   "title": "Southern Gentlemen Tour: Tab Benoit with Duane Betts and Palmetto Hotel",
-   "start": "2027-02-11T20:00:00-06:00",
-   "end": "2027-02-11T23:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music",
-    "arts"
-   ],
-   "venue": {
-    "slug": "saenger-theatre",
-    "name": "Saenger Theatre",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "https://www.ticketmaster.com/tab-benoit-with-duane-betts-the-mobile-alabama-02-11-2027/event/1B0065548E4E8AE9",
-   "info_url": "https://www.mobilecountyal.gov/community_events/events/tab-benoit-with-duane-betts-and-palmetto-hotel-2027-02-11",
-   "source": {
-    "name": "Mobile County community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/10/0211-NewOrleans-TabBenoit-300x600-1.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 3,
-   "independent_source_count": 4
   },
   {
    "id": 1844,
@@ -10334,40 +10201,6 @@
    },
    "image": null,
    "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
-   "id": 2165,
-   "series_slug": "la-ai-meetup",
-   "title": "LA-AI Meetup",
-   "start": "2027-02-19T15:30:00-06:00",
-   "end": "2027-02-19T17:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "innovation-portal",
-    "name": "Innovation Portal",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.innovation-portal.com/event/la-ai-meetup-2-4/2027-02-19/",
-   "source": {
-    "name": "Innovation Portal",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.innovation-portal.com/wp-content/uploads/2024/03/IP_Meetup-2-28-25-copy-scaled.png",
-    "credit": "Innovation Portal"
-   },
-   "curation_score": 0,
    "independent_source_count": 1
   },
   {
@@ -11448,9 +11281,9 @@
    "start": "2027-02-26T20:00:00-06:00",
    "end": "2027-02-26T23:00:00-06:00",
    "all_day": false,
-   "category": "community",
+   "category": "music",
    "categories": [
-    "community"
+    "music"
    ],
    "venue": {
     "slug": "the-merry-widow",
@@ -11822,40 +11655,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 2215,
-   "series_slug": "cameron-esposito",
-   "title": "Cameron Esposito",
-   "start": "2027-02-28T18:00:00-06:00",
-   "end": "2027-02-28T21:00:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts"
-   ],
-   "venue": {
-    "slug": "crescent-theater",
-    "name": "Crescent Theater",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "$32.05-83.08",
-   "ticket_url": "https://www.ticketweb.com/event/cameron-esposito-crescent-theater-tickets/15101783",
-   "info_url": "https://www.downtownmobile.org/event/cameron-esposito/",
-   "source": {
-    "name": "Downtown Mobile Alliance",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/12/cameron-esposito-feb28.png",
-    "credit": "Downtown Mobile Alliance"
-   },
-   "curation_score": 2,
-   "independent_source_count": 3
-  },
-  {
    "id": 2109,
    "series_slug": "swan-lake-by-international-ballet-stars",
    "title": "Swan Lake by International Ballet Stars",
@@ -11886,6 +11685,41 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 1
+  },
+  {
+   "id": 2215,
+   "series_slug": "cameron-esposito",
+   "title": "CAMERON ESPOSITO",
+   "start": "2027-02-28T19:30:00-06:00",
+   "end": "2027-02-28T22:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts",
+    "nightlife"
+   ],
+   "venue": {
+    "slug": "crescent-theater",
+    "name": "Crescent Theater",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "$32.05-83.08",
+   "ticket_url": "https://www.ticketweb.com/event/cameron-esposito-crescent-theater-tickets/15101783",
+   "info_url": "https://www.downtownmobile.org/event/cameron-esposito/",
+   "source": {
+    "name": "Downtown Mobile Alliance",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/12/cameron-esposito-feb28.png",
+    "credit": "Downtown Mobile Alliance"
+   },
+   "curation_score": 2,
+   "independent_source_count": 3
   },
   {
    "id": 2068,
@@ -12683,13 +12517,14 @@
   {
    "id": 2220,
    "series_slug": "passion-pit-spring-tour-2027",
-   "title": "Passion Pit - Spring Tour 2027",
+   "title": "Passion Pit",
    "start": "2027-03-07T19:30:00-06:00",
    "end": "2027-03-07T22:30:00-06:00",
    "all_day": false,
-   "category": "community",
+   "category": "music",
    "categories": [
-    "community"
+    "music",
+    "arts"
    ],
    "venue": {
     "slug": "soul-kitchen",
@@ -13305,6 +13140,69 @@
    "independent_source_count": 1
   },
   {
+   "id": 2359,
+   "series_slug": "orange-beach-festival-of-art",
+   "title": "Orange Beach Festival of Art",
+   "start": "2027-03-13T00:00:00-06:00",
+   "end": "2027-03-14T23:59:59-05:00",
+   "all_day": true,
+   "category": "community",
+   "categories": [
+    "community",
+    "arts"
+   ],
+   "venue": {
+    "slug": "orange-beach-waterfront-park",
+    "name": "Orange Beach Waterfront Park",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.gulfshores.com/events-calendar/annual-events-and-festivals/orange-beach-festival-of-art/",
+   "source": {
+    "name": "Gulf Shores & Orange Beach Tourism (festivals)",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2348,
+   "series_slug": "where-da-gold-at-backyard-ultra",
+   "title": "Where Da Gold at? Backyard Ultra",
+   "start": "2027-03-13T08:00:00-06:00",
+   "end": "2027-03-13T11:00:00-06:00",
+   "all_day": false,
+   "category": "active",
+   "categories": [
+    "active"
+   ],
+   "venue": {
+    "slug": "jacinto-port-trail-system",
+    "name": "Jacinto Port Trail System",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-where-da-gold-at-trail-run-2027-03-13",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
    "id": 2304,
    "series_slug": "the-breakfast-club-women-of-abstract-expressionism",
    "title": "The Breakfast Club: Women in Art",
@@ -13408,9 +13306,9 @@
   {
    "id": 2314,
    "series_slug": "south-alabama-softball-vs-coastal-alabama",
-   "title": "South Alabama Softball vs Texas State",
-   "start": "2027-03-13T16:30:00-06:00",
-   "end": "2027-03-13T18:30:00-06:00",
+   "title": "South Alabama Softball vs Illinois",
+   "start": "2027-03-13T19:00:00-06:00",
+   "end": "2027-03-13T21:00:00-06:00",
    "all_day": false,
    "category": "community",
    "categories": [
@@ -13471,12 +13369,13 @@
    "id": 2324,
    "series_slug": "misha-brown",
    "title": "MISHA BROWN",
-   "start": "2027-03-14T19:00:00-05:00",
+   "start": "2027-03-14T18:00:00-05:00",
    "end": "2027-03-14T22:00:00-05:00",
    "all_day": false,
    "category": "arts",
    "categories": [
-    "arts"
+    "arts",
+    "nightlife"
    ],
    "venue": {
     "slug": "crescent-theater",
