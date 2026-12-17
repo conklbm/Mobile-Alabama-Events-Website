@@ -3146,3 +3146,47 @@
   zip: "36606"
   regions: [mobile]
   notes: "Health food store in Midtown Mobile; occasional in-store events (e.g. 92ZEW remote broadcasts)."
+
+# --- resolved from issue #37 (2026-12-17), verified by web research ---
+
+- slug: foley-art-center
+  name: Foley Art Center
+  aliases: ["Foley Art Center"]
+  domains: ["foleyartcenter.com"]
+  address: "211 N McKenzie St"
+  city: Foley
+  state: AL
+  zip: "36535"
+  regions: [coastal]
+  notes: "Nonprofit community art gallery and school in downtown Foley dating to 1966; runs the annual Art in the Park juried show each May."
+
+- slug: ruby-slipper-cafe-mobile
+  name: The Ruby Slipper Café (Mobile)
+  aliases: ["The Ruby Slipper Café", "Ruby Slipper Cafe", "The Ruby Slipper Cafe"]
+  domains: ["therubyslippercafe.net"]
+  address: "100 N Royal St"
+  city: Mobile
+  state: AL
+  zip: "36602"
+  regions: [mobile]
+  notes: "New Orleans-based brunch chain's downtown Mobile location, in a historic three-story brick building on N Royal St."
+
+- slug: orange-beach-waterfront-park
+  name: Orange Beach Waterfront Park
+  aliases: ["Orange Beach Waterfront Park"]
+  domains: []
+  address: "26425 Canal Rd"
+  city: Orange Beach
+  state: AL
+  zip: "36561"
+  regions: [coastal]
+  notes: "City park on Wolf Bay with a 400-ft fishing pier, covered pavilions, and a kids' park; hosts the Orange Beach Festival of Art each spring."
+
+- slug: jacinto-port-trail-system
+  name: Jacinto Port Trail System
+  aliases: ["Jacinto Port Trail System"]
+  domains: []
+  city: Mobile
+  state: AL
+  regions: [mobile]
+  notes: "State Forever Wild multi-use trail network off US-43 N via Station Ave, north Mobile County; no civic street address (trailhead lot per alabamaforeverwild.com at N 30.810888 W -88.062085)."
