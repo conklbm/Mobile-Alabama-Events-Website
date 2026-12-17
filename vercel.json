@@ -2666,11 +2666,6 @@
       "permanent": true
     },
     {
-      "source": "/events/little-feat(/)?",
-      "destination": "/venues/saenger-theatre/",
-      "permanent": true
-    },
-    {
       "source": "/events/gabriels-third-annual-friendsgiving(/)?",
       "destination": "/venues/downtown-mobile/",
       "permanent": true

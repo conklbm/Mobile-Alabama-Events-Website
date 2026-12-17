@@ -1,196 +1,7 @@
 {
  "region": "coastal",
- "generated": "2026-12-16T19:50:00Z",
+ "generated": "2026-12-17T15:57:35Z",
  "events": [
-  {
-   "id": 2047,
-   "series_slug": "indoor-cycling",
-   "title": "Indoor Cycling",
-   "start": "2026-12-15T17:00:00-06:00",
-   "end": "2026-12-15T18:00:00-06:00",
-   "all_day": false,
-   "category": "active",
-   "categories": [
-    "active",
-    "community"
-   ],
-   "venue": {
-    "slug": "orange-beach-city-hall",
-    "name": "Orange Beach City Hall",
-    "city": "Orange Beach",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=9604",
-   "source": {
-    "name": "City of Orange Beach",
-    "tier": "A",
-    "redistributable": true
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 2048,
-   "series_slug": "city-council-meeting-orange-beach-city-hall",
-   "title": "City Council Meeting",
-   "start": "2026-12-15T17:00:00-06:00",
-   "end": "2026-12-15T19:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "orange-beach-city-hall",
-    "name": "Orange Beach City Hall",
-    "city": "Orange Beach",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=682",
-   "source": {
-    "name": "City of Orange Beach",
-    "tier": "A",
-    "redistributable": true
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 2049,
-   "series_slug": "cardio-dance",
-   "title": "Cardio Dance",
-   "start": "2026-12-16T08:00:00-06:00",
-   "end": "2026-12-16T09:00:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts",
-    "community"
-   ],
-   "venue": {
-    "slug": "orange-beach-city-hall",
-    "name": "Orange Beach City Hall",
-    "city": "Orange Beach",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=10945",
-   "source": {
-    "name": "City of Orange Beach",
-    "tier": "A",
-    "redistributable": true
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 2169,
-   "series_slug": "indoor-cycling",
-   "title": "Indoor Cycling",
-   "start": "2026-12-16T09:00:00-06:00",
-   "end": "2026-12-16T10:00:00-06:00",
-   "all_day": false,
-   "category": "active",
-   "categories": [
-    "active",
-    "community"
-   ],
-   "venue": {
-    "slug": "orange-beach-city-hall",
-    "name": "Orange Beach City Hall",
-    "city": "Orange Beach",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=10461",
-   "source": {
-    "name": "City of Orange Beach",
-    "tier": "A",
-    "redistributable": true
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 2050,
-   "series_slug": "total-body-fit",
-   "title": "Total Body Fit",
-   "start": "2026-12-16T11:00:00-06:00",
-   "end": "2026-12-16T12:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "orange-beach-city-hall",
-    "name": "Orange Beach City Hall",
-    "city": "Orange Beach",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=11203",
-   "source": {
-    "name": "City of Orange Beach",
-    "tier": "A",
-    "redistributable": true
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 2051,
-   "series_slug": "zoning-board-of-adjustment",
-   "title": "Zoning Board of Adjustment",
-   "start": "2026-12-16T16:00:00-06:00",
-   "end": "2026-12-16T17:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "orange-beach-city-hall",
-    "name": "Orange Beach City Hall",
-    "city": "Orange Beach",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=2061",
-   "source": {
-    "name": "City of Orange Beach",
-    "tier": "A",
-    "redistributable": true
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
   {
    "id": 2052,
    "series_slug": "krav-maga-self-defense",
@@ -441,41 +252,6 @@
    },
    "image": null,
    "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1668,
-   "series_slug": "crafts-with-santa",
-   "title": "Crafts With Santa",
-   "start": "2026-12-18T16:00:00-06:00",
-   "end": "2026-12-23T19:00:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family",
-    "food"
-   ],
-   "venue": {
-    "slug": "owa-parks-resort",
-    "name": "OWA Parks & Resort",
-    "city": "Foley",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://themobmom.com/event/crafts-with-santa/",
-   "source": {
-    "name": "The Mob Mom",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://i0.wp.com/themobmom.com/wp-content/uploads/2026/11/862786351_1432676635716342_3302388702335716437_n.jpg?fit=960%2C503&ssl=1",
-    "credit": "The Mob Mom"
-   },
-   "curation_score": 1,
    "independent_source_count": 1
   },
   {
@@ -1268,6 +1044,37 @@
    "independent_source_count": 1
   },
   {
+   "id": 2266,
+   "series_slug": "city-offices-close-at-noon-for-holiday",
+   "title": "City offices close at noon for holiday",
+   "start": "2026-12-23T12:00:00-06:00",
+   "end": "2026-12-23T17:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=11440",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 2185,
    "series_slug": "krav-maga-self-defense",
    "title": "Krav Maga (Self-Defense)",
@@ -1488,6 +1295,37 @@
    "independent_source_count": 1
   },
   {
+   "id": 2267,
+   "series_slug": "city-offices-closed-for-veterans-day",
+   "title": "City offices closed for Christmas",
+   "start": "2026-12-24T08:00:00-06:00",
+   "end": "2026-12-24T17:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=11443",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 2187,
    "series_slug": "p90x",
    "title": "P90X",
@@ -1582,6 +1420,101 @@
    "independent_source_count": 1
   },
   {
+   "id": 2268,
+   "series_slug": "cardio-dance",
+   "title": "Cardio Dance",
+   "start": "2026-12-25T08:00:00-06:00",
+   "end": "2026-12-25T09:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts",
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=10950",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2269,
+   "series_slug": "city-offices-closed-for-veterans-day",
+   "title": "City offices closed for Christmas",
+   "start": "2026-12-25T08:00:00-06:00",
+   "end": "2026-12-25T17:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=11441",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2270,
+   "series_slug": "indoor-cycling",
+   "title": "Indoor Cycling",
+   "start": "2026-12-25T09:00:00-06:00",
+   "end": "2026-12-25T10:00:00-06:00",
+   "all_day": false,
+   "category": "active",
+   "categories": [
+    "active",
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=10464",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 666,
    "series_slug": "annual-christmas-potluck",
    "title": "Annual Christmas Potluck",
@@ -1611,6 +1544,37 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 0
+  },
+  {
+   "id": 2271,
+   "series_slug": "total-body-fit",
+   "title": "Total Body Fit",
+   "start": "2026-12-25T11:00:00-06:00",
+   "end": "2026-12-25T12:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=11210",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
   },
   {
    "id": 667,
@@ -1643,6 +1607,70 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 0
+  },
+  {
+   "id": 2272,
+   "series_slug": "zumba",
+   "title": "Zumba",
+   "start": "2026-12-26T09:00:00-06:00",
+   "end": "2026-12-26T10:00:00-06:00",
+   "all_day": false,
+   "category": "active",
+   "categories": [
+    "active",
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=10682",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2273,
+   "series_slug": "gentle-stretch-yoga",
+   "title": "Yoga",
+   "start": "2026-12-26T10:00:00-06:00",
+   "end": "2026-12-26T11:00:00-06:00",
+   "all_day": false,
+   "category": "active",
+   "categories": [
+    "active",
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=8728",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
   },
   {
    "id": 423,
@@ -1772,6 +1800,101 @@
    "independent_source_count": 1
   },
   {
+   "id": 2274,
+   "series_slug": "cardio-dance",
+   "title": "Cardio Dance",
+   "start": "2026-12-28T08:00:00-06:00",
+   "end": "2026-12-28T09:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts",
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=10951",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2275,
+   "series_slug": "total-body-fit",
+   "title": "Total Body Fit",
+   "start": "2026-12-28T11:00:00-06:00",
+   "end": "2026-12-28T12:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=11211",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2276,
+   "series_slug": "indoor-cycling",
+   "title": "Indoor Cycling",
+   "start": "2026-12-28T17:00:00-06:00",
+   "end": "2026-12-28T18:00:00-06:00",
+   "all_day": false,
+   "category": "active",
+   "categories": [
+    "active",
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=9607",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 425,
    "series_slug": "jim-gaffigan-everything-is-wonderful",
    "title": "Jim Gaffigan: Everything is Wonderful!",
@@ -1806,6 +1929,164 @@
    "independent_source_count": 2
   },
   {
+   "id": 2277,
+   "series_slug": "cardio-dance",
+   "title": "Cardio Dance",
+   "start": "2026-12-29T08:00:00-06:00",
+   "end": "2026-12-29T09:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts",
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=10952",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2278,
+   "series_slug": "p90x",
+   "title": "P90X",
+   "start": "2026-12-29T09:00:00-06:00",
+   "end": "2026-12-29T10:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=11288",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2279,
+   "series_slug": "gentle-yoga-flow",
+   "title": "Gentle Yoga Flow",
+   "start": "2026-12-29T10:00:00-06:00",
+   "end": "2026-12-29T11:00:00-06:00",
+   "all_day": false,
+   "category": "active",
+   "categories": [
+    "active",
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=9652",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2280,
+   "series_slug": "total-body-fit",
+   "title": "Total Body Fit",
+   "start": "2026-12-29T11:00:00-06:00",
+   "end": "2026-12-29T12:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=11212",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2281,
+   "series_slug": "indoor-cycling",
+   "title": "Indoor Cycling",
+   "start": "2026-12-29T17:00:00-06:00",
+   "end": "2026-12-29T18:00:00-06:00",
+   "all_day": false,
+   "category": "active",
+   "categories": [
+    "active",
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=9608",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 1631,
    "series_slug": "pensacola-bay-center-after-game-skate",
    "title": "Pensacola Bay Center Holiday Skate 6:30-7:30pm",
@@ -1831,6 +2112,132 @@
     "name": "Ticketmaster",
     "tier": "B",
     "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2282,
+   "series_slug": "cardio-dance",
+   "title": "Cardio Dance",
+   "start": "2026-12-30T08:00:00-06:00",
+   "end": "2026-12-30T09:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts",
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=10953",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2283,
+   "series_slug": "indoor-cycling",
+   "title": "Indoor Cycling",
+   "start": "2026-12-30T09:00:00-06:00",
+   "end": "2026-12-30T10:00:00-06:00",
+   "all_day": false,
+   "category": "active",
+   "categories": [
+    "active",
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=10465",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2284,
+   "series_slug": "total-body-fit",
+   "title": "Total Body Fit",
+   "start": "2026-12-30T11:00:00-06:00",
+   "end": "2026-12-30T12:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=11213",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2285,
+   "series_slug": "krav-maga-self-defense",
+   "title": "Krav Maga (Self-Defense)",
+   "start": "2026-12-30T17:00:00-06:00",
+   "end": "2026-12-30T18:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=10798",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
    },
    "image": null,
    "curation_score": 0,
@@ -1992,6 +2399,69 @@
    "independent_source_count": 1
   },
   {
+   "id": 2286,
+   "series_slug": "cardio-dance",
+   "title": "Cardio Dance",
+   "start": "2026-12-31T08:00:00-06:00",
+   "end": "2026-12-31T09:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts",
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=10861",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2287,
+   "series_slug": "p90x",
+   "title": "P90X",
+   "start": "2026-12-31T09:00:00-06:00",
+   "end": "2026-12-31T10:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=11289",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 668,
    "series_slug": "flora-bama-s-new-year-s-eve-bash",
    "title": "Flora-Bama's New Year's Eve Bash",
@@ -2017,6 +2487,101 @@
    "source": {
     "name": "Flora-Bama (annual events)",
     "tier": "A",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2288,
+   "series_slug": "total-body-fit",
+   "title": "Total Body Fit",
+   "start": "2026-12-31T11:00:00-06:00",
+   "end": "2026-12-31T12:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=11214",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2289,
+   "series_slug": "zumba",
+   "title": "Zumba",
+   "start": "2026-12-31T18:00:00-06:00",
+   "end": "2026-12-31T19:00:00-06:00",
+   "all_day": false,
+   "category": "active",
+   "categories": [
+    "active",
+    "community"
+   ],
+   "venue": {
+    "slug": "orange-beach-city-hall",
+    "name": "Orange Beach City Hall",
+    "city": "Orange Beach",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=11388",
+   "source": {
+    "name": "City of Orange Beach",
+    "tier": "A",
+    "redistributable": true
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2347,
+   "series_slug": "vegas-casino-night",
+   "title": "Vegas Casino Night",
+   "start": "2026-12-31T18:30:00-06:00",
+   "end": "2027-01-01T00:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "dauphin-island",
+    "name": "Dauphin Island",
+    "city": "Dauphin Island",
+    "regions": [
+     "mobile",
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-new-years-eve-vegas-casino-night-2026-12-31",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
     "redistributable": false
    },
    "image": null,
@@ -2119,6 +2684,68 @@
    "independent_source_count": 1
   },
   {
+   "id": 2357,
+   "series_slug": "2027-polar-bear-dip",
+   "title": "2027 Polar Bear Dip!",
+   "start": "2027-01-01T00:00:00-06:00",
+   "end": "2027-01-01T23:59:59-06:00",
+   "all_day": true,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "the-hangout",
+    "name": "The Hangout",
+    "city": "Gulf Shores",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.gulfshores.com/events-calendar/annual-events-and-festivals/2027-polar-bear-dip/",
+   "source": {
+    "name": "Gulf Shores & Orange Beach Tourism (festivals)",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2325,
+   "series_slug": "pensacola-bay-center-public-ice-skating-1-30-2-30pm",
+   "title": "Pensacola Bay Center Public Skate 1:30-2:30pm",
+   "start": "2027-01-02T13:30:00-06:00",
+   "end": "2027-01-02T16:30:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family"
+   ],
+   "venue": {
+    "slug": "pensacola-bay-center",
+    "name": "Pensacola Bay Center",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/pensacola-bay-center-public-skate-130230pm-pensacola-florida-01-02-2027/event/1B006585BE0A0F2C",
+   "info_url": "https://www.ticketmaster.com/pensacola-bay-center-public-skate-130230pm-pensacola-florida-01-02-2027/event/1B006585BE0A0F2C",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 1533,
    "series_slug": "comedy-magic-impressions-brandon-styles-variety-show",
    "title": "Comedy, Magic & Impressions! Brandon Styles VARIETY SHOW",
@@ -2143,6 +2770,37 @@
    "source": {
     "name": "Eastern Shore Chamber of Commerce",
     "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2326,
+   "series_slug": "pensacola-bay-center-public-ice-skating-1-30-2-30pm",
+   "title": "Pensacola Bay Center Public Skate 1:30-2:30pm",
+   "start": "2027-01-03T13:30:00-06:00",
+   "end": "2027-01-03T16:30:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family"
+   ],
+   "venue": {
+    "slug": "pensacola-bay-center",
+    "name": "Pensacola Bay Center",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/pensacola-bay-center-public-skate-130230pm-pensacola-florida-01-03-2027/event/1B006585BE190F4E",
+   "info_url": "https://www.ticketmaster.com/pensacola-bay-center-public-skate-130230pm-pensacola-florida-01-03-2027/event/1B006585BE190F4E",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
     "redistributable": false
    },
    "image": null,
@@ -2648,6 +3306,38 @@
    "independent_source_count": 1
   },
   {
+   "id": 2327,
+   "series_slug": "pensacola-bay-center-after-game-skate",
+   "title": "Pensacola Bay Center After Game Skate",
+   "start": "2027-01-15T21:30:00-06:00",
+   "end": "2027-01-16T00:30:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family",
+    "sports"
+   ],
+   "venue": {
+    "slug": "pensacola-bay-center",
+    "name": "Pensacola Bay Center",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/pensacola-bay-center-after-game-skate-pensacola-florida-01-15-2027/event/1B006585B4C4DEF0",
+   "info_url": "https://www.ticketmaster.com/pensacola-bay-center-after-game-skate-pensacola-florida-01-15-2027/event/1B006585B4C4DEF0",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 1540,
    "series_slug": "comedy-magic-impressions-brandon-styles-variety-show",
    "title": "Comedy, Magic & Impressions! Brandon Styles VARIETY SHOW",
@@ -2742,6 +3432,38 @@
    "independent_source_count": 1
   },
   {
+   "id": 2328,
+   "series_slug": "pensacola-bay-center-after-game-skate",
+   "title": "Pensacola Bay Center After Game Skate",
+   "start": "2027-01-16T21:30:00-06:00",
+   "end": "2027-01-17T00:30:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family",
+    "sports"
+   ],
+   "venue": {
+    "slug": "pensacola-bay-center",
+    "name": "Pensacola Bay Center",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/pensacola-bay-center-after-game-skate-pensacola-florida-01-16-2027/event/1B006585B4C8DF06",
+   "info_url": "https://www.ticketmaster.com/pensacola-bay-center-after-game-skate-pensacola-florida-01-16-2027/event/1B006585B4C8DF06",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 1203,
    "series_slug": "pensacola-ice-flyers-vs-fayetteville-marksmen",
    "title": "Pensacola Ice Flyers vs. Fayetteville Marksmen",
@@ -2764,6 +3486,38 @@
    "price": "",
    "ticket_url": "https://www.ticketmaster.com/pensacola-ice-flyers-vs-fayetteville-marksmen-pensacola-florida-01-17-2027/event/1B00650D8631646B",
    "info_url": "https://www.ticketmaster.com/pensacola-ice-flyers-vs-fayetteville-marksmen-pensacola-florida-01-17-2027/event/1B00650D8631646B",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2329,
+   "series_slug": "pensacola-bay-center-after-game-skate",
+   "title": "Pensacola Bay Center After Game Skate",
+   "start": "2027-01-17T18:30:00-06:00",
+   "end": "2027-01-17T21:30:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family",
+    "sports"
+   ],
+   "venue": {
+    "slug": "pensacola-bay-center",
+    "name": "Pensacola Bay Center",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/pensacola-bay-center-after-game-skate-pensacola-florida-01-17-2027/event/1B006585B4CDDF24",
+   "info_url": "https://www.ticketmaster.com/pensacola-bay-center-after-game-skate-pensacola-florida-01-17-2027/event/1B006585B4CDDF24",
    "source": {
     "name": "Ticketmaster",
     "tier": "B",
@@ -2868,6 +3622,37 @@
    "independent_source_count": 1
   },
   {
+   "id": 2330,
+   "series_slug": "pensacola-bay-center-public-ice-skating-1-30-2-30pm",
+   "title": "Pensacola Bay Center Public Skate 1:30-2:30pm",
+   "start": "2027-01-23T13:30:00-06:00",
+   "end": "2027-01-23T16:30:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family"
+   ],
+   "venue": {
+    "slug": "pensacola-bay-center",
+    "name": "Pensacola Bay Center",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/pensacola-bay-center-public-skate-130230pm-pensacola-florida-01-23-2027/event/1B006585BE250F96",
+   "info_url": "https://www.ticketmaster.com/pensacola-bay-center-public-skate-130230pm-pensacola-florida-01-23-2027/event/1B006585BE250F96",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 1546,
    "series_slug": "comedy-magic-impressions-brandon-styles-variety-show",
    "title": "Comedy, Magic & Impressions! Brandon Styles VARIETY SHOW",
@@ -2892,6 +3677,37 @@
    "source": {
     "name": "Eastern Shore Chamber of Commerce",
     "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2331,
+   "series_slug": "pensacola-bay-center-public-ice-skating-1-30-2-30pm",
+   "title": "Pensacola Bay Center Public Skate 1:30-2:30pm",
+   "start": "2027-01-24T13:30:00-06:00",
+   "end": "2027-01-24T16:30:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family"
+   ],
+   "venue": {
+    "slug": "pensacola-bay-center",
+    "name": "Pensacola Bay Center",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/pensacola-bay-center-public-skate-130230pm-pensacola-florida-01-24-2027/event/1B006585BE350FF8",
+   "info_url": "https://www.ticketmaster.com/pensacola-bay-center-public-skate-130230pm-pensacola-florida-01-24-2027/event/1B006585BE350FF8",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
     "redistributable": false
    },
    "image": null,
@@ -3334,6 +4150,38 @@
    "independent_source_count": 1
   },
   {
+   "id": 2332,
+   "series_slug": "pensacola-bay-center-after-game-skate",
+   "title": "Pensacola Bay Center After Game Skate",
+   "start": "2027-01-29T21:30:00-06:00",
+   "end": "2027-01-30T00:30:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family",
+    "sports"
+   ],
+   "venue": {
+    "slug": "pensacola-bay-center",
+    "name": "Pensacola Bay Center",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/pensacola-bay-center-after-game-skate-pensacola-florida-01-29-2027/event/1B006585B4D2DF2C",
+   "info_url": "https://www.ticketmaster.com/pensacola-bay-center-after-game-skate-pensacola-florida-01-29-2027/event/1B006585B4D2DF2C",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 1506,
    "series_slug": "the-big-beach-marathon",
    "title": "The Big Beach Marathon",
@@ -3428,6 +4276,38 @@
    "independent_source_count": 1
   },
   {
+   "id": 2333,
+   "series_slug": "pensacola-bay-center-after-game-skate",
+   "title": "Pensacola Bay Center After Game Skate",
+   "start": "2027-01-30T21:30:00-06:00",
+   "end": "2027-01-31T00:30:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family",
+    "sports"
+   ],
+   "venue": {
+    "slug": "pensacola-bay-center",
+    "name": "Pensacola Bay Center",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/pensacola-bay-center-after-game-skate-pensacola-florida-01-30-2027/event/1B006585B4D8DF46",
+   "info_url": "https://www.ticketmaster.com/pensacola-bay-center-after-game-skate-pensacola-florida-01-30-2027/event/1B006585B4D8DF46",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
    "id": 1411,
    "series_slug": "pensacola-ice-flyers-vs-knoxville-ice-bears",
    "title": "Pensacola Ice Flyers vs. Knoxville Ice Bears",
@@ -3450,6 +4330,38 @@
    "price": "",
    "ticket_url": "https://www.ticketmaster.com/pensacola-ice-flyers-vs-knoxville-ice-pensacola-florida-01-31-2027/event/1B00650D8640648C",
    "info_url": "https://www.ticketmaster.com/pensacola-ice-flyers-vs-knoxville-ice-pensacola-florida-01-31-2027/event/1B00650D8640648C",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2334,
+   "series_slug": "pensacola-bay-center-after-game-skate",
+   "title": "Pensacola Bay Center After Game Skate",
+   "start": "2027-01-31T18:30:00-06:00",
+   "end": "2027-01-31T21:30:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family",
+    "sports"
+   ],
+   "venue": {
+    "slug": "pensacola-bay-center",
+    "name": "Pensacola Bay Center",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/pensacola-bay-center-after-game-skate-pensacola-florida-01-31-2027/event/1B006585B4DDDF4F",
+   "info_url": "https://www.ticketmaster.com/pensacola-bay-center-after-game-skate-pensacola-florida-01-31-2027/event/1B006585B4DDDF4F",
    "source": {
     "name": "Ticketmaster",
     "tier": "B",
@@ -3512,6 +4424,38 @@
    "price": "",
    "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA8FZ",
    "info_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA8FZ",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2335,
+   "series_slug": "dj-pauly-d-trina-mike-jones-pensacola-mardi-gras-mambo",
+   "title": "DJ Pauly D, Trina & Mike Jones - Pensacola Mardi Gras Mambo",
+   "start": "2027-02-04T18:00:00-06:00",
+   "end": "2027-02-04T21:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts",
+    "music"
+   ],
+   "venue": {
+    "slug": "pensacola-bay-center",
+    "name": "Pensacola Bay Center",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/dj-pauly-d-trina-mike-jones-pensacola-florida-02-04-2027/event/1B00658BD949FAD2",
+   "info_url": "https://www.ticketmaster.com/dj-pauly-d-trina-mike-jones-pensacola-florida-02-04-2027/event/1B00658BD949FAD2",
    "source": {
     "name": "Ticketmaster",
     "tier": "B",
@@ -4461,6 +5405,195 @@
    "price": "",
    "ticket_url": "https://www.ticketmaster.com/2027-sun-belt-womens-basketball-championshipsfinal-pensacola-florida-03-08-2027/event/1B0065499839D220",
    "info_url": "https://www.ticketmaster.com/2027-sun-belt-womens-basketball-championshipsfinal-pensacola-florida-03-08-2027/event/1B0065499839D220",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2336,
+   "series_slug": "pensacola-ice-flyers-vs-evansville-thunderbolts",
+   "title": "Pensacola Ice Flyers vs. Evansville Thunderbolts",
+   "start": "2027-03-12T19:05:00-06:00",
+   "end": "2027-03-12T22:05:00-06:00",
+   "all_day": false,
+   "category": "sports",
+   "categories": [
+    "sports",
+    "active"
+   ],
+   "venue": {
+    "slug": "pensacola-bay-center",
+    "name": "Pensacola Bay Center",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/pensacola-ice-flyers-vs-evansville-thunderbolts-pensacola-florida-03-12-2027/event/1B00650D866464EC",
+   "info_url": "https://www.ticketmaster.com/pensacola-ice-flyers-vs-evansville-thunderbolts-pensacola-florida-03-12-2027/event/1B00650D866464EC",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2337,
+   "series_slug": "pensacola-opera-the-elixir-of-love-donizetti",
+   "title": "Pensacola Opera-The Elixir of Love Donizetti",
+   "start": "2027-03-12T19:30:00-06:00",
+   "end": "2027-03-12T22:30:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts"
+   ],
+   "venue": {
+    "slug": "pensacola-saenger",
+    "name": "Saenger Theatre (Pensacola)",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/pensacola-operathe-elixir-of-love-donizetti-pensacola-florida-03-12-2027/event/1B006518E0932281",
+   "info_url": "https://www.ticketmaster.com/pensacola-operathe-elixir-of-love-donizetti-pensacola-florida-03-12-2027/event/1B006518E0932281",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2358,
+   "series_slug": "foley-bbq-blues-cook-off",
+   "title": "Foley BBQ & Blues Cook-Off",
+   "start": "2027-03-13T00:00:00-06:00",
+   "end": "2027-03-13T23:59:59-06:00",
+   "all_day": true,
+   "category": "music",
+   "categories": [
+    "music",
+    "food"
+   ],
+   "venue": {
+    "slug": "heritage-park-foley",
+    "name": "Heritage Park (Foley)",
+    "city": "Foley",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.gulfshores.com/events-calendar/annual-events-and-festivals/foley-bbq-blues-cook-off/",
+   "source": {
+    "name": "Gulf Shores & Orange Beach Tourism (festivals)",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2338,
+   "series_slug": "pensacola-ice-flyers-vs-evansville-thunderbolts",
+   "title": "Pensacola Ice Flyers vs. Evansville Thunderbolts",
+   "start": "2027-03-13T19:05:00-06:00",
+   "end": "2027-03-13T22:05:00-06:00",
+   "all_day": false,
+   "category": "sports",
+   "categories": [
+    "sports",
+    "active"
+   ],
+   "venue": {
+    "slug": "pensacola-bay-center",
+    "name": "Pensacola Bay Center",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/pensacola-ice-flyers-vs-evansville-thunderbolts-pensacola-florida-03-13-2027/event/1B00650D866964F8",
+   "info_url": "https://www.ticketmaster.com/pensacola-ice-flyers-vs-evansville-thunderbolts-pensacola-florida-03-13-2027/event/1B00650D866964F8",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2339,
+   "series_slug": "pensacola-opera-the-elixir-of-love-donizetti",
+   "title": "Pensacola Opera- The Elixir of Love Donizetti",
+   "start": "2027-03-14T14:00:00-05:00",
+   "end": "2027-03-14T17:00:00-05:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts"
+   ],
+   "venue": {
+    "slug": "pensacola-saenger",
+    "name": "Saenger Theatre (Pensacola)",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/pensacola-opera-the-elixir-of-love-pensacola-florida-03-14-2027/event/1B006518E1D32580",
+   "info_url": "https://www.ticketmaster.com/pensacola-opera-the-elixir-of-love-pensacola-florida-03-14-2027/event/1B006518E1D32580",
+   "source": {
+    "name": "Ticketmaster",
+    "tier": "B",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2340,
+   "series_slug": "herb-alpert-the-tijuana-brass",
+   "title": "Herb Alpert & The Tijuana Brass",
+   "start": "2027-03-16T19:30:00-05:00",
+   "end": "2027-03-16T22:30:00-05:00",
+   "all_day": false,
+   "category": "music",
+   "categories": [
+    "music"
+   ],
+   "venue": {
+    "slug": "pensacola-saenger",
+    "name": "Saenger Theatre (Pensacola)",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/herb-alpert-the-tijuana-brass-pensacola-florida-03-16-2027/event/1B00650EDA3F9984",
+   "info_url": "https://www.ticketmaster.com/herb-alpert-the-tijuana-brass-pensacola-florida-03-16-2027/event/1B00650EDA3F9984",
    "source": {
     "name": "Ticketmaster",
     "tier": "B",
