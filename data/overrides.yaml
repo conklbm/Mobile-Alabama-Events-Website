@@ -121,6 +121,8 @@ not_cancelled:
   - 1178  # 17th Annual Charlie Brown Jazz Christmas Concert, Soul Kitchen, Dec 11: Fox10 (2026-12-08) and an independent ticket aggregator (eventticketscenter.com) both confirm 7:30pm tonight
   # 2026-12-17, issue #37:
   - 1768  # Tab Benoit w/ Duane Betts, Southern Gentlemen Tour, Saenger Theatre, Feb 11 2027: still actively on sale 8pm across Ticketmaster (venue page), Live Nation, AXS, JamBase and TicketSmarter (checked 2026-12-18)
+  # 2026-12-18, issue #38:
+  - 1285  # Adult Christmas Crafternoon, Eastern Shore Art Center, Dec 20: confirmed via Fox10 News article (2026-12-09), exact date/time/price match (checked 2026-12-18)
 
 # Publish a held item as-is (occurrence id). Use when the venue is genuinely
 # unknown but the event is real — better to add an alias in venues.yaml.
