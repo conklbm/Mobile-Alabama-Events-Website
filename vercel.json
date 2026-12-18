@@ -3281,6 +3281,31 @@
       "permanent": true
     },
     {
+      "source": "/events/the-polar-express-experience(/)?",
+      "destination": "/venues/ben-may-main-library/",
+      "permanent": true
+    },
+    {
+      "source": "/events/learning-lunch-featuring-cart-blackwell(/)?",
+      "destination": "/venues/history-museum-of-mobile/",
+      "permanent": true
+    },
+    {
+      "source": "/events/december-delights-coco-canvas(/)?",
+      "destination": "/venues/ben-may-main-library/",
+      "permanent": true
+    },
+    {
+      "source": "/events/government-plaza-celebration-4-opening-reception(/)?",
+      "destination": "/venues/mobile-museum-of-art/",
+      "permanent": true
+    },
+    {
+      "source": "/events/a-celtic-christmas(/)?",
+      "destination": "/venues/saenger-theatre/",
+      "permanent": true
+    },
+    {
       "source": "/contact(/)?",
       "destination": "/about/",
       "permanent": true

@@ -1,6 +1,6 @@
 {
  "region": "mobile",
- "generated": "2026-12-17T16:21:22Z",
+ "generated": "2026-12-18T15:15:47Z",
  "events": [
   {
    "id": 1645,
@@ -103,207 +103,6 @@
    "independent_source_count": 0
   },
   {
-   "id": 2252,
-   "series_slug": "jingle-mingle",
-   "title": "Jingle & Mingle",
-   "start": "2026-12-16T00:00:00-06:00",
-   "end": "2026-12-16T23:59:59-06:00",
-   "all_day": true,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "urban-emporium",
-    "name": "Urban Emporium",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobile.org/event/jingle-%26-mingle/24561/",
-   "source": {
-    "name": "Visit Mobile",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Urban-Emporium-Jingle_2A594792-F714-2E5B-39703F251E5A7968_2a5f874e-f3c2-e2b1-8f3533fcb4b5cd56.jpg",
-    "credit": "Visit Mobile"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1179,
-   "series_slug": "crescent-comedy-workshop-crescent-theater",
-   "title": "Crescent Comedy Workshop",
-   "start": "2026-12-16T17:30:00-06:00",
-   "end": "2026-12-16T20:30:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts",
-    "community"
-   ],
-   "venue": {
-    "slug": "crescent-theater",
-    "name": "Crescent Theater",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "$2.06",
-   "ticket_url": "https://www.ticketweb.com/event/crescent-comedy-workshop-crescent-theater-tickets/15049593",
-   "info_url": "https://www.mobilearts.org/community-calendar-2",
-   "source": {
-    "name": "Mobile Arts Council community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 2
-  },
-  {
-   "id": 568,
-   "series_slug": "wednesday-art-club-ages-5-7",
-   "title": "Wednesday Art Club (Ages 8-11)",
-   "start": "2026-12-16T18:00:00-06:00",
-   "end": "2026-12-16T19:30:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family",
-    "arts"
-   ],
-   "venue": {
-    "slug": "mobile-museum-of-art",
-    "name": "Mobile Museum of Art",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilemuseumofart.com/event/wednesday-art-club-for-ages-5-7/2026-12-16/",
-   "source": {
-    "name": "Mobile Museum of Art",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.mobilemuseumofart.com/wp-content/uploads/2026/06/kids1.jpg",
-    "credit": "Mobile Museum of Art"
-   },
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1017,
-   "series_slug": "lupercalia-art-society-lupe-chat",
-   "title": "Lupercalia Art Society: Lupe Chat",
-   "start": "2026-12-16T18:00:00-06:00",
-   "end": "2026-12-16T21:00:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts"
-   ],
-   "venue": {
-    "slug": "lupercalia-art-gallery",
-    "name": "Lupercalia Art Society Gallery & Speakeasy",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilearts.org/community-calendar-2",
-   "source": {
-    "name": "Mobile Arts Council community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 2092,
-   "series_slug": "92zew-allstar-christmas-jam",
-   "title": "92ZEW Allstar Christmas Jam",
-   "start": "2026-12-16T19:30:00-06:00",
-   "end": "2026-12-16T22:30:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family",
-    "music"
-   ],
-   "venue": {
-    "slug": "soul-kitchen",
-    "name": "Soul Kitchen Music Hall",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "https://www.ticketweb.com/event/92zew-allstar-christmas-jam-soul-kitchen-tickets/15078603",
-   "info_url": "https://www.mobilecountyal.gov/community_events/events/92zew-allstar-christmas-jam-2026-12-16",
-   "source": {
-    "name": "Mobile County community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/11/Xmas-Jam-2026-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 1,
-   "independent_source_count": 2
-  },
-  {
-   "id": 1016,
-   "series_slug": "crescent-theater-crescent-comedy-chaos",
-   "title": "Crescent Comedy Chaos",
-   "start": "2026-12-16T20:00:00-06:00",
-   "end": "2026-12-16T22:00:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts"
-   ],
-   "venue": {
-    "slug": "crescent-theater",
-    "name": "Crescent Theater",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "$8.76",
-   "ticket_url": "https://www.ticketweb.com/event/crescent-comedy-chaos-crescent-theater-tickets/15049553",
-   "info_url": "https://www.downtownmobile.org/event/crescent-comedy-chaos-4/",
-   "source": {
-    "name": "Downtown Mobile Alliance",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/11/chaos-dec16.png",
-    "credit": "Downtown Mobile Alliance"
-   },
-   "curation_score": 1,
-   "independent_source_count": 3
-  },
-  {
    "id": 971,
    "series_slug": "dinner-with-donnerson-show",
    "title": "Dinner with Donnerson Show",
@@ -332,41 +131,6 @@
     "redistributable": false
    },
    "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 569,
-   "series_slug": "family-art",
-   "title": "Family Art",
-   "start": "2026-12-17T15:00:00-06:00",
-   "end": "2026-12-17T16:30:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family",
-    "arts"
-   ],
-   "venue": {
-    "slug": "mobile-museum-of-art",
-    "name": "Mobile Museum of Art",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilemuseumofart.com/event/family-art-8-2/2026-12-17/",
-   "source": {
-    "name": "Mobile Museum of Art",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.mobilemuseumofart.com/wp-content/uploads/2026/01/family-artt.jpg",
-    "credit": "Mobile Museum of Art"
-   },
    "curation_score": 0,
    "independent_source_count": 1
   },
@@ -9282,6 +9046,41 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 1
+  },
+  {
+   "id": 1768,
+   "series_slug": "tab-benoit-with-duane-betts-the-southern-gentlemen-tour",
+   "title": "Southern Gentlemen Tour: Tab Benoit with Duane Betts and Palmetto Hotel",
+   "start": "2027-02-11T20:00:00-06:00",
+   "end": "2027-02-11T23:00:00-06:00",
+   "all_day": false,
+   "category": "music",
+   "categories": [
+    "music",
+    "arts"
+   ],
+   "venue": {
+    "slug": "saenger-theatre",
+    "name": "Saenger Theatre",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/tab-benoit-with-duane-betts-the-mobile-alabama-02-11-2027/event/1B0065548E4E8AE9",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/tab-benoit-with-duane-betts-and-palmetto-hotel-2027-02-11",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://92zew.net/wp-content/uploads/2026/10/0211-NewOrleans-TabBenoit-300x600-1.jpg",
+    "credit": "92ZEW"
+   },
+   "curation_score": 3,
+   "independent_source_count": 4
   },
   {
    "id": 1844,
