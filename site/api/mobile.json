@@ -1,6 +1,6 @@
 {
  "region": "mobile",
- "generated": "2026-12-18T18:10:25Z",
+ "generated": "2026-12-18T18:15:56Z",
  "events": [
   {
    "id": 1645,
@@ -1196,6 +1196,37 @@
    },
    "curation_score": 1,
    "independent_source_count": 1
+  },
+  {
+   "id": 1285,
+   "series_slug": "adult-christmas-crafternoon",
+   "title": "Adult Christmas Crafternoon",
+   "start": "2026-12-20T13:00:00-06:00",
+   "end": "2026-12-20T23:59:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "eastern-shore-art-center",
+    "name": "Eastern Shore Art Center",
+    "city": "Fairhope",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://esartcenter.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F63066",
+   "source": {
+    "name": "Eastern Shore Art Center",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 0,
+   "independent_source_count": 0
   },
   {
    "id": 1978,
