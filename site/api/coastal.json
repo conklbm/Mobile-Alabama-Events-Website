@@ -1,6 +1,6 @@
 {
  "region": "coastal",
- "generated": "2026-12-18T16:07:04Z",
+ "generated": "2026-12-18T18:10:26Z",
  "events": [
   {
    "id": 2056,
@@ -161,6 +161,41 @@
    "independent_source_count": 1
   },
   {
+   "id": 1668,
+   "series_slug": "crafts-with-santa",
+   "title": "Crafts With Santa",
+   "start": "2026-12-18T16:00:00-06:00",
+   "end": "2026-12-23T19:00:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family",
+    "food"
+   ],
+   "venue": {
+    "slug": "owa-parks-resort",
+    "name": "OWA Parks & Resort",
+    "city": "Foley",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://themobmom.com/event/crafts-with-santa/",
+   "source": {
+    "name": "The Mob Mom",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://i0.wp.com/themobmom.com/wp-content/uploads/2026/11/862786351_1432676635716342_3302388702335716437_n.jpg?fit=960%2C503&ssl=1",
+    "credit": "The Mob Mom"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
    "id": 2171,
    "series_slug": "christmas-movie-night-on-the-trail",
    "title": "Christmas Movie Night on the Trail",
@@ -317,6 +352,37 @@
    },
    "image": null,
    "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2342,
+   "series_slug": "holiday-breakfast-at-the-hangout",
+   "title": "Holiday Breakfast at The Hangout",
+   "start": "2026-12-19T09:30:00-06:00",
+   "end": "2026-12-19T10:30:00-06:00",
+   "all_day": false,
+   "category": "family",
+   "categories": [
+    "family"
+   ],
+   "venue": {
+    "slug": "the-hangout",
+    "name": "The Hangout",
+    "city": "Gulf Shores",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://thehangout.com/event/holiday-breakfast-3/",
+   "source": {
+    "name": "The Mob Mom",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
    "independent_source_count": 1
   },
   {
