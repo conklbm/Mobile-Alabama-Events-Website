@@ -1,6 +1,6 @@
 {
  "region": "mobile",
- "generated": "2026-12-18T18:15:56Z",
+ "generated": "2026-12-19T15:24:55Z",
  "events": [
   {
    "id": 1645,
@@ -103,38 +103,6 @@
    "independent_source_count": 0
   },
   {
-   "id": 971,
-   "series_slug": "dinner-with-donnerson-show",
-   "title": "Dinner with Donnerson Show",
-   "start": "2026-12-17T00:00:00-06:00",
-   "end": "2026-12-17T23:59:59-06:00",
-   "all_day": true,
-   "category": "food",
-   "categories": [
-    "food",
-    "music"
-   ],
-   "venue": {
-    "slug": "downtown-fairhope",
-    "name": "Downtown Fairhope",
-    "city": "Fairhope",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://business.eschamber.com/events/details/dinner-with-donnerson-show-12-17-2026-37629",
-   "source": {
-    "name": "Eastern Shore Chamber of Commerce",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
    "id": 1667,
    "series_slug": "daphnes-skating-with-santa",
    "title": "Daphne’s Skating With Santa",
@@ -170,172 +138,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 2021,
-   "series_slug": "skating-with-santa-2026",
-   "title": "Skating with Santa - 2026",
-   "start": "2026-12-17T16:00:00-06:00",
-   "end": "2026-12-17T20:00:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family"
-   ],
-   "venue": {
-    "slug": "mobile-civic-center",
-    "name": "Mobile Civic Center",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://business.eschamber.com/events/details/skating-with-santa-2026-44309",
-   "source": {
-    "name": "Eastern Shore Chamber of Commerce",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1273,
-   "series_slug": "creative-night-for-two-gateway-inspired-paint-studio",
-   "title": "Creative Night For Two: GATEWAY inspired Paint Studio",
-   "start": "2026-12-17T17:30:00-06:00",
-   "end": "2026-12-17T20:00:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts",
-    "community"
-   ],
-   "venue": {
-    "slug": "mobile-museum-of-art",
-    "name": "Mobile Museum of Art",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilemuseumofart.com/event/creative-night-for-two-gateway-inspired-paint-studio/",
-   "source": {
-    "name": "Mobile Museum of Art",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.mobilemuseumofart.com/wp-content/uploads/2026/10/paint-gate.jpg",
-    "credit": "Mobile Museum of Art"
-   },
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 371,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2026-12-17T19:00:00-06:00",
-   "end": "2026-12-17T22:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music",
-    "food"
-   ],
-   "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-3-2/2026-12-17/",
-   "source": {
-    "name": "92ZEW",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1937,
-   "series_slug": "stagner-s-showcase-feat-justin-stagner",
-   "title": "Stagner’s Showcase feat. Justin Stagner & Friends",
-   "start": "2026-12-17T19:00:00-06:00",
-   "end": "2026-12-17T21:00:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts"
-   ],
-   "venue": {
-    "slug": "crescent-theater",
-    "name": "Crescent Theater",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "$14.41-50.31",
-   "ticket_url": "https://www.ticketweb.com/event/stagners-showcase-feat-justin-stagner-crescent-theater-tickets/15060373",
-   "info_url": "https://www.downtownmobile.org/event/stagners-showcase-feat-justin-stagner-friends/",
-   "source": {
-    "name": "Downtown Mobile Alliance",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/11/stagner-dec17.png",
-    "credit": "Downtown Mobile Alliance"
-   },
-   "curation_score": 2,
-   "independent_source_count": 3
-  },
-  {
-   "id": 2140,
-   "series_slug": "christmas-concert-featuring-mobile-symphonic-pops",
-   "title": "Christmas Concert Featuring Mobile Symphonic Pops",
-   "start": "2026-12-17T19:00:00-06:00",
-   "end": "2026-12-17T21:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music"
-   ],
-   "venue": {
-    "slug": "mary-g-montgomery-high-school",
-    "name": "Mary G. Montgomery High School",
-    "city": "Semmes",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-semmes-christmas-concert-2026-12-17",
-   "source": {
-    "name": "Mobile County community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
    "id": 2356,
    "series_slug": "annual-trim-a-tree",
    "title": "Annual Trim-a-Tree",
@@ -364,37 +166,6 @@
    },
    "image": null,
    "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1018,
-   "series_slug": "mobile-botanical-gardens-sketch-club",
-   "title": "Mobile Botanical Gardens: Sketch Club",
-   "start": "2026-12-18T14:00:00-06:00",
-   "end": "2026-12-18T17:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "mobile-botanical-gardens",
-    "name": "Mobile Botanical Gardens",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilearts.org/community-calendar-2",
-   "source": {
-    "name": "Mobile Arts Council community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
    "independent_source_count": 1
   },
   {

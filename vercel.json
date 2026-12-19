@@ -3306,6 +3306,36 @@
       "permanent": true
     },
     {
+      "source": "/events/mobile-harbor-cruise-featuring-the-uss-enterprise-historic-blakeley-state-park(/)?",
+      "destination": "/venues/blakeley-state-park/",
+      "permanent": true
+    },
+    {
+      "source": "/events/2026-small-business-of-the-year-awards-luncheon(/)?",
+      "destination": "/venues/battle-house-hotel/",
+      "permanent": true
+    },
+    {
+      "source": "/events/first-us-bank-holiday-wine-and-cheese-event(/)?",
+      "destination": "/venues/first-us-bank-daphne/",
+      "permanent": true
+    },
+    {
+      "source": "/events/brian-posehn(/)?",
+      "destination": "/venues/downtown-mobile/",
+      "permanent": true
+    },
+    {
+      "source": "/events/gaither-homecoming-christmas-bill-gaither-the-gaither-vocal-band(/)?",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/events/brian-posehn-crescent-theater(/)?",
+      "destination": "/venues/crescent-theater/",
+      "permanent": true
+    },
+    {
       "source": "/contact(/)?",
       "destination": "/about/",
       "permanent": true
