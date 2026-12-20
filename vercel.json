@@ -2851,6 +2851,11 @@
       "permanent": true
     },
     {
+      "source": "/events/a-christmas-carol-multiple-performances(/)?",
+      "destination": "/venues/playhouse-in-the-park/",
+      "permanent": true
+    },
+    {
       "source": "/events/annual-christmas-sip-n-shop(/)?",
       "destination": "/venues/summers-reverie-vintage-antiques/",
       "permanent": true
@@ -3333,6 +3338,61 @@
     {
       "source": "/events/brian-posehn-crescent-theater(/)?",
       "destination": "/venues/crescent-theater/",
+      "permanent": true
+    },
+    {
+      "source": "/events/santa-meet-greet-the-frenchmen-collective-market(/)?",
+      "destination": "/venues/the-frenchmen/",
+      "permanent": true
+    },
+    {
+      "source": "/events/92zew-live-virginias-health-foods(/)?",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/events/daphnes-movie-night-in-the-park-2026(/)?",
+      "destination": "/venues/al-trione-sports-complex/",
+      "permanent": true
+    },
+    {
+      "source": "/events/bragg-mitchell-mansion-christmas-open-house(/)?",
+      "destination": "/venues/bragg-mitchell-mansion/",
+      "permanent": true
+    },
+    {
+      "source": "/events/artwalk-celebrate-christmas(/)?",
+      "destination": "/venues/downtown-mobile/",
+      "permanent": true
+    },
+    {
+      "source": "/events/second-annual-holiday-member-guest-social(/)?",
+      "destination": "/venues/mobile-museum-of-art/",
+      "permanent": true
+    },
+    {
+      "source": "/events/2026-loxley-christmas-parade(/)?",
+      "destination": "/venues/loxley-municipal-park/",
+      "permanent": true
+    },
+    {
+      "source": "/events/crystal-collab-night-at-the-kiln-studio(/)?",
+      "destination": "/venues/downtown-fairhope/",
+      "permanent": true
+    },
+    {
+      "source": "/events/december-artwalk-with-ml-bullock-laura-denton(/)?",
+      "destination": "/venues/the-haunted-book-shop/",
+      "permanent": true
+    },
+    {
+      "source": "/events/jeff-dunham-inappropriate-contact(/)?",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/events/17th-annual-charlie-brown-jazz-christmas-concert(/)?",
+      "destination": "/venues/soul-kitchen/",
       "permanent": true
     },
     {
