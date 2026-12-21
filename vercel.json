@@ -3396,6 +3396,126 @@
       "permanent": true
     },
     {
+      "source": "/events/the-annual-christmas-lighted-boat-parade(/)?",
+      "destination": "/venues/lulus-gulf-shores/",
+      "permanent": true
+    },
+    {
+      "source": "/events/christmas-at-blakeley(/)?",
+      "destination": "/venues/blakeley-state-park/",
+      "permanent": true
+    },
+    {
+      "source": "/events/guided-tour-the-site-of-old-mobile-alabama-s-first-european-settlement(/)?",
+      "destination": "/venues/blakeley-state-park/",
+      "permanent": true
+    },
+    {
+      "source": "/events/reindeer-run-5k-and-fun-run(/)?",
+      "destination": "/venues/baldwin-square/",
+      "permanent": true
+    },
+    {
+      "source": "/events/grinchmas-at-the-exploreum-exploreum-science-center(/)?",
+      "destination": "/venues/gulf-coast-exploreum/",
+      "permanent": true
+    },
+    {
+      "source": "/events/holiday-trolley-car(/)?",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/events/semmes-christmas-parade-4100-wulff-rd-east-semmes(/)?",
+      "destination": "/venues/semmes-honor-park/",
+      "permanent": true
+    },
+    {
+      "source": "/events/central-midtown-holiday-market-and-open-house(/)?",
+      "destination": "/venues/central-midtown/",
+      "permanent": true
+    },
+    {
+      "source": "/events/members-christmas-sale-at-the-kiln-studio(/)?",
+      "destination": "/venues/downtown-fairhope/",
+      "permanent": true
+    },
+    {
+      "source": "/events/jingle-bell-movie-bash-at-the-wharf(/)?",
+      "destination": "/venues/the-wharf-amphitheater/",
+      "permanent": true
+    },
+    {
+      "source": "/events/jaws-fest-presents-a-jazzy-christmas(/)?",
+      "destination": "/venues/central-midtown/",
+      "permanent": true
+    },
+    {
+      "source": "/events/christmas-at-colonial-fort-conde(/)?",
+      "destination": "/venues/fort-conde/",
+      "permanent": true
+    },
+    {
+      "source": "/events/elf-academy(/)?",
+      "destination": "/venues/owa-parks-resort/",
+      "permanent": true
+    },
+    {
+      "source": "/events/pictures-with-santa(/)?",
+      "destination": "/venues/loxley-municipal-park/",
+      "permanent": true
+    },
+    {
+      "source": "/events/pensacola-children-s-chorus-cocoa-with-santa-ticket-add-on-1-2-pm(/)?",
+      "destination": "/venues/pensacola-saenger/",
+      "permanent": true
+    },
+    {
+      "source": "/events/christmas-magic-in-semmes(/)?",
+      "destination": "/venues/semmes-municipal-park/",
+      "permanent": true
+    },
+    {
+      "source": "/events/lulu-s-lighted-boat-parade-new-route(/)?",
+      "destination": "/venues/orange-beach-city-hall/",
+      "permanent": true
+    },
+    {
+      "source": "/events/killer-beaz-operation-holly-jolly-christmas-in-fowl-river-theodore(/)?",
+      "destination": "/venues/dauphin-island/",
+      "permanent": true
+    },
+    {
+      "source": "/events/killer-beaz-operation-holly-jolly-christmas(/)?",
+      "destination": "/venues/american-legion-post-250/",
+      "permanent": true
+    },
+    {
+      "source": "/events/caleb-lee-hutchinson-long-line-of-losers-tour(/)?",
+      "destination": "/venues/the-merry-widow/",
+      "permanent": true
+    },
+    {
+      "source": "/events/an-evening-with-sugarcane-jane(/)?",
+      "destination": "/venues/the-peoples-room-of-mobile/",
+      "permanent": true
+    },
+    {
+      "source": "/events/big-deal-burlesque-w-hocky-and-criminal-class-usa(/)?",
+      "destination": "/venues/alabama-music-box/",
+      "permanent": true
+    },
+    {
+      "source": "/events/the-afterhours-open-mic(/)?",
+      "destination": "/venues/crescent-theater/",
+      "permanent": true
+    },
+    {
+      "source": "/events/breakfast-with-santa(/)?",
+      "destination": "/venues/the-admiral-hotel/",
+      "permanent": true
+    },
+    {
       "source": "/contact(/)?",
       "destination": "/about/",
       "permanent": true
