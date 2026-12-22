@@ -3396,6 +3396,16 @@
       "permanent": true
     },
     {
+      "source": "/events/pensacola-children-s-chorus-christmas-on-the-coast(/)?",
+      "destination": "/venues/pensacola-saenger/",
+      "permanent": true
+    },
+    {
+      "source": "/events/a-christmas-carol-a-live-radio-play(/)?",
+      "destination": "/venues/downtown-fairhope/",
+      "permanent": true
+    },
+    {
       "source": "/events/the-annual-christmas-lighted-boat-parade(/)?",
       "destination": "/venues/lulus-gulf-shores/",
       "permanent": true
@@ -3408,6 +3418,11 @@
     {
       "source": "/events/guided-tour-the-site-of-old-mobile-alabama-s-first-european-settlement(/)?",
       "destination": "/venues/blakeley-state-park/",
+      "permanent": true
+    },
+    {
+      "source": "/events/casc-mobile-gun-show(/)?",
+      "destination": "/venues/the-grounds/",
       "permanent": true
     },
     {
@@ -3491,6 +3506,11 @@
       "permanent": true
     },
     {
+      "source": "/events/swing-into-the-holidays-mobile-symphony-orchestra(/)?",
+      "destination": "/venues/saenger-theatre/",
+      "permanent": true
+    },
+    {
       "source": "/events/caleb-lee-hutchinson-long-line-of-losers-tour(/)?",
       "destination": "/venues/the-merry-widow/",
       "permanent": true
@@ -3511,8 +3531,48 @@
       "permanent": true
     },
     {
+      "source": "/events/christmas-theme-wine-and-resin-with-leo-phillip(/)?",
+      "destination": "/venues/the-frenchmen/",
+      "permanent": true
+    },
+    {
+      "source": "/events/paris-christmas-splendor(/)?",
+      "destination": "/venues/the-frenchmen/",
+      "permanent": true
+    },
+    {
       "source": "/events/breakfast-with-santa(/)?",
       "destination": "/venues/the-admiral-hotel/",
+      "permanent": true
+    },
+    {
+      "source": "/events/pictures-with-santa-at-moes-bbq-downtown-mobile(/)?",
+      "destination": "/venues/moes-original-bbq-mobile/",
+      "permanent": true
+    },
+    {
+      "source": "/events/historical-lecture-series-clotilda-survivors-living-legacy(/)?",
+      "destination": "/venues/cox-deasy-cottage-at-historic-oakleigh/",
+      "permanent": true
+    },
+    {
+      "source": "/events/historical-lecture-series-a-taste-of-mobile(/)?",
+      "destination": "/venues/cox-deasy-cottage-at-historic-oakleigh/",
+      "permanent": true
+    },
+    {
+      "source": "/events/conde-charlotte-museum-s-christmas-open-house(/)?",
+      "destination": "/venues/conde-charlotte-museum-house/",
+      "permanent": true
+    },
+    {
+      "source": "/events/celebration-of-hope(/)?",
+      "destination": "/venues/downtown-fairhope/",
+      "permanent": true
+    },
+    {
+      "source": "/events/white-christmas-2026(/)?",
+      "destination": "/venues/dauphin-way-united-methodist-church/",
       "permanent": true
     },
     {

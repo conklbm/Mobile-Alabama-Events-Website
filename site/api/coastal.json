@@ -1,6 +1,6 @@
 {
  "region": "coastal",
- "generated": "2026-12-21T19:43:35Z",
+ "generated": "2026-12-22T17:27:15Z",
  "events": [
   {
    "id": 2356,
@@ -66,100 +66,6 @@
     "credit": "The Mob Mom"
    },
    "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1626,
-   "series_slug": "pensacola-bay-center-after-game-skate",
-   "title": "Pensacola Bay Center Holiday Skate 6:30-7:30pm",
-   "start": "2026-12-20T18:30:00-06:00",
-   "end": "2026-12-20T21:30:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family"
-   ],
-   "venue": {
-    "slug": "pensacola-bay-center",
-    "name": "Pensacola Bay Center",
-    "city": "Pensacola",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "https://www.ticketmaster.com/pensacola-bay-center-holiday-skate-200300pm-pensacola-florida-12-20-2026/event/1B006566A8B4B4C8",
-   "info_url": "https://www.ticketmaster.com/pensacola-bay-center-holiday-skate-200300pm-pensacola-florida-12-20-2026/event/1B006566A8B4B4C8",
-   "source": {
-    "name": "Ticketmaster",
-    "tier": "B",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 2174,
-   "series_slug": "cardio-dance",
-   "title": "Cardio Dance",
-   "start": "2026-12-21T08:00:00-06:00",
-   "end": "2026-12-21T09:00:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts",
-    "community"
-   ],
-   "venue": {
-    "slug": "orange-beach-city-hall",
-    "name": "Orange Beach City Hall",
-    "city": "Orange Beach",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=10947",
-   "source": {
-    "name": "City of Orange Beach",
-    "tier": "A",
-    "redistributable": true
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 2175,
-   "series_slug": "total-body-fit",
-   "title": "Total Body Fit",
-   "start": "2026-12-21T11:00:00-06:00",
-   "end": "2026-12-21T12:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "orange-beach-city-hall",
-    "name": "Orange Beach City Hall",
-    "city": "Orange Beach",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=11206",
-   "source": {
-    "name": "City of Orange Beach",
-    "tier": "A",
-    "redistributable": true
-   },
-   "image": null,
-   "curation_score": 0,
    "independent_source_count": 1
   },
   {
