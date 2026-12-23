@@ -2776,6 +2776,11 @@
       "permanent": true
     },
     {
+      "source": "/events/letters-to-santa(/)?",
+      "destination": "/venues/eastern-shore-lanes/",
+      "permanent": true
+    },
+    {
       "source": "/events/battle-at-the-bay-florida-state-vs-university-of-west-florida(/)?",
       "destination": "/venues/pensacola-bay-center/",
       "permanent": true
