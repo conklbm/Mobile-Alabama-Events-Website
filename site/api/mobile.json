@@ -1,6 +1,6 @@
 {
  "region": "mobile",
- "generated": "2026-12-24T16:38:20Z",
+ "generated": "2026-12-24T16:43:51Z",
  "events": [
   {
    "id": 1645,
@@ -370,40 +370,6 @@
    "independent_source_count": 0
   },
   {
-   "id": 1488,
-   "series_slug": "2026-68-ventures-bowl",
-   "title": "2026 68 Ventures Bowl",
-   "start": "2026-12-26T00:00:00-06:00",
-   "end": "2026-12-26T23:59:59-06:00",
-   "all_day": true,
-   "category": "sports",
-   "categories": [
-    "sports"
-   ],
-   "venue": {
-    "slug": "hancock-whitney-stadium",
-    "name": "Hancock Whitney Stadium",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/weekend-rundown-dec-24-27/",
-   "source": {
-    "name": "92ZEW Weekend Rundown",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/mcduffie_troy_v_usa_15_2B7BDAB1-F1FC-2706-6B1ED77D74CB548E_2b91f004-daaa-1dd4-1af64148915de00b.jpg",
-    "credit": "Visit Mobile"
-   },
-   "curation_score": 3,
-   "independent_source_count": 3
-  },
-  {
    "id": 667,
    "series_slug": "make-it-to-the-line-run-walk",
    "title": "Make It To The Line Run/Walk",
@@ -496,6 +462,40 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 1
+  },
+  {
+   "id": 1488,
+   "series_slug": "2026-68-ventures-bowl",
+   "title": "68 Ventures Bowl",
+   "start": "2026-12-26T16:30:00-06:00",
+   "end": "2026-12-26T19:30:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "hancock-whitney-stadium",
+    "name": "Hancock Whitney Stadium",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://92zew.net/weekend-rundown-dec-24-27/",
+   "source": {
+    "name": "92ZEW Weekend Rundown",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/mcduffie_troy_v_usa_15_2B7BDAB1-F1FC-2706-6B1ED77D74CB548E_2b91f004-daaa-1dd4-1af64148915de00b.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 3,
+   "independent_source_count": 3
   },
   {
    "id": 2095,
@@ -5554,11 +5554,11 @@
    "series_slug": "carson-taylor-josephine-rivera-thomas-fendley",
    "title": "CARSON TAYLOR, JOSEPHINE RIVERA & THOMAS FENDLEY",
    "start": "2027-01-24T19:00:00-06:00",
-   "end": "2027-01-24T22:00:00-06:00",
+   "end": "2027-01-24T21:00:00-06:00",
    "all_day": false,
-   "category": "community",
+   "category": "nightlife",
    "categories": [
-    "community"
+    "nightlife"
    ],
    "venue": {
     "slug": "crescent-theater",
@@ -8860,11 +8860,11 @@
    "series_slug": "jay-dubz-live-album-recording",
    "title": "Jay Dubz Live Album Recording",
    "start": "2027-02-21T19:00:00-06:00",
-   "end": "2027-02-21T22:00:00-06:00",
+   "end": "2027-02-21T21:00:00-06:00",
    "all_day": false,
-   "category": "arts",
+   "category": "nightlife",
    "categories": [
-    "arts"
+    "nightlife"
    ],
    "venue": {
     "slug": "crescent-theater",
@@ -10246,7 +10246,7 @@
    "series_slug": "michael-palascak",
    "title": "Michael Palascak",
    "start": "2027-03-04T19:00:00-06:00",
-   "end": "2027-03-04T22:00:00-06:00",
+   "end": "2027-03-04T21:00:00-06:00",
    "all_day": false,
    "category": "arts",
    "categories": [
@@ -12086,41 +12086,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 2421,
-   "series_slug": "the-merry-widow",
-   "title": "The Merry Widow",
-   "start": "2027-03-19T08:00:00-05:00",
-   "end": "2027-03-19T17:00:00-05:00",
-   "all_day": false,
-   "category": "food",
-   "categories": [
-    "food",
-    "arts"
-   ],
-   "venue": {
-    "slug": "downtown-mobile",
-    "name": "Downtown Mobile",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.downtownmobile.org/event/the-merry-widow/2027-03-19/1/",
-   "source": {
-    "name": "Downtown Mobile Alliance",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/10/The-Merry-Widow-square-w-logo.png",
-    "credit": "Downtown Mobile Alliance"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
    "id": 2389,
    "series_slug": "south-alabama-softball-vs-coastal-alabama",
    "title": "South Alabama Softball vs ULM",
@@ -12180,6 +12145,41 @@
    },
    "image": null,
    "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2421,
+   "series_slug": "the-merry-widow",
+   "title": "The Merry Widow",
+   "start": "2027-03-19T19:30:00-05:00",
+   "end": "2027-03-19T21:30:00-05:00",
+   "all_day": false,
+   "category": "food",
+   "categories": [
+    "food",
+    "arts"
+   ],
+   "venue": {
+    "slug": "downtown-mobile",
+    "name": "Downtown Mobile",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.downtownmobile.org/event/the-merry-widow/2027-03-19/1/",
+   "source": {
+    "name": "Downtown Mobile Alliance",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/10/The-Merry-Widow-square-w-logo.png",
+    "credit": "Downtown Mobile Alliance"
+   },
+   "curation_score": 1,
    "independent_source_count": 1
   },
   {
@@ -12284,7 +12284,7 @@
    "series_slug": "amber-wallin-crescent-theater",
    "title": "Amber Wallin",
    "start": "2027-03-20T19:00:00-05:00",
-   "end": "2027-03-20T22:00:00-05:00",
+   "end": "2027-03-20T21:00:00-05:00",
    "all_day": false,
    "category": "family",
    "categories": [
@@ -12381,41 +12381,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 2422,
-   "series_slug": "the-merry-widow",
-   "title": "The Merry Widow",
-   "start": "2027-03-21T08:00:00-05:00",
-   "end": "2027-03-21T17:00:00-05:00",
-   "all_day": false,
-   "category": "food",
-   "categories": [
-    "food",
-    "arts"
-   ],
-   "venue": {
-    "slug": "downtown-mobile",
-    "name": "Downtown Mobile",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.downtownmobile.org/event/the-merry-widow-2/2027-03-21/1/",
-   "source": {
-    "name": "Downtown Mobile Alliance",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/10/The-Merry-Widow-square-w-logo-1.png",
-    "credit": "Downtown Mobile Alliance"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
    "id": 2391,
    "series_slug": "south-alabama-softball-vs-coastal-alabama",
    "title": "South Alabama Softball vs ULM",
@@ -12445,6 +12410,41 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 0
+  },
+  {
+   "id": 2422,
+   "series_slug": "the-merry-widow",
+   "title": "The Merry Widow",
+   "start": "2027-03-21T14:30:00-05:00",
+   "end": "2027-03-21T18:30:00-05:00",
+   "all_day": false,
+   "category": "food",
+   "categories": [
+    "food",
+    "arts"
+   ],
+   "venue": {
+    "slug": "downtown-mobile",
+    "name": "Downtown Mobile",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.downtownmobile.org/event/the-merry-widow-2/2027-03-21/1/",
+   "source": {
+    "name": "Downtown Mobile Alliance",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/10/The-Merry-Widow-square-w-logo-1.png",
+    "credit": "Downtown Mobile Alliance"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
   },
   {
    "id": 2408,
