@@ -411,11 +411,6 @@
       "permanent": true
     },
     {
-      "source": "/events/daniel-tosh-my-first-farewell-tour(/)?",
-      "destination": "/venues/pensacola-saenger/",
-      "permanent": true
-    },
-    {
       "source": "/events/olde-time-days(/)?",
       "destination": "/venues/baldwin-county-bicentennial-park/",
       "permanent": true
@@ -833,11 +828,6 @@
     {
       "source": "/events/amber-wallin(/)?",
       "destination": "/venues/downtown-mobile/",
-      "permanent": true
-    },
-    {
-      "source": "/events/amber-wallin-crescent-theater(/)?",
-      "destination": "/venues/crescent-theater/",
       "permanent": true
     },
     {
@@ -3578,6 +3568,26 @@
     {
       "source": "/events/white-christmas-2026(/)?",
       "destination": "/venues/dauphin-way-united-methodist-church/",
+      "permanent": true
+    },
+    {
+      "source": "/events/mahjong-at-the-mansion(/)?",
+      "destination": "/venues/bragg-mitchell-mansion/",
+      "permanent": true
+    },
+    {
+      "source": "/events/holiday-family-movie-night-the-grinch(/)?",
+      "destination": "/venues/grand-bay-library/",
+      "permanent": true
+    },
+    {
+      "source": "/events/the-chip-herrington-jazz6(/)?",
+      "destination": "/venues/the-peoples-room-of-mobile/",
+      "permanent": true
+    },
+    {
+      "source": "/events/2026-winter-chamber-open-house(/)?",
+      "destination": "/venues/mobile-chamber/",
       "permanent": true
     },
     {
