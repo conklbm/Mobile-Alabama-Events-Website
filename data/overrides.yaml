@@ -29,6 +29,8 @@ merge:
   - [1837, 2137]  # Central Midtown market, Dec 12: already-kept canonical id (prior merge note confirms the Dec 2025 edition ran as "Holiday Open House and Market" too) + this year's holiday-themed duplicate of the same monthly market
   - [617, 2150]   # South Alabama Women's Basketball vs App State, New Year's: USA's own branded listing + visit-mobile's generic duplicate, same game
   - [2082, 2008]  # South Alabama Women's Basketball vs Louisiana (Lafayette): USA's own "Student Appreciation/Greek Night" listing + generic "Louisiana Lafayette Ragin Cajuns" duplicate, same opponent/sport
+  # 2026-12-24, issue #39:
+  - [2380, 2353]  # City of Mobile Celebrates Black History / 2027 Black History Month Celebration, Feb 27 2027, Mobile Museum of Art: same date/venue/theme description ("evolution of Black storytelling/voices from print to digital"); kept city-of-mobile's tier-A listing over visit-mobile's tier-C aggregator duplicate
 #  - [1234, 5678]
 
 # Force an occurrence onto a series (by occurrence id -> series slug).
