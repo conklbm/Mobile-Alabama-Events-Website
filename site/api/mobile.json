@@ -1,6 +1,6 @@
 {
  "region": "mobile",
- "generated": "2026-12-24T16:43:51Z",
+ "generated": "2026-12-24T16:45:35Z",
  "events": [
   {
    "id": 1645,
@@ -9485,40 +9485,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 2353,
-   "series_slug": "2027-black-history-month-celebration",
-   "title": "2027 Black History Month Celebration",
-   "start": "2027-02-27T00:00:00-06:00",
-   "end": "2027-02-27T23:59:59-06:00",
-   "all_day": true,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "mobile-museum-of-art",
-    "name": "Mobile Museum of Art",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobile.org/event/2027-black-history-month-celebration/24596/",
-   "source": {
-    "name": "Visit Mobile",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Black-history-month_A07930E2-F38D-63F9-C90A4C80773DFAEA_a0871654-ffea-5f6d-d8dc2d988f0e6805.jpg",
-    "credit": "Visit Mobile"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
    "id": 2089,
    "series_slug": "brushworks-in-oil",
    "title": "Brushworks in Oil",
@@ -9579,6 +9545,40 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 0
+  },
+  {
+   "id": 2380,
+   "series_slug": "city-of-mobile-celebrates-black-history",
+   "title": "City of Mobile Celebrates Black History",
+   "start": "2027-02-27T11:00:00-06:00",
+   "end": "2027-02-27T14:00:00-06:00",
+   "all_day": false,
+   "category": "arts",
+   "categories": [
+    "arts"
+   ],
+   "venue": {
+    "slug": "mobile-museum-of-art",
+    "name": "Mobile Museum of Art",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.cityofmobile.gov/events/celebrating-a-century-of-black-history-cloned",
+   "source": {
+    "name": "City of Mobile",
+    "tier": "A",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Black-history-month_A07930E2-F38D-63F9-C90A4C80773DFAEA_a0871654-ffea-5f6d-d8dc2d988f0e6805.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
   },
   {
    "id": 2085,
