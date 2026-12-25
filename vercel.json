@@ -3586,8 +3586,23 @@
       "permanent": true
     },
     {
+      "source": "/events/jingle-mingle(/)?",
+      "destination": "/venues/urban-emporium/",
+      "permanent": true
+    },
+    {
       "source": "/events/2026-winter-chamber-open-house(/)?",
       "destination": "/venues/mobile-chamber/",
+      "permanent": true
+    },
+    {
+      "source": "/events/december-delights-gingerbread-tales-treats(/)?",
+      "destination": "/venues/ben-may-main-library/",
+      "permanent": true
+    },
+    {
+      "source": "/events/92zew-allstar-christmas-jam(/)?",
+      "destination": "/venues/soul-kitchen/",
       "permanent": true
     },
     {
