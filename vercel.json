@@ -3606,6 +3606,16 @@
       "permanent": true
     },
     {
+      "source": "/events/creative-night-for-two-gateway-inspired-paint-studio(/)?",
+      "destination": "/venues/mobile-museum-of-art/",
+      "permanent": true
+    },
+    {
+      "source": "/events/christmas-concert-featuring-mobile-symphonic-pops(/)?",
+      "destination": "/venues/mary-g-montgomery-high-school/",
+      "permanent": true
+    },
+    {
       "source": "/contact(/)?",
       "destination": "/about/",
       "permanent": true

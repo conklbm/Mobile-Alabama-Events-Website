@@ -1,41 +1,7 @@
 {
  "region": "mobile",
- "generated": "2026-12-25T19:24:02Z",
+ "generated": "2026-12-26T16:07:08Z",
  "events": [
-  {
-   "id": 1645,
-   "series_slug": "santa-at-eastern-shore-centre",
-   "title": "Santa at Eastern Shore Centre",
-   "start": "2026-11-20T10:00:00-06:00",
-   "end": "2026-12-24T19:00:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family"
-   ],
-   "venue": {
-    "slug": "spanish-fort-town-center",
-    "name": "Spanish Fort Town Center",
-    "city": "Spanish Fort",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "Free",
-   "ticket_url": "",
-   "info_url": "https://themobmom.com/event/santa-at-eastern-shore-centre/",
-   "source": {
-    "name": "The Mob Mom",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://i0.wp.com/themobmom.com/wp-content/uploads/2026/11/888416447_1747744214021032_6451279919303711534_n.jpg?fit=960%2C540&ssl=1",
-    "credit": "The Mob Mom"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
   {
    "id": 1482,
    "series_slug": "4th-annual-cocoa-crawl",
@@ -72,76 +38,6 @@
    "independent_source_count": 0
   },
   {
-   "id": 1484,
-   "series_slug": "christmas-eve-dinner-at-le-moynes-chophouse",
-   "title": "Christmas Eve Dinner at Le Moyne’s Chophouse",
-   "start": "2026-12-24T17:00:00-06:00",
-   "end": "2026-12-24T22:00:00-06:00",
-   "all_day": false,
-   "category": "food",
-   "categories": [
-    "food",
-    "family"
-   ],
-   "venue": {
-    "slug": "the-admiral-hotel",
-    "name": "The Admiral Hotel",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.downtownmobile.org/event/christmas-eve-dinner-at-le-moynes-chophouse/",
-   "source": {
-    "name": "Downtown Mobile Alliance",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/10/LMC-Christmas-CalendarListings-09.26.jpg",
-    "credit": "Downtown Mobile Alliance"
-   },
-   "curation_score": 2,
-   "independent_source_count": 2
-  },
-  {
-   "id": 426,
-   "series_slug": "beer-bbq-bingo",
-   "title": "Beer, BBQ & Bingo",
-   "start": "2026-12-24T19:00:00-06:00",
-   "end": "2026-12-24T22:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music",
-    "food"
-   ],
-   "venue": {
-    "slug": "moes-original-bbq-mobile",
-    "name": "Moe's Original BBQ (Downtown Mobile)",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/calendar/beer-bbq-bingo-3/2026-12-24/",
-   "source": {
-    "name": "92ZEW",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://92zew.net/wp-content/uploads/2026/04/BBB-feat-346-x-245-px.jpg",
-    "credit": "92ZEW"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
    "id": 1491,
    "series_slug": "christmas-dinner-at-le-moyne-s-chophouse",
    "title": "Christmas Dinner at Le Moyne's Chophouse",
@@ -175,37 +71,6 @@
    },
    "curation_score": 1,
    "independent_source_count": 1
-  },
-  {
-   "id": 666,
-   "series_slug": "annual-christmas-potluck",
-   "title": "Annual Christmas Potluck",
-   "start": "2026-12-25T11:00:00-06:00",
-   "end": "2026-12-25T16:00:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family"
-   ],
-   "venue": {
-    "slug": "flora-bama",
-    "name": "Flora-Bama",
-    "city": "Pensacola",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://tockify.com/fbevents/detail/100/1798218000000",
-   "source": {
-    "name": "Flora-Bama (annual events)",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 0
   },
   {
    "id": 667,
