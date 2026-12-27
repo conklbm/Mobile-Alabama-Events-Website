@@ -3606,6 +3606,16 @@
       "permanent": true
     },
     {
+      "source": "/events/daphnes-skating-with-santa(/)?",
+      "destination": "/venues/daphne-civic-center/",
+      "permanent": true
+    },
+    {
+      "source": "/events/skating-with-santa-2026(/)?",
+      "destination": "/venues/mobile-civic-center/",
+      "permanent": true
+    },
+    {
       "source": "/events/creative-night-for-two-gateway-inspired-paint-studio(/)?",
       "destination": "/venues/mobile-museum-of-art/",
       "permanent": true
@@ -3613,6 +3623,11 @@
     {
       "source": "/events/christmas-concert-featuring-mobile-symphonic-pops(/)?",
       "destination": "/venues/mary-g-montgomery-high-school/",
+      "permanent": true
+    },
+    {
+      "source": "/events/2nd-annual-jacob-hall-memorial-jam(/)?",
+      "destination": "/venues/downtown-fairhope/",
       "permanent": true
     },
     {
