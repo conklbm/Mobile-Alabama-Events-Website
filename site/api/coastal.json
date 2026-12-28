@@ -1,71 +1,7 @@
 {
  "region": "coastal",
- "generated": "2026-12-27T16:51:23Z",
+ "generated": "2026-12-28T20:41:03Z",
  "events": [
-  {
-   "id": 423,
-   "series_slug": "pensacola-ice-flyers-vs-athens-rock-lobsters",
-   "title": "Pensacola Ice Flyers vs. Athens Rock Lobsters",
-   "start": "2026-12-26T19:05:00-06:00",
-   "end": "2026-12-26T22:05:00-06:00",
-   "all_day": false,
-   "category": "sports",
-   "categories": [
-    "sports",
-    "active"
-   ],
-   "venue": {
-    "slug": "pensacola-bay-center",
-    "name": "Pensacola Bay Center",
-    "city": "Pensacola",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "https://www.ticketmaster.com/pensacola-ice-flyers-vs-athens-rock-pensacola-florida-12-26-2026/event/1B00650D858A633F",
-   "info_url": "https://www.ticketmaster.com/pensacola-ice-flyers-vs-athens-rock-pensacola-florida-12-26-2026/event/1B00650D858A633F",
-   "source": {
-    "name": "Ticketmaster",
-    "tier": "B",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1630,
-   "series_slug": "pensacola-bay-center-after-game-skate",
-   "title": "Pensacola Bay Center After Game Skate",
-   "start": "2026-12-26T21:30:00-06:00",
-   "end": "2026-12-27T00:30:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family",
-    "sports"
-   ],
-   "venue": {
-    "slug": "pensacola-bay-center",
-    "name": "Pensacola Bay Center",
-    "city": "Pensacola",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "https://www.ticketmaster.com/pensacola-bay-center-after-game-skate-pensacola-florida-12-26-2026/event/1B006566971790EC",
-   "info_url": "https://www.ticketmaster.com/pensacola-bay-center-after-game-skate-pensacola-florida-12-26-2026/event/1B006566971790EC",
-   "source": {
-    "name": "Ticketmaster",
-    "tier": "B",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
   {
    "id": 424,
    "series_slug": "pensacola-ice-flyers-vs-athens-rock-lobsters",

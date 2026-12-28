@@ -3631,6 +3631,66 @@
       "permanent": true
     },
     {
+      "source": "/events/darren-knight-aka-southern-mama(/)?",
+      "destination": "/venues/crescent-theater/",
+      "permanent": true
+    },
+    {
+      "source": "/events/disney-karaoke-night(/)?",
+      "destination": "/venues/demaiz-taco-cantina/",
+      "permanent": true
+    },
+    {
+      "source": "/events/christmas-magic-floral-arrangement-workshop(/)?",
+      "destination": "/venues/the-frenchmen/",
+      "permanent": true
+    },
+    {
+      "source": "/events/capture-the-holiday-magic-pictures-with-santa(/)?",
+      "destination": "/venues/the-frenchmen/",
+      "permanent": true
+    },
+    {
+      "source": "/events/25th-annual-santa-run(/)?",
+      "destination": "/venues/carpe-diem-coffee-tea-co/",
+      "permanent": true
+    },
+    {
+      "source": "/events/winter-workshop(/)?",
+      "destination": "/venues/monte-l-moorer-spring-hill-branch-library/",
+      "permanent": true
+    },
+    {
+      "source": "/events/christmas-party-celebrating-jimmy-buffett-s-birthday(/)?",
+      "destination": "/venues/national-maritime-museum/",
+      "permanent": true
+    },
+    {
+      "source": "/events/wire-wrapped-pendant(/)?",
+      "destination": "/venues/love-and-adventure-studios/",
+      "permanent": true
+    },
+    {
+      "source": "/events/capture-the-holiday-magic-pictures-with-santa-love-and-adventure-studios(/)?",
+      "destination": "/venues/love-and-adventure-studios/",
+      "permanent": true
+    },
+    {
+      "source": "/events/the-north-pole-social-a-christmas-bar-crawl(/)?",
+      "destination": "/venues/the-outsider/",
+      "permanent": true
+    },
+    {
+      "source": "/events/mustache-the-band(/)?",
+      "destination": "/venues/soul-kitchen/",
+      "permanent": true
+    },
+    {
+      "source": "/events/nutcracker-holiday-brunch(/)?",
+      "destination": "/venues/battle-house-hotel/",
+      "permanent": true
+    },
+    {
       "source": "/contact(/)?",
       "destination": "/about/",
       "permanent": true
