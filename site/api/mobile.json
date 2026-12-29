@@ -1,6 +1,6 @@
 {
  "region": "mobile",
- "generated": "2026-12-28T20:41:03Z",
+ "generated": "2026-12-29T17:48:01Z",
  "events": [
   {
    "id": 1482,
@@ -36,40 +36,6 @@
    },
    "curation_score": 0,
    "independent_source_count": 0
-  },
-  {
-   "id": 2202,
-   "series_slug": "gulf-coast-comedy-showcase",
-   "title": "Gulf Coast Comedy Showcase",
-   "start": "2026-12-27T18:00:00-06:00",
-   "end": "2026-12-27T20:00:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts"
-   ],
-   "venue": {
-    "slug": "crescent-theater",
-    "name": "Crescent Theater",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "$14.41-39.01",
-   "ticket_url": "https://www.ticketweb.com/event/gulf-coast-comedy-showcase-crescent-theater-tickets/15093993",
-   "info_url": "https://www.downtownmobile.org/event/gulf-coast-comedy-showcase-3/",
-   "source": {
-    "name": "Downtown Mobile Alliance",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/12/gulf-coast-showcase-dec27-lineup.jpg",
-    "credit": "Downtown Mobile Alliance"
-   },
-   "curation_score": 2,
-   "independent_source_count": 3
   },
   {
    "id": 1163,

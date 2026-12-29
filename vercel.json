@@ -3641,6 +3641,16 @@
       "permanent": true
     },
     {
+      "source": "/events/mobile-ballet-presents-the-nutcracker(/)?",
+      "destination": "/venues/saenger-theatre/",
+      "permanent": true
+    },
+    {
+      "source": "/events/the-nutcracker-three-performances(/)?",
+      "destination": "/venues/saenger-theatre/",
+      "permanent": true
+    },
+    {
       "source": "/events/christmas-magic-floral-arrangement-workshop(/)?",
       "destination": "/venues/the-frenchmen/",
       "permanent": true
@@ -3688,6 +3698,16 @@
     {
       "source": "/events/nutcracker-holiday-brunch(/)?",
       "destination": "/venues/battle-house-hotel/",
+      "permanent": true
+    },
+    {
+      "source": "/events/adult-christmas-crafternoon(/)?",
+      "destination": "/venues/eastern-shore-art-center/",
+      "permanent": true
+    },
+    {
+      "source": "/events/christmas-and-all-that-jazz(/)?",
+      "destination": "/venues/escatawpa-hollow-park-campground/",
       "permanent": true
     },
     {
