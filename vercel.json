@@ -3711,6 +3711,16 @@
       "permanent": true
     },
     {
+      "source": "/events/heathen-soltice(/)?",
+      "destination": "/venues/crescent-theater/",
+      "permanent": true
+    },
+    {
+      "source": "/events/roman-gabriel-todd-plus-cult-of-artemis-marla-the-singers-and-tony(/)?",
+      "destination": "/venues/crescent-theater/",
+      "permanent": true
+    },
+    {
       "source": "/contact(/)?",
       "destination": "/about/",
       "permanent": true
