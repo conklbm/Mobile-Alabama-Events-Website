@@ -1,6 +1,6 @@
 {
  "region": "mobile",
- "generated": "2026-12-31T17:19:32Z",
+ "generated": "2026-12-31T17:26:05Z",
  "events": [
   {
    "id": 1482,
@@ -523,6 +523,37 @@
    "independent_source_count": 1
   },
   {
+   "id": 2498,
+   "series_slug": "firehouse-s-2027-new-year-s-celebration",
+   "title": "Firehouse's 2027 New Year's Celebration",
+   "start": "2026-12-31T18:30:00-06:00",
+   "end": "2026-12-31T21:30:00-06:00",
+   "all_day": false,
+   "category": "food",
+   "categories": [
+    "food"
+   ],
+   "venue": {
+    "slug": "firehouse-wine-bar",
+    "name": "Firehouse Wine Bar & Shop",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-firehouse-2026-12-14",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
    "id": 1941,
    "series_slug": "new-year-s-eve-comedy-shorts-4-short-shows-one-low-price",
    "title": "New Year’s Eve Comedy Shorts: 3 Short Shows, One Low Price",
@@ -932,38 +963,6 @@
    "price": "",
    "ticket_url": "",
    "info_url": "https://esartcenter.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F60744",
-   "source": {
-    "name": "Eastern Shore Art Center",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 0
-  },
-  {
-   "id": 648,
-   "series_slug": "digital-illustration-adult",
-   "title": "Digital Illustration (TEENS)",
-   "start": "2027-01-04T15:30:00-06:00",
-   "end": "2027-02-22T17:00:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family",
-    "arts"
-   ],
-   "venue": {
-    "slug": "eastern-shore-art-center",
-    "name": "Eastern Shore Art Center",
-    "city": "Fairhope",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://esartcenter.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F53410",
    "source": {
     "name": "Eastern Shore Art Center",
     "tier": "A",
@@ -3145,41 +3144,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 1183,
-   "series_slug": "the-sixties-show",
-   "title": "'The Sixties Show'",
-   "start": "2027-01-13T19:30:00-06:00",
-   "end": "2027-01-13T21:30:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music",
-    "arts"
-   ],
-   "venue": {
-    "slug": "saenger-theatre",
-    "name": "Saenger Theatre",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "https://www.ticketmaster.com/the-sixties-show-mobile-alabama-01-13-2027/event/1B006531B92CEE1E",
-   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-the-sixties-show-2027-01-13",
-   "source": {
-    "name": "Mobile County community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/TS_Rock_Pop_7898D1B6-9036-CA0C-A2FEFD5FADC9EC55_789ea05d-e259-04b9-7dc28064067e1ba9.jpg",
-    "credit": "Visit Mobile"
-   },
-   "curation_score": 2,
-   "independent_source_count": 3
-  },
-  {
    "id": 1195,
    "series_slug": "the-wiz",
    "title": "The Wiz",
@@ -4528,9 +4492,12 @@
     "tier": "A",
     "redistributable": false
    },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 0
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Mitchell-Ctr-empty_9EFC2533-B9C8-169A-AFF1D80ACC423393_9f063471-d19f-d1e2-915f68caed7d8c5c.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
   },
   {
    "id": 2062,
@@ -4802,40 +4769,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 1747,
-   "series_slug": "creative-night-for-two-abstract-creations",
-   "title": "Creative Night for Two: Abstract Expressionism",
-   "start": "2027-01-21T17:30:00-06:00",
-   "end": "2027-01-21T20:00:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts"
-   ],
-   "venue": {
-    "slug": "mobile-museum-of-art",
-    "name": "Mobile Museum of Art",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilemuseumofart.com/event/creative-night-for-two-abstract-creations/",
-   "source": {
-    "name": "Mobile Museum of Art",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.mobilemuseumofart.com/wp-content/uploads/2025/02/Fabric-Abstract-Collage-MT.jpg",
-    "credit": "Mobile Museum of Art"
-   },
-   "curation_score": 1,
-   "independent_source_count": 2
-  },
-  {
    "id": 2148,
    "series_slug": "an-evening-with-landon-bryant",
    "title": "An Evening with Landon Bryant",
@@ -4935,41 +4868,6 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 0
-  },
-  {
-   "id": 1296,
-   "series_slug": "liverpool-legends",
-   "title": "Liverpool Legends: The Complete Beatles Experience",
-   "start": "2027-01-21T19:00:00-06:00",
-   "end": "2027-01-21T21:00:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "categories": [
-    "music",
-    "community"
-   ],
-   "venue": {
-    "slug": "saenger-theatre",
-    "name": "Saenger Theatre",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "https://www.ticketmaster.com/liverpool-legends-mobile-alabama-01-21-2027/event/1B006545CB1E4348",
-   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-liverpool-legends-the-complete-beatles-experience-2027-01-21",
-   "source": {
-    "name": "Mobile County community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Regions-Liverpool_8DEE4CFC-99E8-0134-284C66E0E430D052_8deeeacd-035b-341e-b69f8cfed0c9ea4e.jpg",
-    "credit": "Visit Mobile"
-   },
-   "curation_score": 3,
-   "independent_source_count": 4
   },
   {
    "id": 2395,
@@ -6182,40 +6080,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 1834,
-   "series_slug": "panini-senior-bowl-ticket-launch-rip-event",
-   "title": "2027 Senior Bowl",
-   "start": "2027-01-30T00:00:00-06:00",
-   "end": "2027-01-30T23:59:59-06:00",
-   "all_day": true,
-   "category": "sports",
-   "categories": [
-    "sports"
-   ],
-   "venue": {
-    "slug": "hancock-whitney-stadium",
-    "name": "Hancock Whitney Stadium",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilecountyal.gov/community_events/events/the-panini-senior-bowl-2027-01-30",
-   "source": {
-    "name": "Mobile County community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/_DSF1362-medium_F139AB98-C464-72C8-F6BC9C45FD8FC809_f148e784-a85e-7e4b-ca4a100cfe0c3c6b.jpg",
-    "credit": "Visit Mobile"
-   },
-   "curation_score": 2,
-   "independent_source_count": 2
-  },
-  {
    "id": 2500,
    "series_slug": "battlefield-blitz-5k-fun-run",
    "title": "Battlefield Blitz 5K & Fun Run",
@@ -6314,6 +6178,40 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 0
+  },
+  {
+   "id": 1834,
+   "series_slug": "panini-senior-bowl-ticket-launch-rip-event",
+   "title": "The Panini Senior Bowl",
+   "start": "2027-01-30T09:30:00-06:00",
+   "end": "2027-01-30T12:30:00-06:00",
+   "all_day": false,
+   "category": "sports",
+   "categories": [
+    "sports"
+   ],
+   "venue": {
+    "slug": "hancock-whitney-stadium",
+    "name": "Hancock Whitney Stadium",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/the-panini-senior-bowl-2027-01-30",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/_DSF1362-medium_F139AB98-C464-72C8-F6BC9C45FD8FC809_f148e784-a85e-7e4b-ca4a100cfe0c3c6b.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 2,
+   "independent_source_count": 2
   },
   {
    "id": 1399,
@@ -7297,9 +7195,9 @@
    "start": "2027-02-06T20:30:00-06:00",
    "end": "2027-02-06T23:30:00-06:00",
    "all_day": false,
-   "category": "community",
+   "category": "music",
    "categories": [
-    "community"
+    "music"
    ],
    "venue": {
     "slug": "soul-kitchen",
@@ -7821,18 +7719,18 @@
    },
    "price": "",
    "ticket_url": "https://www.ticketmaster.com/8-ball-mjg-bun-b-ft-mobile-alabama-02-12-2027/event/1B006528DB91EDB7",
-   "info_url": "https://www.ticketmaster.com/8-ball-mjg-bun-b-ft-mobile-alabama-02-12-2027/event/1B006528DB91EDB7",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/8ball-mjg-and-bun-b-2027-02-12",
    "source": {
-    "name": "Ticketmaster",
-    "tier": "B",
+    "name": "Mobile County community calendar",
+    "tier": "C",
     "redistributable": false
    },
    "image": {
     "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Bun_B_t_3C4D50DB-9F6A-6685-EA61E1F729064065_3c5184ec-959e-9fa4-14cbff2b85a8c68a.jpg",
     "credit": "Visit Mobile"
    },
-   "curation_score": 1,
-   "independent_source_count": 2
+   "curation_score": 2,
+   "independent_source_count": 3
   },
   {
    "id": 1855,
@@ -7985,9 +7883,12 @@
     "tier": "A",
     "redistributable": false
    },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 0
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Mitchell-Ctr-empty_9F1A1032-9520-4F55-57CC8B287607920B_9f1b2ed8-044d-164b-64cdd058e0be6245.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 1,
+   "independent_source_count": 1
   },
   {
    "id": 1754,
@@ -9701,10 +9602,10 @@
    "start": "2027-02-25T19:00:00-06:00",
    "end": "2027-02-25T22:00:00-06:00",
    "all_day": false,
-   "category": "arts",
+   "category": "community",
    "categories": [
-    "arts",
-    "family"
+    "community",
+    "arts"
    ],
    "venue": {
     "slug": "saenger-theatre",
@@ -11259,13 +11160,13 @@
   {
    "id": 2219,
    "series_slug": "rumours-atl-a-fleetwood-mac-tribute",
-   "title": "Rumours ATL: A Fleetwood Mac Tribute",
+   "title": "Rumours Atl: A Fleetwood Mac Tribute",
    "start": "2027-03-06T19:30:00-06:00",
    "end": "2027-03-06T22:30:00-06:00",
    "all_day": false,
-   "category": "family",
+   "category": "music",
    "categories": [
-    "family"
+    "music"
    ],
    "venue": {
     "slug": "saenger-theatre",
@@ -11976,40 +11877,6 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 1
-  },
-  {
-   "id": 2349,
-   "series_slug": "little-feat",
-   "title": "'The Little Mermaid'",
-   "start": "2027-03-13T00:00:00-06:00",
-   "end": "2027-03-14T23:59:59-05:00",
-   "all_day": true,
-   "category": "arts",
-   "categories": [
-    "arts"
-   ],
-   "venue": {
-    "slug": "saenger-theatre",
-    "name": "Saenger Theatre",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-mobile-ballets-the-little-mermaid-2027-03-13",
-   "source": {
-    "name": "Mobile County community calendar",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Mobile-Ballet-Little-Mermaid_1C549679-932E-A629-73377F0DECD6025B_1ca880a2-abd1-e471-94e1337f8f3d58a3.jpg",
-    "credit": "Visit Mobile"
-   },
-   "curation_score": 2,
-   "independent_source_count": 2
   },
   {
    "id": 2358,
@@ -13189,14 +13056,13 @@
   {
    "id": 2402,
    "series_slug": "world-ballet-company-the-sleeping-beauty",
-   "title": "World Ballet Company: The Sleeping Beauty",
+   "title": "'The Sleeping Beauty'",
    "start": "2027-03-20T19:00:00-05:00",
-   "end": "2027-03-20T22:00:00-05:00",
+   "end": "2027-03-20T21:30:00-05:00",
    "all_day": false,
    "category": "arts",
    "categories": [
-    "arts",
-    "family"
+    "arts"
    ],
    "venue": {
     "slug": "saenger-theatre",
@@ -13752,13 +13618,13 @@
   {
    "id": 2475,
    "series_slug": "the-red-clay-strays",
-   "title": "The Red Clay Strays",
+   "title": "The Red Clay Strays (3 Performances)",
    "start": "2027-03-25T19:00:00-05:00",
-   "end": "2027-03-25T22:00:00-05:00",
+   "end": "2027-03-27T21:00:00-05:00",
    "all_day": false,
-   "category": "community",
+   "category": "arts",
    "categories": [
-    "community"
+    "arts"
    ],
    "venue": {
     "slug": "mobile-civic-center",
