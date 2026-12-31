@@ -31,6 +31,10 @@ merge:
   - [2082, 2008]  # South Alabama Women's Basketball vs Louisiana (Lafayette): USA's own "Student Appreciation/Greek Night" listing + generic "Louisiana Lafayette Ragin Cajuns" duplicate, same opponent/sport
   # 2026-12-24, issue #39:
   - [2380, 2353]  # City of Mobile Celebrates Black History / 2027 Black History Month Celebration, Feb 27 2027, Mobile Museum of Art: same date/venue/theme description ("evolution of Black storytelling/voices from print to digital"); kept city-of-mobile's tier-A listing over visit-mobile's tier-C aggregator duplicate
+  # 2026-12-31, issue #42:
+  - [1282, 2506]  # South Alabama Women's Basketball vs Southern Miss, USA Mitchell Center: USA's own "Kids' Game" themed listing + visit-mobile's generic duplicate, same game
+  - [1757, 2507]  # South Alabama Women's Basketball vs Troy, USA Mitchell Center: USA's own "Beat Troy/Play4Kay" themed listing + visit-mobile's generic duplicate, same game
+  - [1769, 2490]  # 8 Ball & MJG, Bun B, Saenger Theatre, Feb 12 2027: existing fuller-lineup listing (feat. The Renaissance Orchestra) + mobile-county's shorter-title duplicate, same show/date/venue
 #  - [1234, 5678]
 
 # Force an occurrence onto a series (by occurrence id -> series slug).

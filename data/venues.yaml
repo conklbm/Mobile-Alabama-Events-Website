@@ -3190,3 +3190,27 @@
   state: AL
   regions: [mobile]
   notes: "State Forever Wild multi-use trail network off US-43 N via Station Ave, north Mobile County; no civic street address (trailhead lot per alabamaforeverwild.com at N 30.810888 W -88.062085)."
+
+# --- resolved from issue #42 (2026-12-31), verified by web research ---
+
+- slug: regions-arena
+  name: Regions Arena
+  aliases: ["Regions Arena"]
+  domains: []
+  address: "401 Civic Center Dr"
+  city: Mobile
+  state: AL
+  zip: "36602"
+  regions: [mobile]
+  notes: "New 10,000-seat city-owned arena (Oak View Group-operated) built on the former Mobile Civic Center site, which it replaces; opens March 2027 with three homecoming shows by the Red Clay Strays."
+
+- slug: firehouse-wine-bar
+  name: Firehouse Wine Bar & Shop
+  aliases: ["Firehouse Wine Bar & Shop"]
+  domains: []
+  address: "216 St Francis St"
+  city: Mobile
+  state: AL
+  zip: "36602"
+  regions: [mobile]
+  notes: "Wine bar and shop in the historic Mobile Hook & Ladder Company No. 1 firehouse downtown; closed in 2022 and has since reopened under new ownership."
