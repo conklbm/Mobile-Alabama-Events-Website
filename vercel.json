@@ -1516,11 +1516,6 @@
       "permanent": true
     },
     {
-      "source": "/events/the-original-german-sausage-festival(/)?",
-      "destination": "/venues/elberta-town-park/",
-      "permanent": true
-    },
-    {
       "source": "/events/stapleton-bluegrass-festival(/)?",
       "destination": "/venues/stapleton-school/",
       "permanent": true
@@ -2198,11 +2193,6 @@
     {
       "source": "/events/arti-gras-mobile-2026(/)?",
       "destination": "/venues/flambeaux-hall/",
-      "permanent": true
-    },
-    {
-      "source": "/events/member-preview(/)?",
-      "destination": "/venues/gulf-coast-exploreum/",
       "permanent": true
     },
     {
