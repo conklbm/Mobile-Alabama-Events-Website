@@ -1,6 +1,6 @@
 {
  "region": "mobile",
- "generated": "2027-01-01T20:51:58Z",
+ "generated": "2027-01-01T20:57:32Z",
  "events": [
   {
    "id": 1482,
@@ -552,37 +552,6 @@
    "independent_source_count": 2
   },
   {
-   "id": 884,
-   "series_slug": "flora-bama-polar-bear-dip",
-   "title": "Flora-Bama Polar Bear Dip",
-   "start": "2027-01-01T00:00:00-06:00",
-   "end": "2027-01-01T23:59:59-06:00",
-   "all_day": true,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "flora-bama",
-    "name": "Flora-Bama",
-    "city": "Pensacola",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/weekend-rundown-dec-31st-jan-3rd/",
-   "source": {
-    "name": "92ZEW Weekend Rundown",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 2,
-   "independent_source_count": 2
-  },
-  {
    "id": 2357,
    "series_slug": "2027-polar-bear-dip",
    "title": "2027 Polar Bear Dip!",
@@ -646,6 +615,37 @@
    },
    "curation_score": 0,
    "independent_source_count": 1
+  },
+  {
+   "id": 884,
+   "series_slug": "flora-bama-polar-bear-dip",
+   "title": "Polar Bear Dip at Flora-Bama",
+   "start": "2027-01-01T12:00:00-06:00",
+   "end": "2027-01-01T15:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "flora-bama",
+    "name": "Flora-Bama",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://92zew.net/weekend-rundown-dec-31st-jan-3rd/",
+   "source": {
+    "name": "92ZEW Weekend Rundown",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 2,
+   "independent_source_count": 2
   },
   {
    "id": 2203,
@@ -712,6 +712,37 @@
     "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Mitchell-Ctr-empty_CCE05263-C9AA-8802-9363A72EDAEB76CE_ccecf511-9a53-2085-7d16fbc75a3c4116.jpg",
     "credit": "Visit Mobile"
    },
+   "curation_score": 1,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2511,
+   "series_slug": "pensacola-mardi-gras-kick-off",
+   "title": "Pensacola Mardi Gras Kick-Off",
+   "start": "2027-01-02T17:00:00-06:00",
+   "end": "2027-01-02T20:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "seville-quarter",
+    "name": "Seville Quarter",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://92zew.net/weekend-rundown-dec-31st-jan-3rd/",
+   "source": {
+    "name": "92ZEW Weekend Rundown",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
    "curation_score": 1,
    "independent_source_count": 1
   },
@@ -783,13 +814,13 @@
   {
    "id": 2235,
    "series_slug": "moneybag-yo-with-nocap",
-   "title": "Moneybag Yo with Nocap",
+   "title": "Moneybagg Yo with Nocap",
    "start": "2027-01-02T20:00:00-06:00",
    "end": "2027-01-02T23:00:00-06:00",
    "all_day": false,
-   "category": "arts",
+   "category": "community",
    "categories": [
-    "arts"
+    "community"
    ],
    "venue": {
     "slug": "saenger-theatre",
@@ -3119,6 +3150,41 @@
    "independent_source_count": 1
   },
   {
+   "id": 1183,
+   "series_slug": "the-sixties-show",
+   "title": "'The Sixties Show'",
+   "start": "2027-01-13T19:30:00-06:00",
+   "end": "2027-01-13T21:30:00-06:00",
+   "all_day": false,
+   "category": "music",
+   "categories": [
+    "music",
+    "arts"
+   ],
+   "venue": {
+    "slug": "saenger-theatre",
+    "name": "Saenger Theatre",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/the-sixties-show-mobile-alabama-01-13-2027/event/1B006531B92CEE1E",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-the-sixties-show-2027-01-13",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/TS_Rock_Pop_7898D1B6-9036-CA0C-A2FEFD5FADC9EC55_789ea05d-e259-04b9-7dc28064067e1ba9.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 2,
+   "independent_source_count": 3
+  },
+  {
    "id": 1195,
    "series_slug": "the-wiz",
    "title": "The Wiz",
@@ -4913,6 +4979,41 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 0
+  },
+  {
+   "id": 1296,
+   "series_slug": "liverpool-legends",
+   "title": "Liverpool Legends: The Complete Beatles Experience",
+   "start": "2027-01-21T19:00:00-06:00",
+   "end": "2027-01-21T21:00:00-06:00",
+   "all_day": false,
+   "category": "music",
+   "categories": [
+    "music",
+    "community"
+   ],
+   "venue": {
+    "slug": "saenger-theatre",
+    "name": "Saenger Theatre",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "https://www.ticketmaster.com/liverpool-legends-mobile-alabama-01-21-2027/event/1B006545CB1E4348",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-liverpool-legends-the-complete-beatles-experience-2027-01-21",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Regions-Liverpool_8DEE4CFC-99E8-0134-284C66E0E430D052_8deeeacd-035b-341e-b69f8cfed0c9ea4e.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 3,
+   "independent_source_count": 4
   },
   {
    "id": 1304,

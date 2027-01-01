@@ -1,6 +1,6 @@
 {
  "region": "coastal",
- "generated": "2027-01-01T20:51:58Z",
+ "generated": "2027-01-01T20:57:32Z",
  "events": [
   {
    "id": 883,
@@ -256,37 +256,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 884,
-   "series_slug": "flora-bama-polar-bear-dip",
-   "title": "Flora-Bama Polar Bear Dip",
-   "start": "2027-01-01T00:00:00-06:00",
-   "end": "2027-01-01T23:59:59-06:00",
-   "all_day": true,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "flora-bama",
-    "name": "Flora-Bama",
-    "city": "Pensacola",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://92zew.net/weekend-rundown-dec-31st-jan-3rd/",
-   "source": {
-    "name": "92ZEW Weekend Rundown",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 2,
-   "independent_source_count": 2
-  },
-  {
    "id": 2357,
    "series_slug": "2027-polar-bear-dip",
    "title": "2027 Polar Bear Dip!",
@@ -413,6 +382,37 @@
    "independent_source_count": 1
   },
   {
+   "id": 884,
+   "series_slug": "flora-bama-polar-bear-dip",
+   "title": "Polar Bear Dip at Flora-Bama",
+   "start": "2027-01-01T12:00:00-06:00",
+   "end": "2027-01-01T15:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "flora-bama",
+    "name": "Flora-Bama",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://92zew.net/weekend-rundown-dec-31st-jan-3rd/",
+   "source": {
+    "name": "92ZEW Weekend Rundown",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 2,
+   "independent_source_count": 2
+  },
+  {
    "id": 2363,
    "series_slug": "zumba",
    "title": "Zumba",
@@ -505,6 +505,37 @@
    },
    "image": null,
    "curation_score": 0,
+   "independent_source_count": 1
+  },
+  {
+   "id": 2511,
+   "series_slug": "pensacola-mardi-gras-kick-off",
+   "title": "Pensacola Mardi Gras Kick-Off",
+   "start": "2027-01-02T17:00:00-06:00",
+   "end": "2027-01-02T20:00:00-06:00",
+   "all_day": false,
+   "category": "community",
+   "categories": [
+    "community"
+   ],
+   "venue": {
+    "slug": "seville-quarter",
+    "name": "Seville Quarter",
+    "city": "Pensacola",
+    "regions": [
+     "coastal"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://92zew.net/weekend-rundown-dec-31st-jan-3rd/",
+   "source": {
+    "name": "92ZEW Weekend Rundown",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": null,
+   "curation_score": 1,
    "independent_source_count": 1
   },
   {
