@@ -3616,6 +3616,11 @@
       "permanent": true
     },
     {
+      "source": "/events/annual-trim-a-tree(/)?",
+      "destination": "/venues/foley-art-center/",
+      "permanent": true
+    },
+    {
       "source": "/events/2nd-annual-jacob-hall-memorial-jam(/)?",
       "destination": "/venues/downtown-fairhope/",
       "permanent": true
@@ -3701,6 +3706,11 @@
       "permanent": true
     },
     {
+      "source": "/events/pancake-decorating-at-ruby-slipper(/)?",
+      "destination": "/venues/ruby-slipper-cafe-mobile/",
+      "permanent": true
+    },
+    {
       "source": "/events/heathen-soltice(/)?",
       "destination": "/venues/crescent-theater/",
       "permanent": true
@@ -3708,6 +3718,11 @@
     {
       "source": "/events/roman-gabriel-todd-plus-cult-of-artemis-marla-the-singers-and-tony(/)?",
       "destination": "/venues/crescent-theater/",
+      "permanent": true
+    },
+    {
+      "source": "/events/jim-brickman-a-christmas-celebration(/)?",
+      "destination": "/venues/pensacola-saenger/",
       "permanent": true
     },
     {

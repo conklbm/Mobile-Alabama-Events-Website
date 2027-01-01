@@ -1,100 +1,7 @@
 {
  "region": "coastal",
- "generated": "2026-12-31T17:45:55Z",
+ "generated": "2027-01-01T15:11:07Z",
  "events": [
-  {
-   "id": 2285,
-   "series_slug": "krav-maga-self-defense",
-   "title": "Krav Maga (Self-Defense)",
-   "start": "2026-12-30T17:00:00-06:00",
-   "end": "2026-12-30T18:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "orange-beach-city-hall",
-    "name": "Orange Beach City Hall",
-    "city": "Orange Beach",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=10798",
-   "source": {
-    "name": "City of Orange Beach",
-    "tier": "A",
-    "redistributable": true
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1632,
-   "series_slug": "pensacola-bay-center-after-game-skate",
-   "title": "Pensacola Bay Center Holiday Skate 6:30-7:30pm",
-   "start": "2026-12-30T18:30:00-06:00",
-   "end": "2026-12-30T21:30:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family"
-   ],
-   "venue": {
-    "slug": "pensacola-bay-center",
-    "name": "Pensacola Bay Center",
-    "city": "Pensacola",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "https://www.ticketmaster.com/pensacola-bay-center-holiday-skate-200300pm-pensacola-florida-12-30-2026/event/1B006566B694D5E4",
-   "info_url": "https://www.ticketmaster.com/pensacola-bay-center-holiday-skate-200300pm-pensacola-florida-12-30-2026/event/1B006566B694D5E4",
-   "source": {
-    "name": "Ticketmaster",
-    "tier": "B",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1531,
-   "series_slug": "comedy-magic-impressions-brandon-styles-variety-show",
-   "title": "Brandon Styles MAGIC SHOW",
-   "start": "2026-12-30T19:00:00-06:00",
-   "end": "2026-12-30T20:00:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family"
-   ],
-   "venue": {
-    "slug": "brandon-styles-theater",
-    "name": "Brandon Styles Theater",
-    "city": "Foley",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://business.eschamber.com/events/details/brandon-styles-magic-show-02-20-2026-39516",
-   "source": {
-    "name": "Eastern Shore Chamber of Commerce",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
   {
    "id": 883,
    "series_slug": "noon-year-s-eve-at-lulu-s",
@@ -189,69 +96,6 @@
    "independent_source_count": 1
   },
   {
-   "id": 2286,
-   "series_slug": "cardio-dance",
-   "title": "Cardio Dance",
-   "start": "2026-12-31T08:00:00-06:00",
-   "end": "2026-12-31T09:00:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts",
-    "community"
-   ],
-   "venue": {
-    "slug": "orange-beach-city-hall",
-    "name": "Orange Beach City Hall",
-    "city": "Orange Beach",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=10861",
-   "source": {
-    "name": "City of Orange Beach",
-    "tier": "A",
-    "redistributable": true
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 2287,
-   "series_slug": "p90x",
-   "title": "P90X",
-   "start": "2026-12-31T09:00:00-06:00",
-   "end": "2026-12-31T10:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "orange-beach-city-hall",
-    "name": "Orange Beach City Hall",
-    "city": "Orange Beach",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=11289",
-   "source": {
-    "name": "City of Orange Beach",
-    "tier": "A",
-    "redistributable": true
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
    "id": 668,
    "series_slug": "flora-bama-s-new-year-s-eve-bash",
    "title": "Flora-Bama's New Year's Eve Bash",
@@ -281,37 +125,6 @@
    },
    "image": null,
    "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
-   "id": 2288,
-   "series_slug": "total-body-fit",
-   "title": "Total Body Fit",
-   "start": "2026-12-31T11:00:00-06:00",
-   "end": "2026-12-31T12:00:00-06:00",
-   "all_day": false,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "orange-beach-city-hall",
-    "name": "Orange Beach City Hall",
-    "city": "Orange Beach",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.orangebeachal.gov/Calendar.aspx?EID=11214",
-   "source": {
-    "name": "City of Orange Beach",
-    "tier": "A",
-    "redistributable": true
-   },
-   "image": null,
-   "curation_score": 0,
    "independent_source_count": 1
   },
   {

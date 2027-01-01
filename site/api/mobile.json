@@ -1,6 +1,6 @@
 {
  "region": "mobile",
- "generated": "2026-12-31T17:45:55Z",
+ "generated": "2027-01-01T15:11:07Z",
  "events": [
   {
    "id": 1482,
@@ -36,140 +36,6 @@
    },
    "curation_score": 0,
    "independent_source_count": 0
-  },
-  {
-   "id": 2250,
-   "series_slug": "edge-of-the-eve-somatic-reset",
-   "title": "Edge of The Eve Somatic Reset",
-   "start": "2026-12-30T00:00:00-06:00",
-   "end": "2026-12-30T23:59:59-06:00",
-   "all_day": true,
-   "category": "community",
-   "categories": [
-    "community"
-   ],
-   "venue": {
-    "slug": "the-frenchmen",
-    "name": "The Frenchmen",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobile.org/event/edge-of-the-eve-somatic-reset/24575/",
-   "source": {
-    "name": "Visit Mobile",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/image_22a5671722_65B6C210-96CC-3D22-A0651CE564545F93_65ba76dc-d493-5051-2e9eeac28eb28435.jpg",
-    "credit": "Visit Mobile"
-   },
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
-   "id": 573,
-   "series_slug": "wednesday-art-club-ages-5-7",
-   "title": "Wednesday Art Club (Ages 8-11)",
-   "start": "2026-12-30T18:00:00-06:00",
-   "end": "2026-12-30T19:30:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family",
-    "arts"
-   ],
-   "venue": {
-    "slug": "mobile-museum-of-art",
-    "name": "Mobile Museum of Art",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilemuseumofart.com/event/wednesday-art-club-for-ages-5-7/2026-12-30/",
-   "source": {
-    "name": "Mobile Museum of Art",
-    "tier": "A",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.mobilemuseumofart.com/wp-content/uploads/2026/06/kids1.jpg",
-    "credit": "Mobile Museum of Art"
-   },
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1632,
-   "series_slug": "pensacola-bay-center-after-game-skate",
-   "title": "Pensacola Bay Center Holiday Skate 6:30-7:30pm",
-   "start": "2026-12-30T18:30:00-06:00",
-   "end": "2026-12-30T21:30:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family"
-   ],
-   "venue": {
-    "slug": "pensacola-bay-center",
-    "name": "Pensacola Bay Center",
-    "city": "Pensacola",
-    "regions": [
-     "coastal"
-    ]
-   },
-   "price": "",
-   "ticket_url": "https://www.ticketmaster.com/pensacola-bay-center-holiday-skate-200300pm-pensacola-florida-12-30-2026/event/1B006566B694D5E4",
-   "info_url": "https://www.ticketmaster.com/pensacola-bay-center-holiday-skate-200300pm-pensacola-florida-12-30-2026/event/1B006566B694D5E4",
-   "source": {
-    "name": "Ticketmaster",
-    "tier": "B",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 0,
-   "independent_source_count": 1
-  },
-  {
-   "id": 1181,
-   "series_slug": "crescent-comedy-workshop-crescent-theater",
-   "title": "Crescent Comedy Chaos",
-   "start": "2026-12-30T20:00:00-06:00",
-   "end": "2026-12-30T22:00:00-06:00",
-   "all_day": false,
-   "category": "arts",
-   "categories": [
-    "arts"
-   ],
-   "venue": {
-    "slug": "crescent-theater",
-    "name": "Crescent Theater",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "$2.06",
-   "ticket_url": "https://www.ticketweb.com/event/crescent-comedy-workshop-crescent-theater-tickets/15049583",
-   "info_url": "https://www.downtownmobile.org/event/crescent-comedy-chaos-6/",
-   "source": {
-    "name": "Downtown Mobile Alliance",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": {
-    "url": "https://www.downtownmobile.org/wp-content/uploads/2026/11/chaos-dec30.png",
-    "credit": "Downtown Mobile Alliance"
-   },
-   "curation_score": 1,
-   "independent_source_count": 3
   },
   {
    "id": 883,
@@ -323,37 +189,6 @@
    "info_url": "https://www.gulfshores.com/events-calendar/annual-events-and-festivals/kids-confetti-drop-presented-by-beachball-properties/",
    "source": {
     "name": "Gulf Shores & Orange Beach Tourism (festivals)",
-    "tier": "C",
-    "redistributable": false
-   },
-   "image": null,
-   "curation_score": 1,
-   "independent_source_count": 1
-  },
-  {
-   "id": 2497,
-   "series_slug": "happy-noon-year-at-the-exploreum-exploreum-science-center",
-   "title": "Happy Noon Year at the Exploreum",
-   "start": "2026-12-31T09:30:00-06:00",
-   "end": "2026-12-31T14:00:00-06:00",
-   "all_day": false,
-   "category": "family",
-   "categories": [
-    "family"
-   ],
-   "venue": {
-    "slug": "gulf-coast-exploreum",
-    "name": "Gulf Coast Exploreum Science Center",
-    "city": "Mobile",
-    "regions": [
-     "mobile"
-    ]
-   },
-   "price": "",
-   "ticket_url": "",
-   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-happy-noon-year-at-the-exploreum-2026-12-31",
-   "source": {
-    "name": "Mobile County community calendar",
     "tier": "C",
     "redistributable": false
    },
@@ -7700,14 +7535,14 @@
   {
    "id": 1769,
    "series_slug": "8-ball-mjg-bun-b-ft-the-renaissance-orchestra",
-   "title": "8 Ball & MJG, Bun B ft. The Renaissance Orchestra",
+   "title": "8BALL & Mjg and Bun B",
    "start": "2027-02-12T20:00:00-06:00",
    "end": "2027-02-12T23:00:00-06:00",
    "all_day": false,
-   "category": "music",
+   "category": "community",
    "categories": [
-    "music",
-    "family"
+    "community",
+    "arts"
    ],
    "venue": {
     "slug": "saenger-theatre",
@@ -11877,6 +11712,40 @@
    "image": null,
    "curation_score": 0,
    "independent_source_count": 1
+  },
+  {
+   "id": 2349,
+   "series_slug": "little-feat",
+   "title": "'The Little Mermaid'",
+   "start": "2027-03-13T00:00:00-06:00",
+   "end": "2027-03-14T23:59:59-05:00",
+   "all_day": true,
+   "category": "arts",
+   "categories": [
+    "arts"
+   ],
+   "venue": {
+    "slug": "saenger-theatre",
+    "name": "Saenger Theatre",
+    "city": "Mobile",
+    "regions": [
+     "mobile"
+    ]
+   },
+   "price": "",
+   "ticket_url": "",
+   "info_url": "https://www.mobilecountyal.gov/community_events/events/draft-mobile-ballets-the-little-mermaid-2027-03-13",
+   "source": {
+    "name": "Mobile County community calendar",
+    "tier": "C",
+    "redistributable": false
+   },
+   "image": {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/mobilebay/Mobile-Ballet-Little-Mermaid_1C549679-932E-A629-73377F0DECD6025B_1ca880a2-abd1-e471-94e1337f8f3d58a3.jpg",
+    "credit": "Visit Mobile"
+   },
+   "curation_score": 2,
+   "independent_source_count": 2
   },
   {
    "id": 2358,
