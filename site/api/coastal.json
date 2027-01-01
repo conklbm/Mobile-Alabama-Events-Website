@@ -1,6 +1,6 @@
 {
  "region": "coastal",
- "generated": "2027-01-01T17:59:35Z",
+ "generated": "2027-01-01T20:51:58Z",
  "events": [
   {
    "id": 883,
@@ -276,15 +276,15 @@
    },
    "price": "",
    "ticket_url": "",
-   "info_url": "https://www.gulfshores.com/events-calendar/annual-events-and-festivals/flora-bama-polar-bear-dip/",
+   "info_url": "https://92zew.net/weekend-rundown-dec-31st-jan-3rd/",
    "source": {
-    "name": "Gulf Shores & Orange Beach Tourism (festivals)",
+    "name": "92ZEW Weekend Rundown",
     "tier": "C",
     "redistributable": false
    },
    "image": null,
-   "curation_score": 1,
-   "independent_source_count": 1
+   "curation_score": 2,
+   "independent_source_count": 2
   },
   {
    "id": 2357,
