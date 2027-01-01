@@ -129,6 +129,8 @@ not_cancelled:
   - 1768  # Tab Benoit w/ Duane Betts, Southern Gentlemen Tour, Saenger Theatre, Feb 11 2027: still actively on sale 8pm across Ticketmaster (venue page), Live Nation, AXS, JamBase and TicketSmarter (checked 2026-12-18)
   # 2026-12-18, issue #38:
   - 1285  # Adult Christmas Crafternoon, Eastern Shore Art Center, Dec 20: confirmed via Fox10 News article (2026-12-09), exact date/time/price match (checked 2026-12-18)
+  # 2027-01-01, issue #42:
+  - 2349  # 'The Little Mermaid', Mobile Ballet, Saenger Theatre, Mar 13-14 2027: still listed on mobileballet.org's own performances page, dates/venue/times match (checked 2027-01-01)
 
 # Publish a held item as-is (occurrence id). Use when the venue is genuinely
 # unknown but the event is real — better to add an alias in venues.yaml.
